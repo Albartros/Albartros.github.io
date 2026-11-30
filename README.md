@@ -12,7 +12,7 @@ Nothing on the site is hard-coded in HTML; every page reads from `_data/`:
 | `_data/profile.yml` | Name, affiliation, pitch, profile links, Scholar metrics |
 | `_data/research.yml` | Research axes, model viruses, methods |
 | `_data/publications.yml` | Full publication list (see fields below) |
-| `_data/group.yml` | Lab location, members, collaborations |
+| `_data/network.yml` | Collaborations, grants and awards |
 | `_data/news.yml` | News timeline (`kind`: `paper`, `talk`, `award`, `lab`) |
 | `_data/navigation.yml` | Top navigation |
 
@@ -39,10 +39,20 @@ Citation numbers and the `metrics:` block in `profile.yml` are **manual
 snapshots** of Google Scholar, not a live feed. Refresh them when convenient;
 the site states the date it shows.
 
-### Photos
+Entries in `network.yml` marked `placeholder: true` render muted — they are
+prompts to fill in, not real records. Remove the flag once the entry is real.
 
-Drop square images (~600×600) in `img/group/` and set `photo: /img/group/name.jpg`
-in `_data/group.yml`. Without a photo a card falls back to initials.
+### Images
+
+- **Article covers** — drop a first-page thumbnail in `img/covers/` and point to
+  it with `cover: /img/covers/name.png` in `_data/publications.yml`. Without one
+  the site draws a typographic stand-in. Covers tilt in 3D on hover, after the
+  Steam trading-card effect (https://codepen.io/nelsonr/pen/WNQaZPb).
+- **Portrait** — set `portrait: /img/portrait.jpg` in `_data/profile.yml` to show
+  one in the hero, above the illustration.
+- **Illustrations** — inline SVG line art in `_includes/figures/`, coloured by
+  `_sass/pages/_figure.scss`. `motif-<axis id>.svg` must match an axis `id` in
+  `_data/research.yml`.
 
 ## Local development
 
@@ -69,4 +79,4 @@ css/app.css   compiled stylesheet (committed for the standalone watch workflow)
 ```
 
 Design cues — restrained serif headings, a deep teal hero, publication-first
-layout — follow the Nisole Lab site (<https://www.nisolelab.com>).
+layout — are inspired by the Nisole Lab site (<https://www.nisolelab.com>).

@@ -1,7 +1,10 @@
 /**
- * Publication filters: scope (my papers / everything) × topic.
- * Progressive enhancement — without JS the full list is already rendered.
+ * 1. Publication filters: scope (my papers / everything) × topic.
+ * 2. Steam-style 3D tilt on article covers.
+ * Both are progressive enhancements — the page works without them.
  */
+
+/* --- Publication filters ------------------------------------------------ */
 (function () {
     "use strict";
 
@@ -63,4 +66,64 @@
     });
 
     apply();
+})();
+
+/* --- Cover tilt --------------------------------------------------------- */
+(function () {
+    "use strict";
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!window.matchMedia("(hover: hover)").matches) return;
+
+    var MAX = 16; // degrees
+
+    function map(value, inMin, inMax, outMin, outMax) {
+        return outMin + ((value - inMin) * (outMax - outMin)) / (inMax - inMin);
+    }
+
+    function tilt(card, event) {
+        var inner = card.querySelector(".cover__inner");
+        if (!inner) return;
+
+        var rect = card.getBoundingClientRect();
+        var x = event.clientX - rect.left;
+        var y = event.clientY - rect.top;
+
+        var rotateY = map(x, 0, rect.width, -MAX, MAX);
+        var rotateX = map(y, 0, rect.height, MAX, -MAX);
+        var brightness = map(y, 0, rect.height, 1.12, 0.92);
+
+        inner.style.transform = "rotateX(" + rotateX.toFixed(2) + "deg) rotateY(" + rotateY.toFixed(2) + "deg)";
+        inner.style.filter = "brightness(" + brightness.toFixed(3) + ")";
+
+        var sheen = inner.querySelector(".cover__sheen");
+        if (sheen) {
+            sheen.style.transform = "translateX(" + map(x, 0, rect.width, -30, 30).toFixed(1) + "%)";
+        }
+    }
+
+    function reset(card) {
+        var inner = card.querySelector(".cover__inner");
+        if (!inner) return;
+        inner.style.transform = "";
+        inner.style.filter = "";
+    }
+
+    document.addEventListener(
+        "mousemove",
+        function (event) {
+            var card = event.target.closest("[data-tilt]");
+            if (card) tilt(card, event);
+        },
+        { passive: true }
+    );
+
+    document.addEventListener(
+        "mouseout",
+        function (event) {
+            var card = event.target.closest("[data-tilt]");
+            if (card && !card.contains(event.relatedTarget)) reset(card);
+        },
+        { passive: true }
+    );
 })();

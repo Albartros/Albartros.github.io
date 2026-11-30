@@ -4,13 +4,16 @@
 # ---------------------------------------------------------------------------
 name: Jim Zoladek
 role: Virologist
-# Affiliation as listed on the Google Scholar profile.
-affiliation: Institut de Recherche en Infectiologie de Montpellier (IRIM), CNRS
-affiliation_short: IRIM · CNRS
-group: Nisole Lab
-group_url: https://www.nisolelab.com
+affiliation: Institut de Recherche en Infectiologie de Montpellier (IRIM)
+affiliation_short: IRIM · CNRS · Montpellier
+institution_url: https://www.irim.cnrs.fr/
+city: Montpellier, France
 
-# One or two sentences, first person. Grounded in the published work.
+# Optional portrait: drop a square image in img/ and give its path here,
+# e.g. /img/portrait.jpg. Left empty, the hero shows the illustration alone.
+portrait:
+
+# One or two sentences, first person.
 pitch: >-
   I study how cells detect and restrict RNA viruses, and how those viruses
   fight back. My work centres on interferon-stimulated genes that block the
@@ -28,21 +31,17 @@ links:
   - label: Google Scholar
     icon: fas fa-graduation-cap
     url: https://scholar.google.com/citations?user=3nj84rkAAAAJ
-    hover: "#4285f4"
   - label: ORCID
     icon: fab fa-orcid
     url: https://orcid.org/0000-0003-0715-251X
-    hover: "#a6ce39"
   - label: PubMed
     icon: fas fa-book-medical
     url: https://pubmed.ncbi.nlm.nih.gov/?term=Zoladek+J
-    hover: "#1a6c9c"
   - label: Email
     icon: fas fa-envelope
     url: "mailto:TODO@example.org" # TODO: professional address
-    hover: "#1f7a6c"
 
-# Google Scholar metrics — a manual snapshot, not a live feed.
+# Google Scholar metrics — a manual snapshot, shown low on the home page.
 metrics:
   as_of: November 2026
   citations: 186

@@ -5,6 +5,7 @@
 - title: "MITD1 restricts HIV-1 release by targeting ESCRT-III proteins"
   authors: "Zoladek J, Cannac M, Lacouture C, Perdriau E, Burlaud-Gaillard J, Roingeard P, Muriaux D, Nisole S*"
   venue: "Cell Reports. 2026, 45(8):117773."
+  journal: "Cell Reports"
   year: 2026
   link: "https://doi.org/10.1016/j.celrep.2026.117773"
   jz: true
@@ -16,6 +17,7 @@
 - title: "An inflammatory signature associated with genetic predisposition to acute necrotising encephalopathy: a prospective cross-sectional study"
   authors: "Desgraupes S, Boireau S, Khalil M, Aouinti S, Nisole S, Bolloré K, Barbaria W, Barzaghi F, Dilena R, Boon M, Lunsing RJ, Tuaillon E, Westerholm-Ormio M, Deiva K, Bakker DP, Kuijpers TW, Yeh EA, Lim M, Picot MC, Meyer P, Arhel NJ"
   venue: "EBioMedicine. 2026 Nov 23;134:106556."
+  journal: "EBioMedicine"
   year: 2026
   jz: false
   lab: true
@@ -24,6 +26,7 @@
 - title: "Cellular membranes as contested territories in the virus-host conflict"
   authors: "Zoladek J, Nisole S*"
   venue: "Biomed J. 2026 Nov 3:101058."
+  journal: "Biomed J"
   year: 2026
   link: "https://doi.org/10.1016/j.bj.2026.101058"
   jz: true
@@ -33,6 +36,7 @@
 - title: "Multiple orthoflaviviruses secrete sfRNA in mosquito saliva to promote transmission by inhibiting MDA5-mediated early interferon response"
   authors: "Serrato-Pomar I, Medkour H, Belleville L, Jintana K, Pruvost L, Schneider N, Tavadia M, Zoladek J, Rachenne F, Roux Z, Narpon Q, Rey-Cadilhac F, Rossi S, French S, Modahl C, Ginibre C, Scheid B, Sornjai W, Miot EF, Smith DR, Hamel R, Medianikov O, Missé D, Nisole S, Pompon J"
   venue: "Nat Commun. 2026, 17(1):10323."
+  journal: "Nat Commun"
   year: 2026
   link: "https://doi.org/10.1038/s41467-026-77288-4"
   jz: true
@@ -42,6 +46,7 @@
 - title: "Zika Virus: a deceptive calm ten years after the storm?"
   authors: "Chatel-Chaix L*, Nisole S*"
   venue: "Virologie. 2026, 30(3):205-207."
+  journal: "Virologie"
   year: 2026
   link: "https://doi.org/10.1684/vir.2026.1144"
   jz: false
@@ -51,6 +56,7 @@
 - title: "Lost in Translation: Interferon-stimulated genes targeting flavivirus protein synthesis"
   authors: "Cannac M, Zoladek J, Nisole S*"
   venue: "J Virol. 2026, 100(6):e00303-26."
+  journal: "J Virol"
   year: 2026
   link: "https://doi.org/10.1128/jvi.00303-26"
   jz: true
@@ -61,6 +67,7 @@
 - title: "Single-cell characterization of skin response to a bite by West Nile virus-infected mosquito reveals fibroblast-mediated barrier to transmission"
   authors: "Medkour H, Bocci F, Schneider N, Serrato-Pomar I, Rey-Cadilhac F, Liu Y, Miot EF, Almet AA, Louarn M, Aubourg N, Saron W, Maarifi G, Missé D, Nie Q, Smith DR, Nisole S, St John A, Dutertre C, Plikus MV, Pompon J"
   venue: "bioRxiv 2026.01.08.698384."
+  journal: "bioRxiv"
   year: 2026
   link: "https://doi.org/10.64898/2026.01.08.698384"
   jz: false
@@ -71,6 +78,7 @@
 - title: "SAMD9L inhibits flavivirus translation independently of its capacity to trigger innate immune response"
   authors: "Cannac M, Zoladek J, Bribes I, Fresneau-Resende M, Legrand A, Demeure R, Zusinaite E, Merits A, Etienne L, Nisole S*"
   venue: "PLoS Pathog. 2025, 21(12):e1013773."
+  journal: "PLoS Pathog"
   year: 2025
   link: "https://doi.org/10.1371/journal.ppat.1013773"
   jz: true
@@ -82,6 +90,7 @@
 - title: "African strains of Zika virus resist ISG-mediated restriction"
   authors: "Bribes I, Zoladek J, Cannac M, Salinas S, Wilson SJ, Nisole S*"
   venue: "PLoS Negl Trop Dis. 2025, 19(7):e0013326."
+  journal: "PLoS Negl Trop Dis"
   year: 2025
   link: "https://doi.org/10.1371/journal.pntd.0013326"
   jz: true
@@ -93,6 +102,7 @@
 - title: "MITD1 is a brain-specific interferon-inducible factor that inhibits flavivirus replication"
   authors: "Zoladek J, Cannac M, Seite M, Davies E, Quellec J, Barthelemy J, Gorna K, Desgraupes S, Bribes I, Salinas S, Coulpier M, Arhel NJ, Palmarini M, Simonin Y, Wilson SJ, Nisole S*"
   venue: "Proc Natl Acad Sci U S A. 2025, 122(12):e2502064122."
+  journal: "Proc Natl Acad Sci U S A"
   year: 2025
   link: "https://doi.org/10.1073/pnas.2502064122"
   jz: true
@@ -104,6 +114,7 @@
 - title: "Zika virus: A Tale of Two Lineages"
   authors: "Bribes I, Nisole S*"
   venue: "Pathogens. 2025, 14(11):1151."
+  journal: "Pathogens"
   year: 2025
   link: "https://doi.org/10.3390/pathogens14111151"
   jz: false
@@ -113,6 +124,7 @@
 - title: "MITD1, an interferon-induced factor that inhibits the replication of neurotropic flaviviruses"
   authors: "Zoladek J, Cannac M, Seite M, Simonin Y, Wilson S, Nisole S*"
   venue: "Virologie. 2025, 29(5):376-377."
+  journal: "Virologie"
   year: 2025
   link: "https://doi.org/10.1684/vir.2025.1109"
   jz: true
@@ -122,6 +134,7 @@
 - title: "Synthesis and in vitro inhibitory activity of N-arylsulfonamide adenosine analogues designed to target SARS-CoV-2 nsp14 N7-methyltransferase"
   authors: "Hausdorff M, Delpal A, Machin H, Tahir A, Zoladek J, Gucciardi F, Swain J, Gros N, Muriaux D, Nisole S, Canard B, Vasseur JJ, Decroly E, Debart F"
   venue: "Bioorg Chem. 2025, 166:109104."
+  journal: "Bioorg Chem"
   year: 2025
   link: "https://doi.org/10.1016/j.bioorg.2025.109104"
   jz: true
@@ -132,6 +145,7 @@
 - title: "2025 Renaud-Mahieux Awards"
   authors: "Nisole S*, Gilmer D*"
   venue: "Virologie. 2025, 29(5):373."
+  journal: "Virologie"
   year: 2025
   link: "https://www.jle.com/10.1684/vir.2025.1107"
   jz: false
@@ -141,6 +155,7 @@
 - title: "MITD1 inhibits the replication of neurotropic flaviviruses in microglial cells"
   authors: "Zoladek J, Cannac M, Nisole S*"
   venue: "Med Sci. 2025, 41(8-9):640-642."
+  journal: "Med Sci"
   year: 2025
   link: "https://doi.org/10.1051/medsci/2025085"
   jz: true
@@ -150,6 +165,7 @@
 - title: "Sphingomyelins in mosquito saliva reconfigure skin lipidome to promote viral protein levels and enhance transmission of flaviviruses"
   authors: "Medkour H, Pruvost L, Miot EF, Gong X, Vaissayre V, Tavadia M, Boutinaud P, Revel J, Hitakarun A, Sornjai W, Zoladek J, Duncan Smith R, Nisole S, Nolte-‘t Hoen E, Bertrand-Michel J, Missé D, Marti G, Pompon J"
   venue: "Cell Metab. 2025, 37(7):1601-1614."
+  journal: "Cell Metab"
   year: 2025
   link: "https://doi.org/10.1016/j.cmet.2025.05.015"
   jz: true
@@ -160,6 +176,7 @@
 - title: "Not all RNAs are created equal for the antiviral RNase ISG20"
   authors: "Zoladek J, Deymier S, Cimarelli A, Nisole S*"
   venue: "Trends Microbiol. 2025, 33(6):583-585."
+  journal: "Trends Microbiol"
   year: 2025
   link: "https://doi.org/10.1016/j.tim.2025.01.014"
   jz: true
@@ -170,6 +187,7 @@
 - title: "Multiple orthoflaviviruses secrete sfRNA in mosquito saliva to promote transmission by inhibiting MDA5-mediated early interferon response"
   authors: "Serrato-Pomar I, Zoladek J, Medkour H, Narpon Q, Rey-Cadilhac F, Rossi S, French S, Modahl C, Sornjai W, Miot E, Hamel R, Medianikov O, Missé D, Nisole S, Pompon J"
   venue: "bioRxiv 2025.01.21.634113."
+  journal: "bioRxiv"
   year: 2025
   link: "https://doi.org/10.1101/2025.01.21.634113"
   jz: true
@@ -180,6 +198,7 @@
 - title: "A specific domain within the 3′ untranslated region of Usutu virus confers resistance to the exonuclease ISG20"
   authors: "Zoladek J, El Kazzi P, Caval V, Vivet-Boudou V, Cannac M, Davies EL, Rossi S, Bribes I, Rouilly L, Simonin Y, Jouvenet N, Decroly E, Paillart JC, Wilson SJ, Nisole S*"
   venue: "Nat Commun. 2024, 15(1):8528."
+  journal: "Nat Commun"
   year: 2024
   link: "https://doi.org/10.1038/s41467-024-52870-w"
   jz: true
@@ -191,6 +210,7 @@
 - title: "How Usutu virus resists ISG20-mediated restriction"
   authors: "Zoladek J, Caval V, Paillart JC, Decroly E, Nisole S*"
   venue: "Med Sci. 2024, 40(12):973-975."
+  journal: "Med Sci"
   year: 2024
   link: "https://doi.org/10.1051/medsci/2024166"
   jz: true
@@ -200,6 +220,7 @@
 - title: "The histamine analogue clobenpropit modulates IRF7 phosphorylation and interferon production by targeting CXCR4 in systemic lupus erythematosus models"
   authors: "Bekaddour N, Smith N, Caspar B, Grinberg S, Giorgiutti S, Rodeschini V, Dupuy S, Leboulanger N, Duffy D, Soulas-Sprauel P, Gies V, Korganow AS, Nisole S, Herbeuval JP"
   venue: "Front. Immunol. 2024, 15:1490593."
+  journal: "Front. Immunol"
   year: 2024
   link: "https://doi.org/10.3389/fimmu.2024.1490593"
   jz: false
@@ -209,6 +230,7 @@
 - title: "Rift Valley fever virus is able to cross the human blood-brain barrier in vitro by direct infection with no deleterious effects"
   authors: "Quellec J, Piro-Megy C, Cannac M, Nisole S, Marty FH, Gosselet F, Shimizu F, Kanda T, Cêtre-Sossah C, Salinas S"
   venue: "J Virol. 2024, 98(10):e0126724."
+  journal: "J Virol"
   year: 2024
   link: "https://doi.org/10.1128/jvi.01267-24"
   jz: false
@@ -218,6 +240,7 @@
 - title: "2024: The Olympic Games go viral"
   authors: "Nisole S*"
   venue: "Virologie. 2024, 28(5):301-303."
+  journal: "Virologie"
   year: 2024
   link: "https://www.jle.com/10.1684/vir.2024.1060"
   jz: false
@@ -227,6 +250,7 @@
 - title: "TRIMming down Flavivirus Infections"
   authors: "Cannac M, Nisole S*"
   venue: "Viruses. 2024, 16(8):1262."
+  journal: "Viruses"
   year: 2024
   link: "https://doi.org/10.3390/v16081262"
   jz: false
@@ -236,6 +260,7 @@
 - title: "How do 2′-O-methylations within Human Immunodeficiency Virus type 1 (HIV-1) genome regulate its replication?"
   authors: "Decombe A, El Kazzi P, Nisole S, Decroly E"
   venue: "Med Sci. 2024, 40(5):421-427."
+  journal: "Med Sci"
   year: 2024
   link: "https://doi.org/10.1051/medsci/2024046"
   jz: false
@@ -245,6 +270,7 @@
 - title: "Internal RNA 2′-O-methylation on the HIV-1 genome impairs reverse transcription"
   authors: "Decombe A, Peersen O, Sutto-Ortiz P, Chamontin C, Piorkowski G, Canard B, Nisole S, Decroly E"
   venue: "Nucleic Acids Res. 2024, 52(3):1359-1373."
+  journal: "Nucleic Acids Res"
   year: 2024
   link: "https://doi.org/10.1093/nar/gkad1134"
   jz: false
@@ -254,6 +280,7 @@
 - title: "Skin tropism during Usutu virus and West Nile virus infection: an amplifying and immunological role"
   authors: "Vouillon A, Barthelemy J, Lebeau L, Nisole S, Savini G, Lévêque N, Simonin Y, Garcia M, Bodet C"
   venue: "J Virol. 2023, 98(1):e0183023."
+  journal: "J Virol"
   year: 2023
   link: "https://doi.org/10.1128/jvi.01830-23"
   jz: false
@@ -263,6 +290,7 @@
 - title: "Rapid and inexpensive bedside diagnosis of RAN binding protein 2-associated acute necrotizing encephalopathy"
   authors: "Gouy B, Decorsière A, Desgraupes S, Duan W, Ouyang H, Wang YE, Yeh EA, Palazzo AF, Moraes TJ, Nisole S, Arhel NJ"
   venue: "Front. Neurol. 2023, 14:1282059."
+  journal: "Front. Neurol"
   year: 2023
   link: "https://doi.org/10.3389/fneur.2023.1282059"
   jz: false
@@ -272,6 +300,7 @@
 - title: "Mosquito-borne flaviviruses and type I interferon: catch me if you can!"
   authors: "Zoladek J, Nisole S*"
   venue: "Front. Microbiol. 2023, 14:1257024."
+  journal: "Front. Microbiol"
   year: 2023
   link: "https://doi.org/10.3389/fmicb.2023.1257024"
   jz: true
@@ -282,6 +311,7 @@
 - title: "Renaud-Mahieux prizes - XXVth JFV"
   authors: "Nisole S*, Gilmer D*"
   venue: "Virologie. 2023, 27(3):203."
+  journal: "Virologie"
   year: 2023
   link: "https://www.jle.com/10.1684/vir.2023.1003"
   jz: false
@@ -291,6 +321,7 @@
 - title: "Targeting the chemokine receptor CXCR4 with histamine analog to reduce inflammation in juvenile arthritis"
   authors: "Bekaddour N, Smith N, Beitz B, Llibre A, Dott T, Baudry A, Korganow AS, Nisole S, Mouy R, Breton S, Bader-meunier B, Duffy D, Terrier B, Schneider B, Quartier P, Rodero MP, Herbeuval JP"
   venue: "Front. Immunol. 2023, 14:1178172."
+  journal: "Front. Immunol"
   year: 2023
   link: "https://doi.org/10.3389/fimmu.2023.1178172"
   jz: false
@@ -300,6 +331,7 @@
 - title: "Identification of interferon-stimulated genes that interfere with the replication of West Nile virus and Usutu virus"
   authors: "Zoladek J, Cannac M, Cartron M, Léocadie T, Wilson SJ, Nisole S*"
   venue: "Virologie. 2023, 27(3):204-205."
+  journal: "Virologie"
   year: 2023
   link: "https://www.jle.com/10.1684/vir.2023.1004"
   jz: true
@@ -309,6 +341,7 @@
 - title: "Assessing the Impact of Persistent HIV Infection on Innate Lymphoid Cells Using In Vitro Models"
   authors: "Boulay A, Trabanelli S, Boireau S, Boyer-Clavel M, Nisole S, Romero P, Jandus C, Beignon AS, Arhel NJ"
   venue: "Immunohorizons. 2023 Mar 1;7(3):243-255."
+  journal: "Immunohorizons"
   year: 2023
   link: "https://doi.org/10.4049/immunohorizons.2300007"
   jz: false
@@ -318,6 +351,7 @@
 - title: "Internal RNA 2’O-methylation in the HIV-1 genome counteracts ISG20 nuclease-mediated antiviral effect"
   authors: "El Kazzi P, Rabah N, Chamontin C, Poulain L, Ferron F, Debart F, Canard B, Missé D, Coutard B, Nisole S, Decroly E"
   venue: "Nucleic Acids Research, 2023, 51(6):2501-2515."
+  journal: "Nucleic Acids Research"
   year: 2023
   link: "https://doi.org/10.1093/nar/gkac996"
   jz: false
@@ -327,6 +361,7 @@
 - title: "Usutu Virus escapes langerin-induced restriction to productively infect human Langerhans cells, unlike West Nile virus"
   authors: "Martin MF, Maarifi G, Abiven H, Seffals M, Mouchet N, Beck C, Bodet C, Lévèque N, Arhel NJ, Blanchet FP, Simonin Y, Nisole S*"
   venue: "Emerg Microbes Infect. 2022, 11(1):761-774."
+  journal: "Emerg Microbes Infect"
   year: 2022
   link: "https://doi.org/10.1080/22221751.2022.2045875"
   jz: false
@@ -337,6 +372,7 @@
 - title: "A year in Virologie: some viruses persist, others emerge"
   authors: "Vitour D*, Nisole S*, Lévêque N*, Saulnier A*, Tordo N*, Gatignol A*, Gilmer D*"
   venue: "Virologie. 2022, 26(6):405-408."
+  journal: "Virologie"
   year: 2022
   link: "https://www.jle.com/10.1684/vir.2022.0980"
   jz: false
@@ -346,6 +382,7 @@
 - title: "Differential effects of Usutu and West Nile viruses on neuroinflammation, immune cell recruitment and blood brain barrier integrity"
   authors: "Constant O, Maarifi G, Barthelemy J, Martin MF, Tinto B, Savini G, Van de Perre P, Nisole S, Simonin Y, Salinas S"
   venue: "Emerg Microbes Infect. 2022, 12(1):2156815."
+  journal: "Emerg Microbes Infect"
   year: 2022
   link: "https://doi.org/10.1080/22221751.2022.2156815"
   jz: false
@@ -355,6 +392,7 @@
 - title: "How flaviviruses make our skin tastier for mosquitoes"
   authors: "Pompon J, Nisole S*"
   venue: "Virologie. 2022, 26(4):315-317."
+  journal: "Virologie"
   year: 2022
   link: "https://www.jle.com/10.1684/vir.2022.0963"
   jz: false
@@ -364,6 +402,7 @@
 - title: "Identifying enhancers of innate immune signaling as broad-spectrum antivirals active against emerging viruses"
   authors: "Maarifi G, Martin MF, Zebboudj A, Boulay A, Nouaux P, Fernandez J, Lagisquet J, Garcin D, Gaudin R, Arhel NJ, Nisole S*"
   venue: "Cell Chem Biol. 2022, 29(7):1113-1125."
+  journal: "Cell Chem Biol"
   year: 2022
   link: "https://doi.org/10.1016/j.chembiol.2022.05.009"
   jz: false
@@ -373,6 +412,7 @@
 - title: "Identification of DAXX as a restriction factor of SARS-CoV-2 through a CRISPR/Cas9 screen"
   authors: "Mac Kain A, Maarifi G, Aicher SM, Arhel NJ, Baidaliuk A, Munier S, Donati F, Vallet T, Tran QD, Hardy A, Chazal M, Porrot F, OhAinle M, Carlson-Stevermer J, Oki J, Holden K, Zimmer G, Simon-Lorière E, Bruel T, Schwartz O, van der Werf S, Jouvenet N*, Nisole S*, Vignuzzi M*, Roesch F*"
   venue: "Nat Commun. 2022, 13(1):2442."
+  journal: "Nat Commun"
   year: 2022
   link: "https://doi.org/10.1038/s41467-022-30134-9"
   jz: false
@@ -382,6 +422,7 @@
 - title: "Claudin-derived peptides inhibit Flavivirus infections"
   authors: "Zoladek J, Afonso PV"
   venue: "Med Sci. 2022, 38(12):1071-1073."
+  journal: "Med Sci"
   year: 2022
   link: "https://doi.org/10.1051/medsci/2022170"
   jz: true
@@ -391,6 +432,7 @@
 - title: "Human claudin-derived peptides block the membrane fusion process of Zika virus and are broad Flavivirus inhibitors"
   authors: "Zoladek J, Burlaud-Gaillard J, Chazal M, Desgraupes S, Jeannin P, Gessain A, Pardigon N, Hubert M, Roingeard P, Jouvenet N, Afonso PV"
   venue: "Microbiol Spectr. 2022, 10(5):e02989-22."
+  journal: "Microbiol Spectr"
   year: 2022
   link: "https://doi.org/10.1128/spectrum.02989-22"
   jz: true
@@ -401,6 +443,7 @@
 - title: "Regulation of viral restriction by post-translational modifications"
   authors: "Chamontin C, Bossis G, Nisole S, Arhel NJ, Maarifi G"
   venue: "Viruses. 2021, 13: 2197."
+  journal: "Viruses"
   year: 2021
   link: "https://doi.org/10.3390/v13112197"
   jz: false
@@ -410,6 +453,7 @@
 - title: "Alarmin S100A9 restricts retroviral infection by limiting reverse transcription in human dendritic cells"
   authors: "Maarifi G, Lagisquet J, Hertel Q, Bonaventure B, Chamontin C, Fuchs K, Moncorgé O, Tauziet M, Mombled M, Papin L, Molès JP, Bodet C, Lévèque N, Gross A, Arhel N, Nisole S, Van de Perre P, Goujon C, Blanchet FP"
   venue: "EMBO J. 2021, 40(16):e106540."
+  journal: "EMBO J"
   year: 2021
   link: "https://doi.org/10.15252/embj.2020106540"
   jz: false
@@ -419,6 +463,7 @@
 - title: "Viruses and scientists under the sun of Montpellier"
   authors: "Gosselin-Grenet AS, Servan de Almeida R, Roumagnac P, Ayouba A, Simonin Y, Nisole S*"
   venue: "Virologie. 2021, 25(S1):3-5."
+  journal: "Virologie"
   year: 2021
   link: "https://www.jle.com/10.1684/vir.2021.0885"
   jz: false
@@ -428,6 +473,7 @@
 - title: "SARS-CoV-2 triggers an MDA-5-dependent interferon response which is unable to control replication in lung epithelial cells"
   authors: "Rebendenne A, Valadão ALC, Tauziet M, Maarifi G, Bonaventure B, McKellar J, Planès R, Nisole S, Arnaud-Arnould M, Moncorgé O, Goujon C"
   venue: "J Virol. 2021, JVI.02415-20."
+  journal: "J Virol"
   year: 2021
   link: "https://doi.org/10.1128/jvi.02415-20"
   jz: false
@@ -437,6 +483,7 @@
 - title: "Measuring the subcellular compartmentalization of viral infections by protein complementation assay"
   authors: "Fernandez J, Hassen-Khodja C, Georget V, Rose T, Jacob Y, Janin YL, Nisole S, Vidalain PO, Arhel NJ"
   venue: "Proc Natl Acad Sci U S A. 2021, 118(2):e2010524118."
+  journal: "Proc Natl Acad Sci U S A"
   year: 2021
   link: "https://doi.org/10.1073/pnas.2010524118"
   jz: false
@@ -446,6 +493,7 @@
 - title: "Zika virus requires the expression of claudin-7 for optimal replication in human endothelial cells"
   authors: "Zoladek J, Legros V, Jeannin P, Chazal M, Pardigon N, Ceccaldi PE, Gessain A, Jouvenet N, Afonso PV"
   venue: "Front. Microbiol. 2021, 12:746589."
+  journal: "Front. Microbiol"
   year: 2021
   link: "https://doi.org/10.3389/fmicb.2021.746589"
   jz: true
@@ -456,6 +504,7 @@
 - title: "Zika Virus Infection Promotes Local Inflammation, Cell Adhesion Molecule Upregulation, and Leukocyte Recruitment at the Blood-Brain Barrier"
   authors: "Clé M, Desmetz C, Barthelemy J, Martin MF, Constant O, Maarifi G, Foulongne V, Bolloré K, Glasson Y, De Bock F, Blaquiere M, Dehouck L, Pirot N, Tuaillon E, Nisole S, Najioullah F, Van de Perre P, Cabié A, Marchi N, Gosselet F, Simonin Y, Salinas S"
   venue: "mBio. 2020, 11(4):e01183-20"
+  journal: "mBio"
   year: 2020
   link: "https://doi.org/10.1128/mbio.01183-20"
   jz: false
@@ -465,6 +514,7 @@
 - title: "Interplay between SARS-CoV-2 and the type I interferon response"
   authors: "Sa Ribero M, Jouvenet N, Dreux M, Nisole S*"
   venue: "PLoS Pathog. 2020, 16(7):e1008737."
+  journal: "PLoS Pathog"
   year: 2020
   link: "https://doi.org/10.1371/journal.ppat.1008737"
   jz: false
@@ -474,6 +524,7 @@
 - title: "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2): Should we target the virus, the cell or the disease?"
   authors: "Nisole S, Saulnier A, Gatignol A"
   venue: "Virologie. 2020, 24(3):135-141."
+  journal: "Virologie"
   year: 2020
   link: "https://www.jle.com/10.1684/vir.2020.0843"
   jz: false
@@ -483,6 +534,7 @@
 - title: "Daxx inhibits HIV-1 reverse transcription and uncoating in a SUMO-dependent manner"
   authors: "Maillet S, Fernandez J, Decourcelle M, El Koulali K, Blanchet FP, Arhel NJ, Maarifi G, Nisole S*"
   venue: "Viruses. 2020, 12(6):E636."
+  journal: "Viruses"
   year: 2020
   link: "https://doi.org/10.3390/v12060636"
   jz: false
@@ -492,6 +544,7 @@
 - title: "Modulation of innate immune signaling by a Coxiella burnetii eukaryotic-like effector protein"
   authors: "Burette M, Allombert J, Lambou K, Maarifi G, Nisole S, Di Russo Case E, Blanchet FP, Hassen-Khodja C, Cabantous S, Samuel J, Martinez E, Bonazzi M"
   venue: "Proc Natl Acad Sci U S A. 2020, 117(24):13708-13718."
+  journal: "Proc Natl Acad Sci U S A"
   year: 2020
   link: "https://doi.org/10.1073/pnas.1914892117"
   jz: false
@@ -501,6 +554,7 @@
 - title: "West Nile Virus restriction in mosquito and human cells: A virus under confinement"
   authors: "Martin MF, Nisole S*"
   venue: "Vaccines. 2020, 8(2):E256."
+  journal: "Vaccines"
   year: 2020
   link: "https://doi.org/10.3390/vaccines8020256"
   jz: false
@@ -510,6 +564,7 @@
 - title: "Interferon response: with great power comes great responsibility"
   authors: "Maarifi G, Nisole S*"
   venue: "Med Sci. 2020, 36(3):206-209."
+  journal: "Med Sci"
   year: 2020
   link: "https://doi.org/10.1051/medsci/2020032"
   jz: false
@@ -519,6 +574,7 @@
 - title: "Langerin (CD207) represents a novel interferon-stimulated gene in Langerhans cells"
   authors: "Maarifi G, Czubala MA, Lagisquet J, Ivory MO, Fuchs K, Papin L, Birchall JC, Nisole S, Piguet V, Blanchet FP"
   venue: "Cell Mol Immunol. 2020,17(5):547-549."
+  journal: "Cell Mol Immunol"
   year: 2020
   link: "https://doi.org/10.1038/s41423-019-0302-5"
   jz: false
@@ -528,6 +584,7 @@
 - title: "Cerpegin-derived furo[3,4-c]pyridine-3,4(1H,5H)-diones enhance cellular response to interferons by de novo pyrimidine biosynthesis inhibition"
   authors: "Hayek S, Pietrancosta N, Hovhannisyan AA, Alves de Sousa R, Bekaddour N, Ermellino L, Tramontano E, Arnould S, Sardet C, Dairou J, Diaz O, Lotteau V, Nisole S, Melikyan G, Herbeuval JP, Vidalain PO"
   venue: "Eur J Med Chem. 2020, 186:111855."
+  journal: "Eur J Med Chem"
   year: 2020
   link: "https://doi.org/10.1016/j.ejmech.2019.111855"
   jz: false
@@ -537,6 +594,7 @@
 - title: "Differentiation-dependent susceptibility of human muscle cells to Zika virus infection"
   authors: "Legros V, Jeannin P, Burlaud-Gaillard J, Chaze T, Giai Gianetto Q, Butler-Browne G, Mouly V, Zoladek J, Afonso PV, Gonzàlez MN, Matondo M, Riederer I, Roingeard P, Gessain A, Choumet V, Ceccaldi PE"
   venue: "PLoS Negl Trop Dis. 2020, 14(8):e0008282."
+  journal: "PLoS Negl Trop Dis"
   year: 2020
   link: "https://doi.org/10.1371/journal.pntd.0008282"
   jz: true
@@ -547,6 +605,7 @@
 - title: "Arboviruses and muscle disorders: from disease to cell biology"
   authors: "Filippone C, Legros V, Jeannin P, Choumet V, Butler-Browne G, Zoladek J, Mouly V, Gessain A, Ceccaldi PE"
   venue: "Viruses. 2020, 12(6):616."
+  journal: "Viruses"
   year: 2020
   link: "https://doi.org/10.3390/v12060616"
   jz: true
@@ -557,6 +616,7 @@
 - title: "Autochthonous cases of Zika virus in metropolitan France: a new paradigm for this arbovirus?"
   authors: "Salinas S, Simonin Y, L’Ambert G, Nisole S*"
   venue: "Virologie. 2019, 23(6):329-332."
+  journal: "Virologie"
   year: 2019
   link: "https://www.jle.com/10.1684/vir.2019.0804"
   jz: false
@@ -566,6 +626,7 @@
 - title: "TRIM8 is required for virus-induced IFN response in human plasmacytoid dendritic cells"
   authors: "Maarifi G, Smith N, Maillet S, Moncorgé O, Chamontin C, Edouard J, Sohm F, Blanchet FP, Herbeuval JP, Lutfalla G, Levraud JP, Arhel NJ, Nisole S*"
   venue: "Science Adv. 2019, 5(11):eaax3511."
+  journal: "Science Adv"
   year: 2019
   link: "https://doi.org/10.1126/sciadv.aax3511"
   jz: false
@@ -575,6 +636,7 @@
 - title: "Transportin-1 binds to the HIV-1 capsid via a nuclear localization signal and triggers uncoating"
   authors: "Fernandez J, Machado AK, Lyonnais S, Chamontin C, Gärtner K, Léger T, Henriquet C, Garcia C, Portilho DM, Pugnière M, Chaloin L, Muriaux D, Yamauchi Y, Blaise M, Nisole S, Arhel NJ"
   venue: "Nat Microbiol. 2019, 4(11):1840-1850."
+  journal: "Nat Microbiol"
   year: 2019
   link: "https://doi.org/10.1038/s41564-019-0575-6"
   jz: false
@@ -584,6 +646,7 @@
 - title: "Control of TLR7-mediated type I IFN signaling in pDCs through CXCR4 engagement—A new target for lupus treatment"
   authors: "Smith N, Rodero MP, Bekaddour N, Bondet V, Ruiz-Blanco YB, Harms M, Mayer B, Badder-Meunier B, Quartier P, Bodemer C, Baudouin V, Dieudonné Y, Kirchhoff F, Garcia ES, Charbit B, Leboulanger N, Jahrsdörfer B, Richard Y, Korganow AS, Münch J, Nisole S, Duffy D, Herbeuval JP"
   venue: "Science Adv. 2019, 5(7):eaav9019."
+  journal: "Science Adv"
   year: 2019
   link: "https://doi.org/10.1126/sciadv.aav9019"
   jz: false
@@ -593,6 +656,7 @@
 - title: "Identification of primary natural killer cell modulators by chemical library screening with a luciferase based functional assay"
   authors: "Hayek S, Bekaddour N, Besson L, Alves de Sousa R, Pietrancosta N, Viel S, Smith N, Jacob Y, Nisole S, Mandal R, Wishart DS, Walzer T, Herbeuval JP, Vidalain PO"
   venue: "SLAS Discovery. 2019, 24(1):25-37."
+  journal: "SLAS Discovery"
   year: 2019
   link: "https://doi.org/10.1177/2472555218797078"
   jz: false
@@ -602,6 +666,7 @@
 - title: "SUMO regulates the capacity of TRIM5α to inhibit HIV-1"
   authors: "Nisole S*, Fernandez J, Maarifi G, Arhel NJ*"
   venue: "Med Sci. 2019, 35(2):106-109."
+  journal: "Med Sci"
   year: 2019
   link: "https://doi.org/10.1051/medsci/2019016"
   jz: false
@@ -611,6 +676,7 @@
 - title: "RanBP2 regulates the anti-retroviral activity of TRIM5α by SUMOylation at a predicted phosphorylated SUMOylation motif"
   authors: "Maarifi G, Fernandez J, Portilho DM, Boulay A, Dutrieux, J, Oddos S, Butler-Browne G, Nisole S, Arhel NJ"
   venue: "Commun Biol. 2018, 1:193."
+  journal: "Commun Biol"
   year: 2018
   link: "https://doi.org/10.1038/s42003-018-0198-0"
   jz: false
@@ -620,6 +686,7 @@
 - title: "Usutu, that which does not kill us, makes us stronger"
   authors: "Nisole S*"
   venue: "Virologie. 2018, 22(5):231-2."
+  journal: "Virologie"
   year: 2018
   link: "https://www.jle.com/10.1684/vir.2018.0750"
   jz: false
@@ -629,6 +696,7 @@
 - title: "An original chemical series of pyrimidine biosynthesis inhibitors that boost the antiviral interferon response"
   authors: "Lucas-Hourani M, Dauzonne D, Mulier-Lehmann H, Khiar S, Nisole S, Dairou J, Helynck O, Afonso P, Tangy F, Vidalain PO"
   venue: "Antimicrob. Agents Chemother. 2017, 61(10): e00383-17."
+  journal: "Antimicrob. Agents Chemother"
   year: 2017
   link: "https://doi.org/10.1128/aac.00383-17"
   jz: false
@@ -638,6 +706,7 @@
 - title: "Identification of a small molecule that primes the type I interferon response to cytosolic DNA"
   authors: "Khiar S, Lucas-Hourani M, Nisole S, Smith N, Helynck O, Bourgine M, Ruffié C, Herbeuval JP, Munier-Lehmann H, Tangy F, Vidalain PO"
   venue: "Sci Rep. 2017, 7(1):2561."
+  journal: "Sci Rep"
   year: 2017
   link: "https://doi.org/10.1038/s41598-017-02776-z"
   jz: false
@@ -647,6 +716,7 @@
 - title: "Natural amines inhibit activation of human plasmacytoid dendritic cells through CXCR4 engagement"
   authors: "Smith N, Pietrancosta N, Davidson S, Dutrieux J, Chauveau L, Cutolo P, Dy M, Scott-Algara D, Manoury B, Zirafi O, McCort-Tranchepain I, Durroux T, Bachelerie F, Schwartz O, Münch J, Wack A, Nisole S, Herbeuval JP"
   venue: "Nat Commun. 2017, 8:14253."
+  journal: "Nat Commun"
   year: 2017
   link: "https://doi.org/10.1038/ncomms14253"
   jz: false
@@ -656,6 +726,7 @@
 - title: "MxA mediates SUMO-induced resistance to Vesicular Stomatitis Virus"
   authors: "Maarifi G, Hannoun Z, Geoffroy MC, El Asmi F, Zarrouk K, Nisole S, Blondel D, Chelbi-Alix M"
   venue: "J Virol. 2016, 90(14):6598-610."
+  journal: "J Virol"
   year: 2016
   link: "https://doi.org/10.1128/jvi.00722-16"
   jz: false
@@ -665,6 +736,7 @@
 - title: "An efficient method for gene silencing in human primary plasmacytoid dendritic cells: silencing of the TLR7/IRF 7 pathway as a proof of concept"
   authors: "Smith N, Vidalain PO, Nisole S, Herbeuval JP"
   venue: "Sci Rep. 2016, 6:29891."
+  journal: "Sci Rep"
   year: 2016
   link: "https://doi.org/10.1038/srep29891"
   jz: false
@@ -674,6 +746,7 @@
 - title: "Endogenous TRIM5α function is regulated by SUMOylation and nuclear sequestration for efficient innate sensing in dendritic cells"
   authors: "Portilho DM, Fernandez J, Ringeard M, Machado AK, Boulay A, Mayer M, Müller-Trutwin M, Beignon AS, Kirchhoff F, Nisole S, Arhel NJ"
   venue: "Cell Reports. 2016, 14(2):355-69."
+  journal: "Cell Reports"
   year: 2016
   link: "https://doi.org/10.1016/j.celrep.2015.12.039"
   jz: false
@@ -683,6 +756,7 @@
 - title: "Daxx, a broad-spectrum viral restriction factor"
   authors: "Maillet S, Nisole S*"
   venue: "Virologie, 2016, 20(5):261-72."
+  journal: "Virologie"
   year: 2016
   link: "https://www.jle.com/10.1684/vir.2016.0667"
   jz: false
@@ -692,6 +766,7 @@
 - title: "SUMO paralogs and interferon response"
   authors: "Maarifi G, Dianoux L, Nisole S, Chelbi-Alix MK"
   venue: "Med Sci. 2016, 32(2):141-3."
+  journal: "Med Sci"
   year: 2016
   link: "https://doi.org/10.1051/medsci/20163202002"
   jz: false
@@ -701,6 +776,7 @@
 - title: "PML/TRIM19-dependent inhibition of retroviral reverse-transcription by Daxx"
   authors: "Dutrieux J, Maarifi G, Portilho DM, Arhel NJ, Chelbi-Alix MK, Nisole S*"
   venue: "PLoS Pathog. 2015, 11(11):e1005280."
+  journal: "PLoS Pathog"
   year: 2015
   link: "https://doi.org/10.1371/journal.ppat.1005280"
   jz: false
@@ -710,6 +786,7 @@
 - title: "Small ubiquitin-like modifier alters IFN response"
   authors: "Maarifi G, Maroui MA, Dutrieux J, Dianoux L, Nisole S, Chelbi-Alix MK"
   venue: "J Immunol. 2015, 195(5):2312-24."
+  journal: "J Immunol"
   year: 2015
   link: "https://doi.org/10.4049/jimmunol.1500035"
   jz: false
@@ -719,6 +796,7 @@
 - title: "TRIM5α is a SUMO substrate"
   authors: "Dutrieux J, Portilho DM, Arhel NJ, Hazan U, Nisole S*"
   venue: "Retrovirology. 2015, 12:28."
+  journal: "Retrovirology"
   year: 2015
   link: "https://doi.org/10.1186/s12977-015-0155-7"
   jz: false
@@ -728,6 +806,7 @@
 - title: "MxA interacts with and is modified by the SUMOylation machinery"
   authors: "Brantis-de-Carvalho CE, Maarifi G, Gonçalves Boldrin PE, Zanelli CF, Nisole S, Chelbi-Alix MK, Valentini SR"
   venue: "Exp Cell Res. 2015, 330(1):151-63."
+  journal: "Exp Cell Res"
   year: 2015
   link: "https://doi.org/10.1016/j.yexcr.2014.10.020"
   jz: false
@@ -737,6 +816,7 @@
 - title: "Resistance to Rhabdoviridae Infection and Subversion of Antiviral Responses"
   authors: "Blondel D, Maarifi G, Nisole S, Chelbi-Alix M"
   venue: "Viruses. 2015, 7:3675-702."
+  journal: "Viruses"
   year: 2015
   link: "https://doi.org/10.3390/v7072794"
   jz: false
@@ -746,6 +826,7 @@
 - title: "Sodium arsenite induces apoptosis and Epstein-Barr virus reactivation in lymphoblastoid cells"
   authors: "Zebboudj A, Maroui MA, Dutrieux J, Boukoffa C, Bourouba M, Chelbi-Alix MK, Nisole S*"
   venue: "Biochimie. 2014, 107: 247-56."
+  journal: "Biochimie"
   year: 2014
   link: "https://doi.org/10.1016/j.biochi.2014.09.002"
   jz: false
@@ -755,6 +836,7 @@
 - title: "Implication of PMLIV in both intrinsic and innate immunity"
   authors: "El Asmi F, Maroui MA, Dutrieux J, Blondel D, Nisole S, Chelbi-Alix MK"
   venue: "PLoS Pathog. 2014, 10(2):e1003975."
+  journal: "PLoS Pathog"
   year: 2014
   link: "https://doi.org/10.1371/journal.ppat.1003975"
   jz: false
@@ -764,6 +846,7 @@
 - title: "PML control of cytokine signaling"
   authors: "Maarifi G, Chelbi-Alix MK, Nisole S*"
   venue: "Cytokine Growth Factor Rev. 2014, 25(5):551-61."
+  journal: "Cytokine Growth Factor Rev"
   year: 2014
   link: "https://doi.org/10.1016/j.cytogfr.2014.04.008"
   jz: false
@@ -773,6 +856,7 @@
 - title: "Implication of PML nuclear bodies in intrinsic and innate immunity"
   authors: "Maroui MA, El Asmi F, Dutrieux J, Chelbi-Alix M, Nisole S*"
   venue: "Med Sci. 2014, 30(8-9): 765-71."
+  journal: "Med Sci"
   year: 2014
   link: "https://doi.org/10.1051/medsci/20143008014"
   jz: false
@@ -782,6 +866,7 @@
 - title: "Differential roles of PML isoforms"
   authors: "Nisole S, Maroui MA, Mascle XH, Aubry M, Chelbi-Alix"
   venue: "Frontiers in Oncology, 2013, 3:125."
+  journal: "Frontiers in Oncology"
   year: 2013
   link: "https://doi.org/10.3389/fonc.2013.00125"
   jz: false
@@ -791,6 +876,7 @@
 - title: "Hyperthermia stimulates HIV-1 replication"
   authors: "Roesch F, Meziane O, Kula A, Nisole S, Porrot F, Anderson I, Mammano F, Fassati A, Marcello A, Benkirane M, Schwartz O"
   venue: "PLoS Pathogens. 2012, 8(7):e1002792."
+  journal: "PLoS Pathogens"
   year: 2012
   link: "https://doi.org/10.1371/journal.ppat.1002792"
   jz: false
@@ -800,6 +886,7 @@
 - title: "HIV-derived vectors for therapy and vaccination against HIV"
   authors: "Di Nunzio F, Félix T, Arhel NJ, Nisole S, Charneau P, Beignon AS"
   venue: "Vaccine, 2012, 30:2499-509."
+  journal: "Vaccine"
   year: 2012
   link: "https://doi.org/10.1016/j.vaccine.2012.01.089"
   jz: false
@@ -809,6 +896,7 @@
 - title: "Molecular insight into how HIV-1 Vpr protein impairs cell growth through two genetically distinct pathways"
   authors: "Maudet C, Bertrand M, Le Rouzic E, Lahouassa H, Ayinde D, Nisole S, Goujon C, Cimarelli A, Margottin-Goguet F, Transy C"
   venue: "J Biol Chem. 2011, 286(27):23742-52."
+  journal: "J Biol Chem"
   year: 2011
   link: "https://doi.org/10.1074/jbc.M111.220780"
   jz: false
@@ -818,6 +906,7 @@
 - title: "The CDK inhibitor p21Cip1/WAF1 is induced by FcγR activation and restricts HIV-1 replication in human macrophages"
   authors: "Bergamaschi A, David A, Le Rouzic E, Nisole S, Barré-Sinoussi F, Pancino G"
   venue: "J Virol. 2009, 83(23):12253-65."
+  journal: "J Virol"
   year: 2009
   link: "https://doi.org/10.1128/jvi.01395-09"
   jz: false
@@ -827,6 +916,7 @@
 - title: "Human TRIM protein expression in response to interferons"
   authors: "Carthagena L, Bergamaschi A, Luna JM, David A, Uchil PD, Margottin-Goguet F, Mothes W, Hazan U, Transy C, Pancino G, Nisole S*"
   venue: "PLoS ONE. 2009, 4(3):e4894."
+  journal: "PLoS ONE"
   year: 2009
   link: "https://doi.org/10.1371/journal.pone.0004894"
   jz: false
@@ -836,6 +926,7 @@
 - title: "The HIV-2 Vpx protein usurps the CUL4A-DDB1-DCAF1 ubiquitin ligase to overcome an early-acting restriction factor in macrophage infection"
   authors: "Bergamaschi A, Ayinde D, David A, Le Rouzic E, Morel M, Collin G, Descamps D, DamondA F, Brun-Vezinet F, Nisole S, Margottin-Goguet F, Pancino G, Transy C"
   venue: "J Virol. 2009, 83(10):4854-60."
+  journal: "J Virol"
   year: 2009
   link: "https://doi.org/10.1128/jvi.00187-09"
   jz: false
@@ -845,6 +936,7 @@
 - title: "Lack of Endogenous TRIM5alpha-mediated restriction in rhesus macaque antigen presenting cells"
   authors: "Arhel NJ, Nisole S, Carthagena L, Coutant F, Souque P, Brussel A, Estaquier J, Charneau P"
   venue: "Blood. 2008, 112(9):3772-6."
+  journal: "Blood"
   year: 2008
   link: "https://doi.org/10.1182/blood-2008-04-151761"
   jz: false
@@ -854,6 +946,7 @@
 - title: "Implication of TRIM5α and TRIMCyp in interferon-induced anti-retroviral restriction activities"
   authors: "Carthagena L, Parise MC, Ringeard M, Chelbi-Alix MK, Hazan U, Nisole S*"
   venue: "Retrovirology. 2008, 5(1):59."
+  journal: "Retrovirology"
   year: 2008
   link: "https://doi.org/10.1186/1742-4690-5-59"
   jz: false
@@ -863,6 +956,7 @@
 - title: "Antiviral properties of two soluble trimeric recombinant gp41 proteins"
   authors: "Delcroix-Genête D, Quan PL, Roger MG, Hazan U, Nisole S, Rousseau C"
   venue: "Retrovirology. 2006, 3(1):16."
+  journal: "Retrovirology"
   year: 2006
   link: "https://doi.org/10.1186/1742-4690-3-16"
   jz: false
@@ -872,6 +966,7 @@
 - title: "Retroviral restriction factors: from Fv1 to TRIM5α"
   authors: "Cisse A, Darbandi-Tehrani K, Derache A, El Houry S, Marlin R, Pernet O, Nisole S*"
   venue: "Virologie. 2006, 10:119-27."
+  journal: "Virologie"
   year: 2006
   jz: false
   lab: true
@@ -880,6 +975,7 @@
 - title: "A single amino acid change in the SPRY domain of human Trim5alpha leads to HIV-1 restriction"
   authors: "Yap MW, Nisole S, Stoye JP"
   venue: "Curr Biol. 2005, 15(1):73-8."
+  journal: "Curr Biol"
   year: 2005
   link: "https://doi.org/10.1016/j.cub.2004.12.042"
   jz: false
@@ -889,6 +985,7 @@
 - title: "TRIM family: Retroviral restriction and antiviral defence"
   authors: "Nisole S*, Stoye JP, Saïb A"
   venue: "Nature Reviews Microbiology. 2005, 3:799-808."
+  journal: "Nature Reviews Microbiology"
   year: 2005
   link: "https://doi.org/10.1038/nrmicro1248"
   jz: false
@@ -898,6 +995,7 @@
 - title: "A Trim5-cyclophilin A fusion protein found in owl monkey kidney cells can restrict HIV-1"
   authors: "Nisole S, Lynch C, Stoye JP, Yap MW"
   venue: "Proc Natl Acad Sci U S A. 2004, 101(36):13324-8."
+  journal: "Proc Natl Acad Sci U S A"
   year: 2004
   link: "https://doi.org/10.1073/pnas.0404640101"
   jz: false
@@ -907,6 +1005,7 @@
 - title: "Trim5alpha protein restricts both HIV-1 and murine leukemia virus"
   authors: "Yap MW, Nisole S, Lynch C, Stoye JP"
   venue: "Proc Natl Acad Sci U S A. 2004, 101(29):10786-91."
+  journal: "Proc Natl Acad Sci U S A"
   year: 2004
   link: "https://doi.org/10.1073/pnas.0402876101"
   jz: false
@@ -916,6 +1015,7 @@
 - title: "Early steps of retrovirus replicative cycle"
   authors: "Nisole S, Saib A"
   venue: "Retrovirology. 2004, 1(1):9."
+  journal: "Retrovirology"
   year: 2004
   link: "https://doi.org/10.1186/1742-4690-1-9"
   jz: false
@@ -925,6 +1025,7 @@
 - title: "The anti-HIV cytokine midkine binds the cell surface-expressed nucleolin as a low affinity receptor"
   authors: "Said EA, Krust B, Nisole S, Svab J, Briand JP, Hovanessian AG"
   venue: "J Biol Chem. 2002, 277(40):37492-502."
+  journal: "J Biol Chem"
   year: 2002
   link: "https://doi.org/10.1074/jbc.M201194200"
   jz: false
@@ -934,6 +1035,7 @@
 - title: "Anchorage of HIV on permissive cells leads to coaggregation of viral particles with surface nucleolin at membrane raft microdomains"
   authors: "Nisole S, Krust B, Hovanessian AG"
   venue: "Exp Cell Res. 2002, 276(2):155-73."
+  journal: "Exp Cell Res"
   year: 2002
   link: "https://doi.org/10.1006/excr.2002.5522"
   jz: false
@@ -943,6 +1045,7 @@
 - title: "The anti-HIV pentameric pseudopeptide HB-19 binds the C-terminal end of nucleolin and prevents anchorage of virus particles in the plasma membrane of target cells"
   authors: "Nisole S, Said EA, Mische C, Prevost MC, Krust B, Bouvet P, Bianco A, Briand JP, Hovanessian AG"
   venue: "J Biol Chem. 2002, 277(23):20877-86."
+  journal: "J Biol Chem"
   year: 2002
   link: "https://doi.org/10.1074/jbc.M110024200"
   jz: false
@@ -952,6 +1055,7 @@
 - title: "Inhibition of HIV infection by the cytokine midkine"
   authors: "Nisole S, Callebaut C, Briand JP, Krust B, Hovanessian AG"
   venue: "Virology. 2001, 281(2):248-64."
+  journal: "Virology"
   year: 2001
   link: "https://doi.org/10.1006/viro.2000.0767"
   jz: false
@@ -961,6 +1065,7 @@
 - title: "The cell-surface-expressed nucleolin is associated with the actin cytoskeleton"
   authors: "Hovanessian AG, Puvion-Dutilleul F, Nisole S, Svab J, Perret E, Deng JS, Krust B"
   venue: "Exp Cell Res. 2000, 261(2):312-28."
+  journal: "Exp Cell Res"
   year: 2000
   link: "https://doi.org/10.1006/excr.2000.5071"
   jz: false
@@ -970,6 +1075,7 @@
 - title: "The HB-19 pseudopeptide 5[Kpsi(CH2N)PR]-TASP inhibits attachment of T lymophocyte- and macrophage-tropic HIV to permissive cells"
   authors: "Nisole S, Krust B, Dam E, Bianco A, Seddiki N, Loaec S, Callebaut C, Guichard G, Muller S, Briand JP, Hovanessian AG"
   venue: "AIDS Res Hum Retroviruses. 2000, 16(3):237-49."
+  journal: "AIDS Res Hum Retroviruses"
   year: 2000
   link: "https://doi.org/10.1089/088922200309331"
   jz: false
@@ -979,6 +1085,7 @@
 - title: "The anti-HIV pseudopeptide HB-19 forms a complex with the cell-surface-expressed nucleolin independent of heparan sulfate proteoglycans"
   authors: "Nisole S, Krust B, Callebaut C, Guichard G, Muller S, Briand JP, Hovanessian AG"
   venue: "J Biol Chem. 1999, 274(39):27875-84."
+  journal: "J Biol Chem"
   year: 1999
   link: "https://doi.org/10.1074/jbc.274.39.27875"
   jz: false
@@ -988,6 +1095,7 @@
 - title: "The V3 loop-mimicking pseudopeptide 5[Kpsi(CH2N)PR]-TASP inhibits HIV infection in primary macrophage cultures"
   authors: "Seddiki N, Nisole S, Krust B, Callebaut C, Guichard G, Muller S, Briand JP, Hovanessian AG"
   venue: "AIDS Res Hum Retroviruses. 1999, 15(4):381-90."
+  journal: "AIDS Res Hum Retroviruses"
   year: 1999
   link: "https://doi.org/10.1089/088922299311358"
   jz: false
@@ -997,6 +1105,7 @@
 - title: "Spontaneous mutations in the env gene of the human immunodeficiency virus type 1 NDK isolate are associated with a CD4-independent entry phenotype"
   authors: "Dumonceaux J, Nisole S, Chanel C, Quivet L, Amara A, Baleux F, Briand P, Hazan U"
   venue: "J Virol. 1998, 72(1):512-9."
+  journal: "J Virol"
   year: 1998
   link: "https://doi.org/10.1128/jvi.72.1.512-519.1998"
   jz: false

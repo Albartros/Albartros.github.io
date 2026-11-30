@@ -1,5 +1,4 @@
 {% assign p = site.data.profile %}
-{% assign g = site.data.group %}
 <footer class="footer">
     <div class="footer__inner">
         <div class="footer__top">
@@ -23,16 +22,13 @@
                     {% for link in p.links %}
                     <li><a href="{{ link.url }}"{% unless link.url contains 'mailto:' %} rel="noopener"{% endunless %}>{{ link.label }}</a></li>
                     {% endfor %}
-                    {% if p.group_url %}
-                    <li><a href="{{ p.group_url }}" rel="noopener">{{ p.group }}</a></li>
-                    {% endif %}
                 </ul>
             </div>
         </div>
 
         <div class="footer__bottom">
             <span>© {{ 'now' | date: '%Y' }} {{ p.name }}</span>
-            <span>{{ g.location.institute }} · {{ g.location.city }}</span>
+            <span>{{ p.affiliation }} · {{ p.city }}</span>
             <span>Built with <a href="https://jekyllrb.com" rel="noopener">Jekyll</a>, hosted on GitHub Pages</span>
         </div>
     </div>

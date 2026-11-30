@@ -27,6 +27,12 @@
         }
     }
 
+    @include e(motif) {
+        display: block;
+        margin-bottom: 1rem;
+        width: 120px;
+    }
+
     @include e(title) {
         font-size: clamp(1.35rem, 2.6vw, 1.75rem);
         margin-bottom: 0.9rem;

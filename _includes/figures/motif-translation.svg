@@ -1,0 +1,8 @@
+<svg class="figure figure--motif" viewBox="0 0 120 64" fill="none" aria-hidden="true" focusable="false">
+  <path class="f-stroke" d="M4 44h112"/>
+  <ellipse class="f-stroke" cx="52" cy="34" rx="17" ry="12"/>
+  <ellipse class="f-stroke" cx="52" cy="46" rx="13" ry="8"/>
+  <path class="f-stroke" d="M52 22c0-10 10-10 10-18"/>
+  <circle class="f-dot" cx="62" cy="4" r="3.2"/>
+  <path class="f-faint" d="M10 44v6M22 44v6M34 44v6M86 44v6M98 44v6M110 44v6"/>
+</svg>

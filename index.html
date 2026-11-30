@@ -2,12 +2,13 @@
 layout: default
 title: Jim Zoladek
 description: >-
-  Virologist working on RNA viruses, mosquito-borne flaviviruses and the
-  interferon-stimulated genes that control viral translation.
+  Virologist at IRIM, Montpellier. RNA viruses, mosquito-borne flaviviruses and
+  the interferon-stimulated genes that control viral translation.
 ---
 
 {% assign p = site.data.profile %}
 {% assign r = site.data.research %}
+{% assign n = site.data.network %}
 {% assign pubs = site.data.publications %}
 {% assign mine = pubs | where: "jz", true %}
 
@@ -16,7 +17,7 @@ description: >-
         <div>
             <span class="hero__eyebrow">{{ p.affiliation_short }}</span>
             <h1 class="hero__title">{{ p.name }}</h1>
-            <p class="hero__role">{{ p.role }} · {{ p.group }}</p>
+            <p class="hero__role">{{ p.role }} · {{ p.city }}</p>
             <p class="hero__pitch">{{ p.pitch }}</p>
 
             <div class="hero__actions">
@@ -35,19 +36,11 @@ description: >-
             </ul>
         </div>
 
-        <div class="hero__panel">
-            {% include metrics.html %}
-            <hr style="background-color: rgba(255,255,255,.14); margin: 1.4rem 0;">
-            <ul class="profiles">
-                {% for link in p.links %}
-                <li>
-                    <a class="profiles__link" href="{{ link.url }}"
-                        {% unless link.url contains 'mailto:' %}rel="noopener"{% endunless %}>
-                        <i class="{{ link.icon }}" aria-hidden="true"></i> {{ link.label }}
-                    </a>
-                </li>
-                {% endfor %}
-            </ul>
+        <div class="hero__figure">
+            {% if p.portrait %}
+            <img class="hero__portrait" src="{{ p.portrait | relative_url }}" alt="{{ p.name }}">
+            {% endif %}
+            {% include figures/hero.svg %}
         </div>
     </div>
 </header>
@@ -64,7 +57,8 @@ description: >-
         <div class="grid grid--2">
             {% for axis in r.axes limit: 4 %}
             <article class="card card--hover axis">
-                <span class="axis__icon"><i class="{{ axis.icon }}" aria-hidden="true"></i></span>
+                {% capture motif %}figures/motif-{{ axis.id }}.svg{% endcapture %}
+                <span class="axis__motif">{% include {{ motif }} %}</span>
                 <h3 class="axis__title">{{ axis.title }}</h3>
                 <p class="axis__text">{{ axis.text | truncatewords: 42 }}</p>
                 <a class="arrow-link" href="{{ '/research/' | relative_url }}#{{ axis.id }}">
@@ -79,29 +73,58 @@ description: >-
 <!-- Selected publications ----------------------------------------------- -->
 <section class="section section--alt">
     <div class="wrap wrap--wide">
+        <div class="section__head">
+            <span class="section__eyebrow">Selected work</span>
+            <h2>Papers that carry the story</h2>
+            <p class="section__lead">Hover a cover to pick it up.</p>
+        </div>
+
+        {% assign spotlight = mine | sort: "citations" | reverse %}
+        <div class="shelf">
+            {% for pub in spotlight limit: 5 %}
+            <div class="shelf__item">
+                {% if pub.link %}<a href="{{ pub.link }}" rel="noopener">{% endif %}
+                {% include cover.html pub=pub size="lg" %}
+                {% if pub.link %}</a>{% endif %}
+                <span class="shelf__caption">
+                    {% if pub.link %}<a href="{{ pub.link }}" rel="noopener">{{ pub.title | truncatewords: 12 }}</a>
+                    {% else %}{{ pub.title | truncatewords: 12 }}{% endif %}
+                    <span class="shelf__journal">{{ pub.journal }} · {{ pub.year }}</span>
+                </span>
+            </div>
+            {% endfor %}
+        </div>
+
+        <p style="margin-top: 2.5rem;">
+            <a class="button button--outline" href="{{ '/publications/' | relative_url }}">
+                All publications <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </a>
+        </p>
+    </div>
+</section>
+
+<!-- Collaborations ------------------------------------------------------- -->
+<section class="section">
+    <div class="wrap wrap--wide">
         <div class="split">
             <div>
                 <div class="section__head">
-                    <span class="section__eyebrow">Selected work</span>
-                    <h2>Papers that carry the story</h2>
+                    <span class="section__eyebrow">Collaborations</span>
+                    <h2>Work done with other labs</h2>
+                    <p class="section__lead">{{ n.intro }}</p>
                 </div>
 
-                {% assign spotlight = mine | sort: "citations" | reverse %}
-                {% for pub in spotlight limit: 5 %}
-                <article class="highlight">
-                    <h3 class="highlight__title">
-                        {% if pub.link %}<a href="{{ pub.link }}" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}
-                    </h3>
-                    <p class="highlight__meta">
-                        {{ pub.venue }}{% if pub.citations %} · {{ pub.citations }} citation{% if pub.citations > 1 %}s{% endif %}{% endif %}
-                    </p>
-                    <p class="highlight__authors">{{ pub.authors }}</p>
-                </article>
-                {% endfor %}
+                <ul class="partners">
+                    {% for c in n.collaborations %}
+                    <li class="partners__item">
+                        {{ c.name }} <span class="partners__place">{{ c.place | split: ',' | last }}</span>
+                    </li>
+                    {% endfor %}
+                </ul>
 
-                <p style="margin-top: 2.5rem;">
-                    <a class="button button--outline" href="{{ '/publications/' | relative_url }}">
-                        All publications <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                <p style="margin-top: 2rem;">
+                    <a class="arrow-link" href="{{ '/collaborations/' | relative_url }}">
+                        Collaborations, grants and awards <i class="fas fa-arrow-right" aria-hidden="true"></i>
                     </a>
                 </p>
             </div>
@@ -118,30 +141,13 @@ description: >-
                         {% endfor %}
                     </ul>
                 </div>
-
-                <div class="facts">
-                    <div class="facts__row">
-                        <span class="facts__key">Group</span>
-                        <span class="facts__value">
-                            {% if p.group_url %}<a href="{{ p.group_url }}" rel="noopener">{{ p.group }}</a>{% else %}{{ p.group }}{% endif %}
-                        </span>
-                    </div>
-                    <div class="facts__row">
-                        <span class="facts__key">Affiliation</span>
-                        <span class="facts__value">{{ p.affiliation }}</span>
-                    </div>
-                    <div class="facts__row">
-                        <span class="facts__key">Fields</span>
-                        <span class="facts__value">{{ p.keywords | join: " · " }}</span>
-                    </div>
-                </div>
             </aside>
         </div>
     </div>
 </section>
 
 <!-- News ---------------------------------------------------------------- -->
-<section class="section">
+<section class="section section--alt">
     <div class="wrap wrap--wide">
         <div class="section__head">
             <span class="section__eyebrow">News</span>
@@ -166,5 +172,35 @@ description: >-
                 All news <i class="fas fa-arrow-right" aria-hidden="true"></i>
             </a>
         </p>
+    </div>
+</section>
+
+<!-- Elsewhere + metrics -------------------------------------------------- -->
+<section class="section section--tight">
+    <div class="wrap wrap--wide">
+        <div class="coda">
+            <div>
+                <span class="section__eyebrow">Elsewhere</span>
+                <ul class="profiles profiles--light" style="margin-top: .9rem;">
+                    {% for link in p.links %}
+                    <li>
+                        <a class="profiles__link" href="{{ link.url }}"
+                            {% unless link.url contains 'mailto:' %}rel="noopener"{% endunless %}>
+                            <i class="{{ link.icon }}" aria-hidden="true"></i> {{ link.label }}
+                        </a>
+                    </li>
+                    {% endfor %}
+                </ul>
+                <p class="coda__place">
+                    {{ p.affiliation }}{% if p.institution_url %} —
+                    <a href="{{ p.institution_url }}" rel="noopener">irim.cnrs.fr</a>{% endif %}<br>
+                    {{ p.city }}
+                </p>
+            </div>
+
+            <div class="coda__metrics">
+                {% include metrics.html %}
+            </div>
+        </div>
     </div>
 </section>

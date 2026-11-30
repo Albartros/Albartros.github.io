@@ -1,0 +1,24 @@
+{%- comment -%}
+Article cover with the Steam-style 3D tilt (see js/app.js).
+  include cover.html pub=<entry> size=<"lg" | omitted>
+With `cover:` set in _data/publications.yml the thumbnail is used; otherwise a
+typographic stand-in is drawn from the title and journal.
+{%- endcomment -%}
+{%- assign pub = include.pub -%}
+<span class="cover{% if include.size %} cover--{{ include.size }}{% endif %}" data-tilt>
+    <span class="cover__inner">
+        {%- if pub.cover -%}
+        <img class="cover__img" src="{{ pub.cover | relative_url }}" alt="First page of “{{ pub.title }}”"
+            loading="lazy">
+        {%- else -%}
+        <span class="cover__page" aria-hidden="true">
+            <span class="cover__journal">{{ pub.journal }}</span>
+            <span class="cover__year">{{ pub.year }}</span>
+            <span class="cover__title">{{ pub.title | truncatewords: 14 }}</span>
+            <span class="cover__rule"></span>
+            <span class="cover__body"></span>
+        </span>
+        {%- endif -%}
+        <span class="cover__sheen" aria-hidden="true"></span>
+    </span>
+</span>

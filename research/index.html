@@ -26,11 +26,9 @@ permalink: /research/
                 <span class="axes__number">{{ forloop.index | prepend: '0' | slice: -2, 2 }} —</span>
 
                 <div>
-                    <h2 class="axes__title">
-                        <i class="{{ axis.icon }}" aria-hidden="true"
-                            style="color: #0f9e8a; font-size: .8em; margin-right: .4em;"></i>
-                        {{ axis.title }}
-                    </h2>
+                    {% capture motif %}figures/motif-{{ axis.id }}.svg{% endcapture %}
+                    <span class="axes__motif">{% include {{ motif }} %}</span>
+                    <h2 class="axes__title">{{ axis.title }}</h2>
                     <p class="axes__text">{{ axis.text }}</p>
                 </div>
 

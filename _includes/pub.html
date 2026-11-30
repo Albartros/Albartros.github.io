@@ -1,21 +1,23 @@
 {%- comment -%}
 Renders one publication row.
   include pub.html pub=<entry from _data/publications.yml>
-The journal name is italicised by splitting the `venue` string on its first
-". " (or ", " when there is no period), so entries stay readable as plain YAML.
+The journal name comes from the `journal` field in the data file; the rest of
+`venue` (year, volume, pages) follows it.
 {%- endcomment -%}
 {%- assign pub = include.pub -%}
-{%- if pub.venue contains '. ' -%}
-{%- assign vparts = pub.venue | split: '. ' -%}{%- assign vsep = '. ' -%}
-{%- else -%}
-{%- assign vparts = pub.venue | split: ', ' -%}{%- assign vsep = ', ' -%}
-{%- endif -%}
-{%- assign vjournal = vparts | first -%}
-{%- assign vrest = vparts | shift | join: vsep -%}
+{%- assign vrest = pub.venue | remove_first: pub.journal -%}
 {%- assign authors = pub.authors | replace: 'Zoladek J', '<b>Zoladek J</b>' -%}
 <article class="pub" data-year="{{ pub.year }}" data-tags="{{ pub.tags | join: ' ' }}"
     data-mine="{% if pub.jz %}true{% else %}false{% endif %}">
-    <div>
+    {%- if pub.link -%}
+    <a class="pub__cover" href="{{ pub.link }}" rel="noopener" tabindex="-1" aria-hidden="true">
+        {%- include cover.html pub=pub -%}
+    </a>
+    {%- else -%}
+    <span class="pub__cover">{%- include cover.html pub=pub -%}</span>
+    {%- endif -%}
+
+    <div class="pub__main">
         <h3 class="pub__title">
             {%- if pub.link -%}
             <a href="{{ pub.link }}" rel="noopener">{{ pub.title }}</a>
@@ -24,8 +26,9 @@ The journal name is italicised by splitting the `venue` string on its first
             {%- endif -%}
         </h3>
         <p class="pub__authors">{{ authors }}</p>
-        <p class="pub__venue"><em>{{ vjournal }}</em>{% if vrest != '' %}{{ vsep }}{{ vrest }}{% endif %}</p>
+        <p class="pub__venue"><em>{{ pub.journal }}</em>{{ vrest }}</p>
     </div>
+
     <div class="pub__side">
         {%- if pub.preprint %}<span class="tag tag--warm">Preprint</span>{% endif -%}
         {%- if pub.citations %}<span class="pub__cites"><b>{{ pub.citations }}</b> citation{% if pub.citations > 1 %}s{% endif %}</span>{% endif -%}

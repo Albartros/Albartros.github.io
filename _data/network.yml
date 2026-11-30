@@ -1,0 +1,96 @@
+# ---------------------------------------------------------------------------
+# Collaborations, funding and awards.
+#
+# Entries under `grants` and `awards` marked `placeholder: true` render in a
+# muted style and are meant to be replaced — nothing here is a real record yet.
+# ---------------------------------------------------------------------------
+
+intro: >-
+  Almost none of this work is done alone. These are the groups the projects run
+  through — screens built in one lab, viruses and molecular tools in another,
+  evolutionary analysis in a third.
+
+collaborations:
+  - name: Sam J. Wilson
+    lab: Wilson lab
+    place: Cambridge Institute of Therapeutic Immunology & Infectious Disease, University of Cambridge, UK
+    url: https://www.citiid.cam.ac.uk/
+    topic: ISG expression screens and arrayed libraries
+    text: >-
+      Large-scale screens of interferon-stimulated genes against flaviviruses.
+      The screening work behind MITD1 and the ISG20-resistance studies was built
+      on this collaboration.
+
+  - name: Karim Majzoub
+    lab: Institut de Génétique Moléculaire de Montpellier (IGMM), CNRS
+    place: Montpellier, France
+    url: https://www.igmm.cnrs.fr/
+    topic: RNA virus–host interactions and translation
+    text: >-
+      Local collaboration on how viral RNAs are translated and how host factors
+      intercept that step.
+
+  - name: Lucie Etienne
+    lab: Centre International de Recherche en Infectiologie (CIRI)
+    place: Lyon, France
+    topic: Evolutionary genomics of restriction factors
+    text: >-
+      Comparative and evolutionary analysis of antiviral genes across species —
+      the SAMD9L work grew out of this.
+
+  - name: Julien Pompon
+    lab: MIVEGEC, IRD
+    place: Montpellier, France
+    topic: Mosquito saliva and transmission
+    text: >-
+      What happens in the skin in the first hours after an infectious bite, and
+      how saliva components shape the early interferon response.
+
+  - name: Étienne Decroly · Jean-Christophe Paillart
+    lab: AFMB, Marseille · IBMC, Strasbourg
+    place: France
+    topic: Viral RNA chemistry and methylation
+    text: >-
+      RNA structure, 2′-O-methylation and the biochemistry behind resistance to
+      antiviral nucleases.
+
+  - name: Sébastien Nisole
+    lab: Centre Armand-Frappier Santé Biotechnologie, INRS
+    place: Laval, Québec, Canada
+    url: https://www.nisolelab.com
+    topic: Antiviral innate immunity
+    text: >-
+      My PhD and postdoctoral host lab, now in Québec, and a continuing
+      collaboration on interferon-stimulated genes and flaviviruses.
+
+  - name: Philippe V. Afonso · Nolwenn Jouvenet
+    lab: Institut Pasteur
+    place: Paris, France
+    topic: Flavivirus entry and claudins
+    text: >-
+      Earlier work on how Zika virus crosses endothelial barriers and on
+      claudin-derived fusion inhibitors.
+
+# --- Funding -------------------------------------------------------------
+# Replace these with the real records; delete `placeholder: true` once real.
+grants:
+  - title: Postdoctoral fellowship
+    funder: Funding body
+    period: 20XX–20XX
+    role: Fellow
+    text: Fellowship supporting the current project.
+    placeholder: true
+
+  - title: Project grant
+    funder: Funding body
+    period: 20XX–20XX
+    role: Participant
+    text: Project on interferon-stimulated genes and flavivirus replication.
+    placeholder: true
+
+awards:
+  - title: Award or prize
+    funder: Awarding society
+    period: 20XX
+    text: Add prizes, travel awards and selected talks here.
+    placeholder: true

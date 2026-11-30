@@ -1,0 +1,8 @@
+<svg class="figure figure--motif" viewBox="0 0 120 64" fill="none" aria-hidden="true" focusable="false">
+  <path class="f-faint" d="M4 40h112M4 50h112M4 60h112"/>
+  <path class="f-stroke" d="M86 6L58 38"/>
+  <path class="f-stroke" d="M86 6l10-2-2 10"/>
+  <circle class="f-stroke" cx="50" cy="44" r="9"/>
+  <path class="f-dot-group" d="M30 30h0M38 22h0"/>
+  <circle class="f-dot" cx="30" cy="30" r="3"/><circle class="f-dot" cx="40" cy="20" r="2.4"/>
+</svg>
