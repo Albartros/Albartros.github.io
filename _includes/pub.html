@@ -7,8 +7,7 @@ The journal name comes from the `journal` field in the data file; the rest of
 {%- assign pub = include.pub -%}
 {%- assign vrest = pub.venue | remove_first: pub.journal -%}
 {%- assign authors = pub.authors | replace: 'Zoladek J', '<b>Zoladek J</b>' -%}
-<article class="pub" data-year="{{ pub.year }}" data-tags="{{ pub.tags | join: ' ' }}"
-    data-mine="{% if pub.jz %}true{% else %}false{% endif %}">
+<article class="pub" data-year="{{ pub.year }}" data-tags="{{ pub.tags | join: ' ' }}">
     {%- if pub.link -%}
     <a class="pub__cover" href="{{ pub.link }}" rel="noopener" tabindex="-1" aria-hidden="true">
         {%- include cover.html pub=pub -%}

@@ -1,10 +1,10 @@
 /**
- * 1. Publication filters: scope (my papers / everything) × topic.
+ * 1. Publication filter by topic.
  * 2. Steam-style 3D tilt on article covers.
  * Both are progressive enhancements — the page works without them.
  */
 
-/* --- Publication filters ------------------------------------------------ */
+/* --- Publication filter ------------------------------------------------- */
 (function () {
     "use strict";
 
@@ -17,12 +17,11 @@
     var items = Array.prototype.slice.call(list.querySelectorAll(".pub"));
     var groups = Array.prototype.slice.call(list.querySelectorAll(".pubs__group"));
 
-    var state = { scope: "mine", topic: "all" };
+    var topic = "all";
 
     function matches(item) {
-        if (state.scope === "mine" && item.dataset.mine !== "true") return false;
-        if (state.topic === "all") return true;
-        return (item.dataset.tags || "").split(" ").indexOf(state.topic) !== -1;
+        if (topic === "all") return true;
+        return (item.dataset.tags || "").split(" ").indexOf(topic) !== -1;
     }
 
     function apply() {
@@ -52,12 +51,10 @@
         var button = event.target.closest(".filters__button");
         if (!button) return;
 
-        var key = button.dataset.scope ? "scope" : button.dataset.topic ? "topic" : null;
-        if (!key) return;
+        if (!button.dataset.topic) return;
+        topic = button.dataset.topic;
 
-        state[key] = button.dataset[key];
-
-        // keep one active button per group
+        // keep one active button
         Array.prototype.forEach.call(button.parentNode.querySelectorAll(".filters__button"), function (sibling) {
             sibling.classList.toggle("filters__button--active", sibling === button);
         });

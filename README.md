@@ -11,7 +11,7 @@ Nothing on the site is hard-coded in HTML; every page reads from `_data/`:
 | --- | --- |
 | `_data/profile.yml` | Name, affiliation, pitch, profile links, Scholar metrics |
 | `_data/research.yml` | Research axes, model viruses, methods |
-| `_data/publications.yml` | Full publication list (see fields below) |
+| `_data/publications.yml` | Publication list — Jim's own papers only (see fields below) |
 | `_data/network.yml` | Collaborations, grants and awards |
 | `_data/news.yml` | News timeline (`kind`: `paper`, `talk`, `award`, `lab`) |
 | `_data/navigation.yml` | Top navigation |
@@ -27,8 +27,6 @@ pages group it by `year` on their own:
   venue: "J Virol. 2027, 101(1):e00001-27."
   year: 2027
   link: "https://doi.org/10.1128/jvi.00001-27"
-  jz: true            # co-authored by Jim — drives the "My papers" filter
-  lab: true           # Nisole Lab publication
   featured: true      # optional, highlights it
   preprint: true      # optional, adds a Preprint badge
   citations: 0        # optional, Google Scholar snapshot

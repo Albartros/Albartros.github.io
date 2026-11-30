@@ -4,29 +4,18 @@ title: Publications
 eyebrow: Publications
 heading: Publications
 lead: >-
-  Peer-reviewed articles, reviews and preprints. Filter by topic, or narrow it
-  to the papers I co-authored.
+  Peer-reviewed articles, reviews and preprints I have co-authored. Filter by
+  topic.
 permalink: /publications/
 ---
 
 {% assign pubs = site.data.publications %}
-{% assign mine = pubs | where: "jz", true %}
 {% assign years = pubs | map: "year" | uniq | sort | reverse %}
 {% assign topics = "arboviruses,translation,innate-immunity,retroviruses,coronaviruses" | split: "," %}
 
 <section class="section">
     <div class="wrap wrap--wide">
         <div class="filters" data-pub-filters>
-            <div class="filters__group">
-                <span class="filters__label">Scope</span>
-                <button class="filters__button filters__button--active" data-scope="mine" type="button">
-                    My papers ({{ mine | size }})
-                </button>
-                <button class="filters__button" data-scope="all" type="button">
-                    With collaborators ({{ pubs | size }})
-                </button>
-            </div>
-
             <div class="filters__group">
                 <span class="filters__label">Topic</span>
                 <button class="filters__button filters__button--active" data-topic="all" type="button">All</button>
@@ -59,7 +48,6 @@ permalink: /publications/
         <hr>
 
         <p style="color: #71858f; font-size: .88rem;">
-            “With collaborators” widens the list to the work of the labs I publish with.
             Author names are listed as published; <b>bold</b> marks my own.
             Citation counts are a manual Google&nbsp;Scholar snapshot
             ({{ site.data.profile.metrics.as_of }}) and will drift.

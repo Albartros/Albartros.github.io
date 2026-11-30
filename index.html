@@ -10,7 +10,6 @@ description: >-
 {% assign r = site.data.research %}
 {% assign n = site.data.network %}
 {% assign pubs = site.data.publications %}
-{% assign mine = pubs | where: "jz", true %}
 
 <header class="hero">
     <div class="hero__inner">
@@ -25,7 +24,7 @@ description: >-
                     Research <i class="fas fa-arrow-right" aria-hidden="true"></i>
                 </a>
                 <a class="button button--ghost" href="{{ '/publications/' | relative_url }}">
-                    {{ mine | size }} publications
+                    {{ pubs | size }} publications
                 </a>
             </div>
 
@@ -83,7 +82,7 @@ description: >-
             <p class="section__lead">Hover a cover to pick it up.</p>
         </div>
 
-        {% assign spotlight = mine | sort: "citations" | reverse %}
+        {% assign spotlight = pubs | sort: "citations" | reverse %}
         <div class="shelf">
             {% for pub in spotlight limit: 5 %}
             <div class="shelf__item">
