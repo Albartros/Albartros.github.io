@@ -32,7 +32,7 @@
             align-items: center;
             display: grid;
             gap: 3.5rem;
-            grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+            grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
             padding-bottom: 6rem;
             padding-top: 6rem;
         }
@@ -100,12 +100,13 @@
 
     /* right-hand illustration */
     @include e(figure) {
-        display: none;
+        display: block;
+        margin-top: 2.5rem;
+        width: 100%;
 
         @include b(l) {
-            display: block;
             justify-self: center;
-            width: 100%;
+            margin-top: 0;
         }
     }
 

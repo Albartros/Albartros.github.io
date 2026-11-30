@@ -53,6 +53,12 @@ prompts to fill in, not real records. Remove the flag once the entry is real.
 - **Illustrations** — inline SVG line art in `_includes/figures/`, coloured by
   `_sass/pages/_figure.scss`. `motif-<axis id>.svg` must match an axis `id` in
   `_data/research.yml`.
+- **Hero animation** — `_includes/figures/cycle.svg` plus `_sass/pages/_cycle.scss`
+  follow one viral RNA through translation, replication and packaging. Every
+  animation shares the `$cycle` duration and starts and ends in the same state,
+  so the scene loops without a seam; change `$cycle` to retime the whole thing.
+  Paint lives on the SVG elements (CSS cannot reach into `<use>` shadow trees),
+  CSS owns motion only. Motion stops under `prefers-reduced-motion`.
 
 ## Local development
 

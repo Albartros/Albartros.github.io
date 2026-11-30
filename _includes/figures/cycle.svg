@@ -1,0 +1,118 @@
+<svg class="figure figure--cycle" viewBox="0 52 560 348" role="img"
+  aria-labelledby="cycleTitle cycleDesc" preserveAspectRatio="xMidYMid meet">
+  <title id="cycleTitle">The flavivirus RNA cycle</title>
+  <desc id="cycleDesc">A single viral RNA is translated by ribosomes on the endoplasmic reticulum membrane. The
+    proteins it makes build a replication compartment — an invagination of that membrane — where the RNA is copied
+    many times. One copy returns to the ribosomes for another round of translation while the others are packaged
+    into new virions that bud away. In the cytoplasm, interferon-induced nucleases cut free viral RNA apart.</desc>
+
+  <!-- ============================ membrane ============================ -->
+  <g class="fv-membrane">
+    <path class="fv-slab" d="M8 244C104 244 152 244 210 244A65.5 65.5 0 1 0 330 244C390 244 470 244 552 244"
+      fill="none" stroke="#a9c6d6" stroke-opacity=".12" stroke-width="17"/>
+    <path class="fv-leaflet" d="M8 252C104 252 150 252 206 252A70 70 0 1 0 334 252C392 252 470 252 552 252"/>
+    <path class="fv-leaflet" d="M8 236C104 236 154 236 214 236A61 61 0 1 0 326 236C390 236 470 236 552 236"/>
+    <path class="fv-leaflet" d="M214 236c13 10 21 20 23 33"/>
+    <path class="fv-leaflet" d="M326 236c-13 10-21 20-23 33"/>
+    <g class="fv-mp" fill="#7f9fc4" fill-opacity=".8">
+      <circle cx="60" cy="244" r="5"/><circle cx="104" cy="244" r="5"/><circle cx="182" cy="244" r="5"/>
+      <circle cx="356" cy="244" r="5"/><circle cx="430" cy="244" r="5"/><circle cx="516" cy="244" r="5"/>
+      <circle cx="222" cy="300" r="5"/><circle cx="318" cy="300" r="5"/>
+    </g>
+  </g>
+
+  <!-- replication compartment, built once the viral proteins arrive -->
+  <circle class="fv-compartment" cx="270" cy="297" r="56"/>
+
+  <!-- ====================== translation, round 1 ====================== -->
+  <g class="fv-ribo fv-ribo--a" transform="translate(140 222)">
+    <ellipse cx="0" cy="-5.5" rx="13" ry="9" fill="#17404f" stroke="#cfe3ea" stroke-opacity=".8" stroke-width="1.6"/>
+    <ellipse cx="0" cy="6" rx="10" ry="6.5" fill="#17404f" stroke="#cfe3ea" stroke-opacity=".8" stroke-width="1.6"/>
+  </g>
+  <path class="fv-chain fv-chain--a" d="M140 231c0 11 11 13 11 24s-11 12-11 23"/>
+
+  <!-- the proteins that first round makes, which shape the compartment -->
+  <g class="fv-protein fv-protein--1"><circle r="5.5" fill="#f0a868"/></g>
+  <g class="fv-protein fv-protein--2"><circle r="5.5" fill="#f0a868"/></g>
+  <g class="fv-protein fv-protein--3"><circle r="5.5" fill="#f0a868"/></g>
+
+  <!-- ====================== translation, round 2 ====================== -->
+  <g class="fv-ribo fv-ribo--b" transform="translate(404 222)">
+    <ellipse cx="0" cy="-5.5" rx="13" ry="9" fill="#17404f" stroke="#cfe3ea" stroke-opacity=".8" stroke-width="1.6"/>
+    <ellipse cx="0" cy="6" rx="10" ry="6.5" fill="#17404f" stroke="#cfe3ea" stroke-opacity=".8" stroke-width="1.6"/>
+  </g>
+  <path class="fv-chain fv-chain--b" d="M404 231c0 11 11 13 11 24s-11 12-11 23"/>
+
+  <!-- ====================== the RNA we follow ========================= -->
+  <g class="fv-track"><g class="fv-rna fv-rna--lead">
+      <path d="M-17 0q4.5-7 9 0t9 0 9 0" fill="none" stroke="#5ee0cb" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="-17" cy="0" r="2.8" fill="#5ee0cb"/>
+    </g></g>
+
+  <!-- copies made inside the compartment -->
+  <g class="fv-copy fv-copy--1"><g class="fv-rna">
+      <path d="M-17 0q4.5-7 9 0t9 0 9 0" fill="none" stroke="#5ee0cb" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="-17" cy="0" r="2.8" fill="#5ee0cb"/>
+    </g></g>
+  <g class="fv-copy fv-copy--2"><g class="fv-rna">
+      <path d="M-17 0q4.5-7 9 0t9 0 9 0" fill="none" stroke="#5ee0cb" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="-17" cy="0" r="2.8" fill="#5ee0cb"/>
+    </g></g>
+  <g class="fv-copy fv-copy--3"><g class="fv-rna">
+      <path d="M-17 0q4.5-7 9 0t9 0 9 0" fill="none" stroke="#5ee0cb" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="-17" cy="0" r="2.8" fill="#5ee0cb"/>
+    </g></g>
+
+  <!-- ===================== assembly into virions ====================== -->
+  <g class="fv-virion fv-virion--1">
+    <g class="fv-virion-spikes">
+      <path d="M0-12v-5M8.5-8.5l3.5-3.5M12 0h5M8.5 8.5l3.5 3.5M0 12v5M-8.5 8.5l-3.5 3.5M-12 0h-5M-8.5-8.5l-3.5-3.5"
+        fill="none" stroke="#9db4e6" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+    <circle r="12" fill="#4b63a8" stroke="#9db4e6" stroke-width="1.4"/>
+    <circle r="5.5" fill="#9db4e6" fill-opacity=".6"/>
+  </g>
+  <g class="fv-virion fv-virion--2">
+    <g class="fv-virion-spikes">
+      <path d="M0-12v-5M8.5-8.5l3.5-3.5M12 0h5M8.5 8.5l3.5 3.5M0 12v5M-8.5 8.5l-3.5 3.5M-12 0h-5M-8.5-8.5l-3.5-3.5"
+        fill="none" stroke="#9db4e6" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+    <circle r="12" fill="#4b63a8" stroke="#9db4e6" stroke-width="1.4"/>
+    <circle r="5.5" fill="#9db4e6" fill-opacity=".6"/>
+  </g>
+
+  <!-- ===================== interferon-induced decay =================== -->
+  <g class="fv-prey"><g class="fv-rna">
+      <path d="M-17 0q4.5-7 9 0t9 0 9 0" fill="none" stroke="#5ee0cb" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="-17" cy="0" r="2.8" fill="#5ee0cb"/>
+    </g></g>
+  <g class="fv-shard fv-shard--1"><path d="M-6 0q3-5 6 0t6 0" fill="none" stroke="#5ee0cb" stroke-width="2.2" stroke-linecap="round"/></g>
+  <g class="fv-shard fv-shard--2"><path d="M-6 0q3-5 6 0t6 0" fill="none" stroke="#5ee0cb" stroke-width="2.2" stroke-linecap="round"/></g>
+  <g class="fv-shard fv-shard--3"><path d="M-5 0q2.5-4 5 0t5 0" fill="none" stroke="#5ee0cb" stroke-width="2.2" stroke-linecap="round"/></g>
+
+  <g class="fv-enzyme fv-enzyme--1">
+    <path class="fv-jaw fv-jaw--top" d="M0 0 11-9A14 14 0 0 0-14 0Z" fill="#ef7f91"/>
+    <path class="fv-jaw fv-jaw--bottom" d="M0 0 11 9A14 14 0 0 1-14 0Z" fill="#e26a7e"/>
+    <circle cx="-6" cy="0" r="2.2" fill="#07202b" fill-opacity=".55"/>
+  </g>
+  <g class="fv-enzyme fv-enzyme--2">
+    <path class="fv-jaw fv-jaw--top" d="M0 0 11-9A14 14 0 0 0-14 0Z" fill="#ef7f91"/>
+    <path class="fv-jaw fv-jaw--bottom" d="M0 0 11 9A14 14 0 0 1-14 0Z" fill="#e26a7e"/>
+    <circle cx="-6" cy="0" r="2.2" fill="#07202b" fill-opacity=".55"/>
+  </g>
+
+  <!-- ============================= labels ============================= -->
+  <g class="fv-label">
+    <path class="fv-leader" d="M150 172v30"/>
+    <text x="20" y="166">Translation on the ER membrane</text>
+
+    <path class="fv-leader" d="M246 92c-14 8-26 12-34 14"/>
+    <text x="252" y="88">ISG-mediated RNA decay</text>
+
+    <path class="fv-leader" d="M270 358v16"/>
+    <text x="270" y="390" text-anchor="middle">Replication compartment</text>
+
+    <path class="fv-leader" d="M506 374c0-12 2-20 8-28"/>
+    <text x="548" y="390" text-anchor="end">Assembly of new virions</text>
+  </g>
+</svg>

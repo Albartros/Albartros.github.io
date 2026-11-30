@@ -1,0 +1,688 @@
+/**
+ * Animated flavivirus cycle (_includes/figures/cycle.svg).
+ *
+ * One RNA is followed around a closed path: translation on the ER membrane →
+ * the proteins it makes build a replication compartment → the RNA is copied →
+ * one copy returns to the ribosomes, the others are packaged into virions.
+ * Interferon-induced nucleases chew free RNA in the cytoplasm.
+ *
+ * Every animation shares $cycle as its duration and starts and ends in the
+ * same state, so the whole scene loops seamlessly.
+ */
+
+$cycle: 22s;
+$fv-rna: #5ee0cb;
+$fv-membrane: #a9c6d6;
+$fv-protein: #f0a868;
+$fv-enzyme: #ef7f91;
+$fv-shell: #4b63a8;
+$fv-spike: #9db4e6;
+
+.figure--cycle {
+    overflow: visible;
+
+    /* --- static scenery (paint lives on the SVG; these are tweaks) ----- */
+    .fv-leaflet {
+        fill: none;
+        stroke: rgba(169, 198, 214, 0.55);
+        stroke-width: 3;
+        stroke-linecap: round;
+    }
+
+    .fv-chain {
+        fill: none;
+        stroke: $fv-protein;
+        stroke-width: 2.2;
+        stroke-linecap: round;
+        stroke-dasharray: 60;
+        stroke-dashoffset: 60;
+        opacity: 0;
+    }
+
+    .fv-compartment {
+        fill: rgba(94, 224, 203, 0.1);
+        stroke: rgba(94, 224, 203, 0.45);
+        stroke-width: 1.4;
+        stroke-dasharray: 4 7;
+        opacity: 0;
+    }
+
+    .fv-leader {
+        fill: none;
+        stroke: rgba(255, 255, 255, 0.22);
+        stroke-width: 1;
+    }
+
+    .fv-label text {
+        fill: rgba(243, 247, 248, 0.58);
+        font-family: $font-sans;
+        font-size: 11px;
+        letter-spacing: 0.04em;
+    }
+
+    /* --- movers --------------------------------------------------------- */
+    .fv-track,
+    .fv-copy,
+    .fv-protein,
+    .fv-virion,
+    .fv-enzyme {
+        offset-rotate: 0deg;
+    }
+
+    .fv-track {
+        offset-path: path(
+            "M70 120C94 154 112 190 140 222C170 230 210 226 246 238C258 246 264 256 270 272C272 284 270 292 270 300C270 286 272 278 272 268C284 248 330 232 404 222C436 206 452 160 452 118C452 88 330 70 200 78C128 83 72 98 70 120Z"
+        );
+        animation: fv-journey $cycle linear infinite;
+    }
+
+    .fv-rna--lead {
+        animation: fv-lead-breathe $cycle ease-in-out infinite;
+    }
+
+    .fv-ribo {
+        transform-box: view-box;
+        transform-origin: 0 0;
+    }
+
+    .fv-ribo--a {
+        animation: fv-ribo-a $cycle ease-in-out infinite;
+    }
+
+    .fv-ribo--b {
+        animation: fv-ribo-b $cycle ease-in-out infinite;
+    }
+
+    .fv-chain--a {
+        animation: fv-chain-a $cycle ease-out infinite;
+    }
+
+    .fv-chain--b {
+        animation: fv-chain-b $cycle ease-out infinite;
+    }
+
+    .fv-protein {
+        opacity: 0;
+        offset-path: path("M140 198C182 172 238 192 262 248");
+        animation: fv-protein-run $cycle ease-in-out infinite;
+    }
+
+    .fv-protein--2 {
+        offset-path: path("M140 198C176 186 230 206 258 252");
+        animation-delay: -21.1s;
+    }
+
+    .fv-protein--3 {
+        offset-path: path("M140 198C190 164 248 184 266 246");
+        animation-delay: -20.6s;
+    }
+
+    .fv-compartment {
+        animation: fv-compartment $cycle ease-in-out infinite;
+        transform-origin: 270px 297px;
+    }
+
+    /* copies made inside the compartment */
+    /* no transform-origin here: with offset-path, offset-anchor follows it
+       and the copies would be pushed off the path */
+    .fv-copy {
+        opacity: 0;
+    }
+
+    .fv-copy--1 {
+        transform: translate(246px, 312px);
+        transform-box: view-box;
+        transform-origin: 0 0;
+        animation: fv-copy-born $cycle ease-out infinite;
+    }
+
+    .fv-copy--2 {
+        offset-path: path(
+            "M264 320C264 292 278 258 300 244C342 216 424 220 462 252C474 264 478 280 478 294"
+        );
+        animation: fv-copy-ship $cycle ease-in-out infinite;
+    }
+
+    .fv-copy--3 {
+        offset-path: path(
+            "M288 310C292 284 300 258 320 246C360 222 428 228 460 258C470 268 476 282 478 294"
+        );
+        animation: fv-copy-ship $cycle ease-in-out infinite;
+        animation-delay: -20.6s;
+    }
+
+    /* assembled particles leaving the scene */
+    .fv-virion {
+        opacity: 0;
+        offset-path: path("M478 296C498 312 514 332 526 358");
+        animation: fv-virion-go $cycle ease-in infinite;
+    }
+
+    .fv-virion--2 {
+        offset-path: path("M478 296C504 302 522 318 536 340");
+        animation-delay: -20.1s;
+    }
+
+    .fv-virion-spikes {
+        transform-origin: center;
+        animation: fv-spin 5.5s linear infinite;
+    }
+
+    /* interferon-induced decay */
+    .fv-prey {
+        transform: translate(200px, 110px);
+        transform-box: view-box;
+        transform-origin: 0 0;
+        animation: fv-prey $cycle ease-in-out infinite;
+    }
+
+    .fv-shard {
+        opacity: 0;
+        offset-rotate: 0deg;
+        offset-path: path("M196 108C180 92 160 84 138 82");
+        animation: fv-shard $cycle ease-out infinite;
+    }
+
+    .fv-shard--2 {
+        offset-path: path("M202 112C208 92 220 76 240 66");
+        animation-delay: -21.6s;
+    }
+
+    .fv-shard--3 {
+        offset-path: path("M204 116C218 120 236 128 248 142");
+        animation-delay: -21.2s;
+    }
+
+    .fv-enzyme {
+        opacity: 0;
+    }
+
+    .fv-enzyme--1 {
+        offset-path: path(
+            "M-40 54C48 50 118 80 174 106C190 114 196 122 196 132C196 170 120 206 30 220"
+        );
+        animation: fv-enzyme-1 $cycle ease-in-out infinite;
+    }
+
+    .fv-enzyme--2 {
+        offset-path: path(
+            "M612 148C524 150 430 190 352 232C336 240 326 246 320 252C336 268 430 276 612 252"
+        );
+        animation: fv-enzyme-2 $cycle ease-in-out infinite;
+    }
+
+    .fv-jaw--top {
+        transform-origin: -5px 0;
+        animation: fv-chomp-top 1s ease-in-out infinite;
+    }
+
+    .fv-jaw--bottom {
+        transform-origin: -5px 0;
+        animation: fv-chomp-bottom 1s ease-in-out infinite;
+    }
+}
+
+/* --- keyframes ---------------------------------------------------------- */
+
+/* The followed RNA. Distances are measured along the closed path:
+   12.35% = ribosome A · 30.09% = compartment · 47.53% = ribosome B. */
+@keyframes fv-journey {
+    0% {
+        offset-distance: 0%;
+    }
+
+    10% {
+        offset-distance: 12.35%;
+        animation-timing-function: ease-in-out;
+    }
+
+    26% {
+        offset-distance: 12.35%;
+    }
+
+    34% {
+        offset-distance: 30.09%;
+        animation-timing-function: ease-in-out;
+    }
+
+    54% {
+        offset-distance: 30.09%;
+    }
+
+    62% {
+        offset-distance: 47.53%;
+        animation-timing-function: ease-in-out;
+    }
+
+    76% {
+        offset-distance: 47.53%;
+    }
+
+    86% {
+        offset-distance: 59.49%;
+        animation-timing-function: ease-in-out;
+    }
+
+    100% {
+        offset-distance: 100%;
+    }
+}
+
+/* the strand flexes while a ribosome runs along it */
+@keyframes fv-lead-breathe {
+    0%,
+    8%,
+    28%,
+    60%,
+    78%,
+    100% {
+        transform: scaleX(1);
+    }
+
+    12%,
+    24% {
+        transform: scaleX(0.86);
+    }
+
+    64%,
+    74% {
+        transform: scaleX(0.86);
+    }
+}
+
+@keyframes fv-ribo-a {
+    0%,
+    9%,
+    28%,
+    100% {
+        opacity: 0.55;
+        transform: translate(140px, 222px) scale(1);
+    }
+
+    12%,
+    24% {
+        opacity: 1;
+        transform: translate(140px, 222px) scale(1.12);
+    }
+}
+
+@keyframes fv-ribo-b {
+    0%,
+    60%,
+    79%,
+    100% {
+        opacity: 0.55;
+        transform: translate(404px, 222px) scale(1);
+    }
+
+    64%,
+    76% {
+        opacity: 1;
+        transform: translate(404px, 222px) scale(1.12);
+    }
+}
+
+@keyframes fv-chain-a {
+    0%,
+    11% {
+        stroke-dashoffset: 60;
+        opacity: 0;
+    }
+
+    13% {
+        opacity: 1;
+    }
+
+    22% {
+        stroke-dashoffset: 0;
+        opacity: 1;
+    }
+
+    30% {
+        stroke-dashoffset: 0;
+        opacity: 0;
+    }
+
+    31%,
+    100% {
+        stroke-dashoffset: 60;
+        opacity: 0;
+    }
+}
+
+@keyframes fv-chain-b {
+    0%,
+    63% {
+        stroke-dashoffset: 60;
+        opacity: 0;
+    }
+
+    65% {
+        opacity: 1;
+    }
+
+    74% {
+        stroke-dashoffset: 0;
+        opacity: 1;
+    }
+
+    82% {
+        stroke-dashoffset: 0;
+        opacity: 0;
+    }
+
+    83%,
+    100% {
+        stroke-dashoffset: 60;
+        opacity: 0;
+    }
+}
+
+/* viral proteins travel to the membrane and shape the compartment */
+@keyframes fv-protein-run {
+    0%,
+    20% {
+        offset-distance: 0%;
+        opacity: 0;
+    }
+
+    23% {
+        opacity: 1;
+    }
+
+    33% {
+        offset-distance: 100%;
+        opacity: 1;
+    }
+
+    37% {
+        offset-distance: 100%;
+        opacity: 0;
+    }
+
+    38%,
+    100% {
+        offset-distance: 0%;
+        opacity: 0;
+    }
+}
+
+@keyframes fv-compartment {
+    0%,
+    26% {
+        opacity: 0;
+        transform: scale(0.82);
+    }
+
+    38% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    84% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    96%,
+    100% {
+        opacity: 0;
+        transform: scale(0.82);
+    }
+}
+
+/* a copy appears beside the template, then fades as the template leaves */
+@keyframes fv-copy-born {
+    0%,
+    38% {
+        opacity: 0;
+        transform: translate(246px, 312px) scale(0.4);
+    }
+
+    44% {
+        opacity: 1;
+        transform: translate(246px, 312px) scale(1);
+    }
+
+    56% {
+        opacity: 1;
+        transform: translate(246px, 312px) scale(1);
+    }
+
+    64%,
+    100% {
+        opacity: 0;
+        transform: translate(246px, 312px) scale(0.4);
+    }
+}
+
+/* copies shipped to the assembly site */
+@keyframes fv-copy-ship {
+    0%,
+    40% {
+        offset-distance: 0%;
+        opacity: 0;
+    }
+
+    46% {
+        offset-distance: 0%;
+        opacity: 1;
+    }
+
+    68% {
+        offset-distance: 100%;
+        opacity: 1;
+    }
+
+    73% {
+        offset-distance: 100%;
+        opacity: 0;
+    }
+
+    74%,
+    100% {
+        offset-distance: 0%;
+        opacity: 0;
+    }
+}
+
+@keyframes fv-virion-go {
+    0%,
+    68% {
+        offset-distance: 0%;
+        opacity: 0;
+        scale: 0.3;
+    }
+
+    74% {
+        offset-distance: 0%;
+        opacity: 1;
+        scale: 1;
+    }
+
+    80% {
+        offset-distance: 0%;
+        opacity: 1;
+        scale: 1;
+    }
+
+    94% {
+        offset-distance: 100%;
+        opacity: 0;
+        scale: 1;
+    }
+
+    95%,
+    100% {
+        offset-distance: 0%;
+        opacity: 0;
+        scale: 0.3;
+    }
+}
+
+@keyframes fv-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* a free RNA in the cytoplasm is cut apart */
+@keyframes fv-prey {
+    0% {
+        opacity: 0;
+        transform: translate(200px, 110px) scaleX(1);
+    }
+
+    4%,
+    20% {
+        opacity: 1;
+        transform: translate(200px, 110px) scaleX(1);
+    }
+
+    26% {
+        opacity: 1;
+        transform: translate(200px, 110px) scaleX(0.45);
+    }
+
+    30% {
+        opacity: 0;
+        transform: translate(200px, 110px) scaleX(0.1);
+    }
+
+    31%,
+    100% {
+        opacity: 0;
+        transform: translate(200px, 110px) scaleX(1);
+    }
+}
+
+@keyframes fv-shard {
+    0%,
+    26% {
+        offset-distance: 0%;
+        opacity: 0;
+    }
+
+    29% {
+        opacity: 1;
+    }
+
+    42% {
+        offset-distance: 100%;
+        opacity: 0;
+    }
+
+    43%,
+    100% {
+        offset-distance: 0%;
+        opacity: 0;
+    }
+}
+
+@keyframes fv-enzyme-1 {
+    0% {
+        offset-distance: 0%;
+        opacity: 0;
+    }
+
+    4% {
+        opacity: 1;
+    }
+
+    20% {
+        offset-distance: 42%;
+        opacity: 1;
+        animation-timing-function: ease-in-out;
+    }
+
+    30% {
+        offset-distance: 48%;
+        opacity: 1;
+    }
+
+    44% {
+        offset-distance: 100%;
+        opacity: 0;
+    }
+
+    45%,
+    100% {
+        offset-distance: 0%;
+        opacity: 0;
+    }
+}
+
+/* the second enzyme reaches the compartment and is turned away */
+@keyframes fv-enzyme-2 {
+    0%,
+    54% {
+        offset-distance: 0%;
+        opacity: 0;
+    }
+
+    58% {
+        opacity: 1;
+    }
+
+    70% {
+        offset-distance: 48%;
+        opacity: 1;
+        animation-timing-function: ease-out;
+    }
+
+    74% {
+        offset-distance: 52%;
+        opacity: 1;
+    }
+
+    78% {
+        offset-distance: 46%;
+        opacity: 1;
+        animation-timing-function: ease-in;
+    }
+
+    92% {
+        offset-distance: 100%;
+        opacity: 0;
+    }
+
+    93%,
+    100% {
+        offset-distance: 0%;
+        opacity: 0;
+    }
+}
+
+@keyframes fv-chomp-top {
+    0%,
+    100% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(18deg);
+    }
+}
+
+@keyframes fv-chomp-bottom {
+    0%,
+    100% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(-18deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .figure--cycle * {
+        animation: none !important;
+    }
+
+    .figure--cycle .fv-compartment,
+    .figure--cycle .fv-copy,
+    .figure--cycle .fv-virion {
+        opacity: 1;
+    }
+}

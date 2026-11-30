@@ -8,69 +8,6 @@
     height: auto;
     width: 100%;
 
-    .f-ring,
-    .f-capsid,
-    .f-capsid-in,
-    .f-spikes,
-    .f-rna,
-    .f-strand,
-    .f-ribosome,
-    .f-chain {
-        fill: none;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-    }
-
-    .f-ring {
-        stroke: rgba(255, 255, 255, 0.14);
-        stroke-width: 1;
-    }
-
-    .f-capsid {
-        stroke: rgba(94, 224, 203, 0.8);
-        stroke-width: 1.6;
-    }
-
-    .f-capsid-in {
-        stroke: rgba(255, 255, 255, 0.3);
-        stroke-width: 1;
-    }
-
-    .f-spikes {
-        stroke: rgba(94, 224, 203, 0.55);
-        stroke-width: 1.4;
-
-        .f-dot {
-            fill: rgba(94, 224, 203, 0.55);
-            stroke: none;
-        }
-    }
-
-    .f-rna {
-        stroke: url(#rnaGrad);
-        stroke-width: 2.2;
-    }
-
-    .f-strand {
-        stroke: rgba(255, 255, 255, 0.28);
-        stroke-width: 1.4;
-    }
-
-    .f-ribosome {
-        fill: rgba(7, 32, 43, 0.75);
-        stroke: rgba(94, 224, 203, 0.7);
-        stroke-width: 1.4;
-    }
-
-    .f-chain {
-        stroke: rgba(228, 121, 43, 0.75);
-        stroke-width: 1.6;
-    }
-
-    .f-dots circle {
-        fill: rgba(94, 224, 203, 0.5);
-    }
-
     /* Motifs on light backgrounds */
     @include m(motif) {
         max-width: 120px;
@@ -103,22 +40,4 @@
         }
     }
 
-    @include m(hero) {
-        max-width: 440px;
-
-        @media (prefers-reduced-motion: no-preference) {
-            animation: figure-float 9s ease-in-out infinite;
-        }
-    }
-}
-
-@keyframes figure-float {
-    0%,
-    100% {
-        transform: translateY(-6px);
-    }
-
-    50% {
-        transform: translateY(6px);
-    }
 }
