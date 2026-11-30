@@ -1,11 +1,11 @@
 {%- comment -%}
 The article's first page, with the journal rule across the top.
-  include cover.html pub=<entry>
+  include cover.html pub=<entry> tilt=<true | omitted>
 `cover:` in _data/publications.yml points at the image; without one a
 typographic stand-in is drawn from the title and journal.
 {%- endcomment -%}
 {%- assign pub = include.pub -%}
-<span class="cover">
+<span class="cover{% if include.tilt %} cover--tilt{% endif %}"{% if include.tilt %} data-tilt{% endif %}>
     <span class="cover__inner">
         {%- if pub.cover -%}
         <img class="cover__img" src="{{ pub.cover | relative_url }}"
@@ -17,5 +17,6 @@ typographic stand-in is drawn from the title and journal.
             <span class="cover__title">{{ pub.title | truncatewords: 14 }}</span>
         </span>
         {%- endif -%}
+        {%- if include.tilt %}<span class="cover__sheen" aria-hidden="true"></span>{% endif -%}
     </span>
 </span>

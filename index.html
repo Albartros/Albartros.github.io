@@ -79,7 +79,7 @@ description: >-
         <div class="section__head">
             <span class="section__eyebrow">Selected work</span>
             <h2>Papers that carry the story</h2>
-            <p class="section__lead">Five papers that carry the thread of the work.</p>
+            <p class="section__lead">Five papers that carry the thread of the work. Hover one to pick it up.</p>
         </div>
 
         {% assign spotlight = pubs | where: "featured", true %}
@@ -87,7 +87,7 @@ description: >-
             {% for pub in spotlight %}
             <div class="shelf__item">
                 {% if pub.link %}<a href="{{ pub.link }}" rel="noopener">{% endif %}
-                {% include cover.html pub=pub %}
+                {% include cover.html pub=pub tilt=true %}
                 {% if pub.link %}</a>{% endif %}
                 <span class="shelf__caption">
                     {% if pub.link %}<a href="{{ pub.link }}" rel="noopener">{{ pub.title | truncatewords: 12 }}</a>

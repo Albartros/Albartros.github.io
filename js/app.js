@@ -1,7 +1,8 @@
 /**
  * 1. Publication filter by topic.
  * 2. Opening an abstract by tap or keyboard (hover is handled in CSS).
- * Both are progressive enhancements — the page works without them.
+ * 3. Steam-style 3D tilt on the home page covers.
+ * All three are progressive enhancements — the page works without them.
  */
 
 /* --- Publication filter ------------------------------------------------- */
@@ -91,4 +92,56 @@
             }
         });
     });
+})();
+
+/* --- Cover tilt --------------------------------------------------------- */
+/* After https://codepen.io/nelsonr/pen/WNQaZPb — the card leans towards the
+   pointer, brightens at the top and catches a glare. */
+(function () {
+    "use strict";
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!window.matchMedia("(hover: hover)").matches) return;
+
+    var MAX = 15; // degrees
+
+    function map(value, inMin, inMax, outMin, outMax) {
+        return outMin + ((value - inMin) * (outMax - outMin)) / (inMax - inMin);
+    }
+
+    function tilt(card, event) {
+        var inner = card.querySelector(".cover__inner");
+        if (!inner) return;
+
+        var rect = card.getBoundingClientRect();
+        var x = event.clientX - rect.left;
+        var y = event.clientY - rect.top;
+
+        inner.style.transform =
+            "rotateX(" + map(y, 0, rect.height, MAX, -MAX).toFixed(2) + "deg)" +
+            " rotateY(" + map(x, 0, rect.width, -MAX, MAX).toFixed(2) + "deg)";
+        inner.style.filter = "brightness(" + map(y, 0, rect.height, 1.1, 0.93).toFixed(3) + ")";
+
+        var sheen = inner.querySelector(".cover__sheen");
+        if (sheen) {
+            sheen.style.transform = "translateX(" + map(x, 0, rect.width, -32, 32).toFixed(1) + "%)";
+        }
+    }
+
+    function reset(card) {
+        var inner = card.querySelector(".cover__inner");
+        if (!inner) return;
+        inner.style.transform = "";
+        inner.style.filter = "";
+    }
+
+    document.addEventListener("mousemove", function (event) {
+        var card = event.target.closest("[data-tilt]");
+        if (card) tilt(card, event);
+    }, { passive: true });
+
+    document.addEventListener("mouseout", function (event) {
+        var card = event.target.closest("[data-tilt]");
+        if (card && !card.contains(event.relatedTarget)) reset(card);
+    }, { passive: true });
 })();

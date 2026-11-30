@@ -1,10 +1,29 @@
 /**
  * Article covers: the first page of the paper, with the journal rule on top.
  * Used on the home page shelf; the publication list carries no thumbnails.
+ *
+ * With `tilt=true` the card follows the pointer in 3D, after the Steam trading
+ * card effect (https://codepen.io/nelsonr/pen/WNQaZPb). js/app.js writes the
+ * rotation inline; everything else lives here.
  */
 
 .cover {
     display: block;
+
+    @include m(tilt) {
+        perspective: 700px;
+        transition: transform 0.25s ease-out;
+
+        &:hover,
+        &:focus-within {
+            transform: scale(1.06);
+        }
+
+        .cover__inner {
+            transform-style: preserve-3d;
+            will-change: transform;
+        }
+    }
 
     @include e(inner) {
         background-color: #fff;
@@ -15,7 +34,22 @@
         display: block;
         overflow: hidden;
         position: relative;
-        transition: box-shadow 0.25s ease, transform 0.25s ease;
+        transition: box-shadow 0.25s ease, transform 0.25s ease-out, filter 0.25s ease-out;
+    }
+
+    /* glare that follows the tilt */
+    @include e(sheen) {
+        background-image: linear-gradient(105deg, rgba(255, 255, 255, 0) 38%,
+            rgba(255, 255, 255, 0.5) 50%, rgba(255, 255, 255, 0) 62%);
+        inset: 0;
+        opacity: 0;
+        pointer-events: none;
+        position: absolute;
+        transition: opacity 0.25s ease-out;
+    }
+
+    &:hover .cover__sheen {
+        opacity: 1;
     }
 
     @include e(img) {
@@ -88,8 +122,7 @@
         }
 
         &:hover .cover__inner {
-            box-shadow: $shadow-md;
-            transform: translateY(-3px);
+            box-shadow: 0 6px 14px rgba(13, 27, 36, 0.14), 0 22px 46px rgba(13, 27, 36, 0.2);
         }
     }
 
@@ -111,7 +144,9 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .shelf__item:hover .cover__inner {
-        transform: none;
+    .cover,
+    .cover__inner {
+        transform: none !important;
+        transition: none;
     }
 }
