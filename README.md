@@ -30,7 +30,7 @@ pages group it by `year` on their own:
   featured: true      # optional, highlights it
   preprint: true      # optional, adds a Preprint badge
   citations: 0        # optional, Google Scholar snapshot
-  abstract: >-        # optional, trimmed to two lines and opened on hover
+  abstract: >-        # optional, trimmed to two lines with a "Read more" toggle
     …
   tags: [arboviruses, translation]   # arboviruses · translation · innate-immunity · retroviruses · coronaviruses
 ```

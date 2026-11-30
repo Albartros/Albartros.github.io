@@ -3,7 +3,8 @@ Renders one publication row.
   include pub.html pub=<entry from _data/publications.yml>
 The journal name comes from the `journal` field; the rest of `venue` (year,
 volume, pages) follows it. The abstract, when present, is trimmed to two lines
-and opens on hover, focus or tap.
+by the script, which adds a "Read more" toggle under it; without JavaScript it
+simply shows in full.
 {%- endcomment -%}
 {%- assign pub = include.pub -%}
 {%- assign vrest = pub.venue | remove_first: pub.journal -%}

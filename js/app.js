@@ -1,6 +1,6 @@
 /**
  * 1. Publication filter by topic.
- * 2. Opening an abstract by tap or keyboard (hover is handled in CSS).
+ * 2. Trimming abstracts and adding their "Read more" toggle.
  * 3. Steam-style 3D tilt on the home page covers.
  * All three are progressive enhancements — the page works without them.
  */
@@ -67,30 +67,38 @@
 })();
 
 /* --- Abstracts ---------------------------------------------------------- */
-/* Hover and focus open them in CSS; this adds tap and keyboard. */
+/* Trim to two lines and add a toggle — only where the text actually spills,
+   and only when the script runs, so a page without JavaScript shows them whole. */
 (function () {
     "use strict";
 
     var abstracts = document.querySelectorAll("[data-abstract]");
     if (!abstracts.length) return;
 
-    Array.prototype.forEach.call(abstracts, function (el) {
-        el.setAttribute("tabindex", "0");
-        el.setAttribute("role", "button");
-        el.setAttribute("aria-expanded", "false");
-
-        function toggle() {
-            var open = el.classList.toggle("pub__abstract--open");
-            el.setAttribute("aria-expanded", open ? "true" : "false");
+    Array.prototype.forEach.call(abstracts, function (el, i) {
+        el.classList.add("pub__abstract--clamped");
+        if (el.scrollHeight <= el.clientHeight + 2) {
+            el.classList.remove("pub__abstract--clamped");
+            return;
         }
 
-        el.addEventListener("click", toggle);
-        el.addEventListener("keydown", function (event) {
-            if (event.key === "Enter" || event.key === " ") {
-                event.preventDefault();
-                toggle();
-            }
+        if (!el.id) el.id = "abstract-" + i;
+
+        var button = document.createElement("button");
+        button.type = "button";
+        button.className = "pub__more";
+        button.textContent = "Read more";
+        button.setAttribute("aria-expanded", "false");
+        button.setAttribute("aria-controls", el.id);
+
+        button.addEventListener("click", function () {
+            var open = el.classList.toggle("pub__abstract--open");
+            button.classList.toggle("pub__more--open", open);
+            button.textContent = open ? "Read less" : "Read more";
+            button.setAttribute("aria-expanded", open ? "true" : "false");
         });
+
+        el.parentNode.insertBefore(button, el.nextSibling);
     });
 })();
 
