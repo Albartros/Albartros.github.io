@@ -48,18 +48,12 @@ prompts to fill in, not real records. Remove the flag once the entry is real.
   it with `cover: /img/covers/name.png` in `_data/publications.yml`. Without one
   the site draws a typographic stand-in. Covers tilt in 3D on hover, after the
   Steam trading-card effect (https://codepen.io/nelsonr/pen/WNQaZPb).
-- **Portrait** — set `portrait: /img/portrait.jpg` in `_data/profile.yml` to show
-  one in the hero, above the illustration.
+- **Hero figure** — the frame beside the title: drop the file in `img/hero/` and
+  set `hero_image` (plus `hero_image_alt` and `hero_caption`) in
+  `_data/profile.yml`. Empty, it renders as a placeholder frame.
 - **Illustrations** — inline SVG line art in `_includes/figures/`, coloured by
   `_sass/pages/_figure.scss`. `motif-<axis id>.svg` must match an axis `id` in
   `_data/research.yml`.
-- **Hero animation** — the strip under the header is cut out of
-  `img/cycle-source.svg`, the author's own figure of the flavivirus replication
-  cycle: the ER band becomes the stage, and the RNA, polyprotein and virion
-  glyphs are lifted from it and animated. See `tools/README.md` to rebuild it.
-  Motion lives in `_sass/pages/_cycle.scss`; every animation shares the `$cycle`
-  duration and ends where it began, so the loop has no seam — change `$cycle` to
-  retime the whole thing. Motion stops under `prefers-reduced-motion`.
 
 ## Local development
 

@@ -9,9 +9,11 @@ affiliation_short: IRIM · CNRS · Montpellier
 institution_url: https://www.irim.cnrs.fr/
 city: Montpellier, France
 
-# Optional portrait: drop a square image in img/ and give its path here,
-# e.g. /img/portrait.jpg. Left empty, the hero shows the illustration alone.
-portrait:
+# The figure shown beside the title. Drop the file in img/hero/ and give its
+# path here; until then the page holds an empty frame in its place.
+hero_image:        # e.g. /img/hero/cycle.png
+hero_image_alt:    # what it shows, for screen readers
+hero_caption:      # optional line under the frame
 
 # One or two sentences, first person.
 pitch: >-

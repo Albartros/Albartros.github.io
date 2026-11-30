@@ -34,15 +34,19 @@ description: >-
                 <li class="hero__topic">{{ topic }}</li>
                 {% endfor %}
             </ul>
+
         </div>
 
-        {% if p.portrait %}
-        <img class="hero__portrait" src="{{ p.portrait | relative_url }}" alt="{{ p.name }}">
-        {% endif %}
+        <!-- Figure slot: set hero_image in _data/profile.yml to fill it. -->
+        <figure class="hero__frame{% unless p.hero_image %} hero__frame--empty{% endunless %}">
+            {% if p.hero_image %}
+            <img src="{{ p.hero_image | relative_url }}" alt="{{ p.hero_image_alt | default: '' }}">
+            {% else %}
+            <span class="hero__frameNote">Figure</span>
+            {% endif %}
+            {% if p.hero_caption %}<figcaption>{{ p.hero_caption }}</figcaption>{% endif %}
+        </figure>
     </div>
-
-    <!-- the replication cycle, running the full width under the header -->
-    <div class="hero__band">{% include figures/cycle.svg %}</div>
 </header>
 
 <!-- Research ------------------------------------------------------------ -->
