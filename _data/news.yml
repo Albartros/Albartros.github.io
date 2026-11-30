@@ -1,0 +1,92 @@
+# News, newest first. `kind` drives the badge: paper · talk · award · lab
+# Dates are ISO (YYYY-MM-DD) so Jekyll can format them.
+
+- date: 2026-11-23
+  kind: paper
+  title: An inflammatory signature of genetic predisposition to acute necrotising encephalopathy
+  text: A prospective cross-sectional study, published in EBioMedicine.
+  url: https://doi.org/10.1016/j.ebiom.2026.106556
+
+- date: 2026-11-05
+  kind: talk
+  title: Loreleï Loubere represents the lab at PNAM 2026
+  text: 2026 Pasteur Network Annual Meeting.
+  url: https://pasteur-network.org/news/pnam2026/
+
+- date: 2026-11-05
+  kind: talk
+  title: Invited talk at the 4th France–Japan Symposium on HIV/AIDS
+  text: Basic and translational research symposium, Tokyo, Japan — Sébastien Nisole.
+  url: https://anrs.fr/en/all-news/symposium-france-japan-hiv/
+
+- date: 2026-11-03
+  kind: paper
+  title: Cellular membranes as contested territories in the virus-host conflict
+  text: Our review on how viruses and host cells compete for control of cellular membranes, in the Biomedical Journal.
+  url: https://doi.org/10.1016/j.bj.2026.101058
+
+- date: 2026-09-02
+  kind: talk
+  title: 24th Awaji International Forum on Infection and Immunity
+  text: Invited speaker, Hokkaido University, Sapporo, Japan — Sébastien Nisole.
+  url: https://awaji-forum.com/2026/en/
+
+- date: 2026-07-29
+  kind: paper
+  title: MITD1 restricts HIV-1 release by targeting ESCRT-III proteins
+  text: Published in Cell Reports. MITD1, first described as a flavivirus restriction factor, also blocks a late step of the HIV-1 cycle.
+  url: https://doi.org/10.1016/j.celrep.2026.117773
+
+- date: 2026-06-23
+  kind: paper
+  title: "Lost in Translation: interferon-stimulated genes targeting flavivirus protein synthesis"
+  text: Our review in the Journal of Virology.
+  url: https://doi.org/10.1128/jvi.00303-26
+
+- date: 2026-06-01
+  kind: talk
+  title: 6th Symposium of the Canadian Society for Virology
+  text: University of Guelph, Ontario — invited speaker.
+  url: https://www.csvsymposium.ca/
+
+- date: 2026-01-30
+  kind: lab
+  title: Ten years after the Zika crisis
+  text: An interview with Laurent Chatel-Chaix and Sébastien Nisole on the anniversary of the global Zika outbreak.
+  url: https://inrs.ca/en/news/zika-virus-where-do-we-stand-ten-years-after-the-major-outbreak/
+
+- date: 2025-12-08
+  kind: paper
+  title: SAMD9L inhibits flavivirus translation independently of innate immune signalling
+  text: Published in PLOS Pathogens, with Lucie Etienne (CIRI, Lyon) and Andres Merits (University of Tartu).
+  url: https://doi.org/10.1371/journal.ppat.1013773
+
+- date: 2025-11-20
+  kind: paper
+  title: "Zika virus: a tale of two lineages"
+  text: Review in the special issue “Epidemiology of Vector-Borne Pathogens” in Pathogens.
+  url: https://doi.org/10.3390/pathogens14111151
+
+- date: 2025-08-25
+  kind: lab
+  title: The lab opens at the Centre Armand-Frappier Santé Biotechnologie
+  text: Official start of the group at INRS, Québec.
+  url: https://inrs.ca/en/inrs/research-centres/armand-frappier-sante-biotechnologie-research-centre/
+
+- date: 2025-07-16
+  kind: talk
+  title: 44th Annual Meeting of the American Society for Virology
+  text: Montréal, Canada.
+  url: https://www.asv.org/
+
+- date: 2025-03-18
+  kind: paper
+  title: MITD1 is a brain-specific interferon-inducible factor that inhibits flavivirus replication
+  text: Published in PNAS — a restriction factor enriched in the brain that blocks neurotropic flaviviruses.
+  url: https://doi.org/10.1073/pnas.2502064122
+
+- date: 2024-10-02
+  kind: paper
+  title: A domain of the Usutu virus 3′ UTR confers resistance to ISG20
+  text: Published in Nature Communications.
+  url: https://doi.org/10.1038/s41467-024-52870-w

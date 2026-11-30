@@ -1,0 +1,74 @@
+# The research group. Photos are optional: set `photo` to a file in /img/group/
+# (square, ~600×600). Without one, the card shows the person's initials.
+# Content below summarises public information from www.nisolelab.com — check it
+# before publishing, and remove anyone who would rather not be listed.
+
+intro: >-
+  My work is carried out within the Nisole Lab, which studies antiviral innate
+  immunity and the interferon response against RNA viruses. Founded in mid-2025
+  at the Centre Armand-Frappier Santé Biotechnologie (INRS, Québec), the group
+  grew out of a decade of work in Paris and Montpellier.
+
+location:
+  institute: Centre Armand-Frappier Santé Biotechnologie — INRS
+  address: 531, boul. des Prairies
+  city: Laval H7V 1B7, Québec, Canada
+  site: https://www.nisolelab.com
+
+members:
+  - name: Sébastien Nisole
+    role: Principal investigator
+    photo:
+    text: >-
+      PhD at the Institut Pasteur in Paris and a postdoctoral fellowship in London
+      on antiviral restriction factors, then research on innate immunity and RNA
+      viruses in Paris and Montpellier. Research Director at INSERM, appointed Full
+      Professor at INRS (Québec) in 2025.
+    links:
+      - { icon: fas fa-envelope, url: "mailto:sebastien.nisole@inrs.ca" }
+      - { icon: fas fa-graduation-cap, url: "https://orcid.org/0000-0001-9793-419X" }
+
+  - name: Jim Zoladek
+    role: Postdoctoral researcher
+    self: true
+    photo:
+    text: >-
+      Interferon-stimulated genes restricting flaviviruses and HIV-1, and the
+      control of viral translation.
+    links:
+      - { icon: fas fa-graduation-cap, url: "https://scholar.google.com/citations?user=3nj84rkAAAAJ" }
+      - { icon: fab fa-orcid, url: "https://orcid.org/0000-0003-0715-251X" }
+
+  - name: Marion Cannac
+    role: PhD student
+    photo:
+    text: >-
+      Master's in Biosciences from the ENS in Lyon (2021), with a focus on
+      immunology, microbiology and cancer biology. PhD started in Montpellier and
+      completed in Montréal. Works on innate immune cells, cell culture and flow
+      cytometry.
+
+  - name: Thomas Acéssé
+    role: PhD student
+    photo:
+    text: >-
+      Master's in Molecular and Cellular Biology (Infectious Diseases) at Claude
+      Bernard University Lyon 1, then research in the United Kingdom on virology
+      and host–pathogen interactions, with a focus on arboviruses.
+
+  - name: Loreleï Loubere
+    role: PhD student
+    photo:
+    text: >-
+      Master's in Biology and Health (Tropical Infectious Diseases) at the
+      University of La Réunion, including an internship in Australia on
+      flavivirus biology and vaccine development.
+
+# Former collaborators and host groups, for context.
+collaborations:
+  - { name: "Sam J. Wilson", place: "University of Cambridge, UK" }
+  - { name: "Lucie Etienne", place: "CIRI, Lyon, France" }
+  - { name: "Julien Pompon", place: "MIVEGEC, IRD, Montpellier, France" }
+  - { name: "Étienne Decroly · Jean-Christophe Paillart", place: "AFMB Marseille · IBMC Strasbourg, France" }
+  - { name: "Philippe V. Afonso · Nolwenn Jouvenet", place: "Institut Pasteur, Paris, France" }
+  - { name: "Andres Merits", place: "University of Tartu, Estonia" }

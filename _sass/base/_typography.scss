@@ -1,6 +1,44 @@
 body {
-    @include default-font();
+    background-color: $background-color;
     color: $font-color;
+    font-family: $font-sans;
+    font-size: $font-default-size;
+    font-weight: $font-default-weight;
+    line-height: $font-default-line-height;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: $font-serif;
+    font-weight: 400;
+    letter-spacing: -0.015em;
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: clamp(2.1rem, 5vw, 3.1rem);
+}
+
+h2 {
+    font-size: clamp(1.6rem, 3.4vw, 2.2rem);
+}
+
+h3 {
+    font-size: 1.25rem;
+}
+
+h4 {
+    font-family: $font-sans;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0;
+}
+
+p {
+    max-width: $measure;
 }
 
 strong,
@@ -14,11 +52,27 @@ i {
 }
 
 a {
-    color: inherit;
-    outline: 0;
+    color: $accent-dark;
     text-decoration: none;
-    &:active,
-    &:visited {
-        text-decoration: none;
+    text-decoration-color: rgba(15, 158, 138, 0.4);
+    text-underline-offset: 0.18em;
+    transition: color 0.18s ease, text-decoration-color 0.18s ease;
+
+    &:hover {
+        color: $accent;
+        text-decoration: underline;
     }
+}
+
+small {
+    font-size: 0.82rem;
+}
+
+code {
+    font-family: $font-mono;
+    font-size: 0.9em;
+}
+
+::selection {
+    background-color: rgba(15, 158, 138, 0.22);
 }

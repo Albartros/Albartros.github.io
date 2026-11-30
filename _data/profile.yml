@@ -1,0 +1,58 @@
+# ---------------------------------------------------------------------------
+# Personal profile. Everything the site says about you lives here.
+# Fields marked TODO are placeholders: fill them in or delete them.
+# ---------------------------------------------------------------------------
+name: Jim Zoladek
+role: Virologist
+# Affiliation as listed on the Google Scholar profile.
+affiliation: Institut de Recherche en Infectiologie de Montpellier (IRIM), CNRS
+affiliation_short: IRIM · CNRS
+group: Nisole Lab
+group_url: https://www.nisolelab.com
+
+# One or two sentences, first person. Grounded in the published work.
+pitch: >-
+  I study how cells detect and restrict RNA viruses, and how those viruses
+  fight back. My work centres on interferon-stimulated genes that block the
+  replication of mosquito-borne flaviviruses — Zika, Usutu and West Nile
+  viruses — and on viral protein synthesis as a battleground of innate immunity.
+
+keywords: [Virology, Molecular biology, Cell biology]
+
+topics:
+  - RNA viruses
+  - Arboviruses
+  - Translation
+
+links:
+  - label: Google Scholar
+    icon: fas fa-graduation-cap
+    url: https://scholar.google.com/citations?user=3nj84rkAAAAJ
+    hover: "#4285f4"
+  - label: ORCID
+    icon: fab fa-orcid
+    url: https://orcid.org/0000-0003-0715-251X
+    hover: "#a6ce39"
+  - label: PubMed
+    icon: fas fa-book-medical
+    url: https://pubmed.ncbi.nlm.nih.gov/?term=Zoladek+J
+    hover: "#1a6c9c"
+  - label: Email
+    icon: fas fa-envelope
+    url: "mailto:TODO@example.org" # TODO: professional address
+    hover: "#1f7a6c"
+
+# Google Scholar metrics — a manual snapshot, not a live feed.
+metrics:
+  as_of: November 2026
+  citations: 186
+  h_index: 8
+  i10_index: 8
+  per_year:
+    - { year: 2020, count: 1 }
+    - { year: 2021, count: 6 }
+    - { year: 2022, count: 12 }
+    - { year: 2023, count: 17 }
+    - { year: 2024, count: 21 }
+    - { year: 2025, count: 56 }
+    - { year: 2026, count: 69 }

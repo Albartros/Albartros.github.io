@@ -1,0 +1,68 @@
+.footer {
+    background-color: $deep;
+    color: rgba(243, 247, 248, 0.72);
+    font-size: 0.9rem;
+    padding: 3rem 0 2rem;
+
+    @include e(inner) {
+        @include wrap($wrap-wide);
+    }
+
+    @include e(top) {
+        display: grid;
+        gap: 2rem;
+        padding-bottom: 2rem;
+
+        @include b(m) {
+            grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr);
+        }
+    }
+
+    @include e(name) {
+        color: #fff;
+        font-family: $font-serif;
+        font-size: 1.2rem;
+    }
+
+    @include e(text) {
+        margin-top: 0.5rem;
+        max-width: 42ch;
+    }
+
+    @include e(title) {
+        @include eyebrow(rgba(190, 240, 232, 0.8));
+        display: block;
+        margin-bottom: 0.8rem;
+    }
+
+    @include e(list) {
+        @include stack(0.45rem);
+
+        a {
+            color: rgba(243, 247, 248, 0.72);
+
+            &:hover {
+                color: #fff;
+            }
+        }
+    }
+
+    @include e(bottom) {
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        color: rgba(243, 247, 248, 0.5);
+        display: flex;
+        flex-wrap: wrap;
+        font-size: 0.82rem;
+        gap: 0.5rem 1.5rem;
+        justify-content: space-between;
+        padding-top: 1.5rem;
+
+        a {
+            color: rgba(243, 247, 248, 0.6);
+
+            &:hover {
+                color: #fff;
+            }
+        }
+    }
+}

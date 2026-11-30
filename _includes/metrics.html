@@ -1,0 +1,37 @@
+{%- assign m = site.data.profile.metrics -%}
+{%- assign peak = 0 -%}
+{%- for y in m.per_year -%}{%- if y.count > peak %}{% assign peak = y.count %}{% endif -%}{%- endfor -%}
+<div class="metrics">
+    <div class="metrics__head">
+        <span class="metrics__title">Citation record</span>
+        <span class="metrics__asof">{{ m.as_of }}</span>
+    </div>
+
+    <div class="metrics__numbers">
+        <div>
+            <span class="metrics__value">{{ m.citations }}</span>
+            <span class="metrics__label">Citations</span>
+        </div>
+        <div>
+            <span class="metrics__value">{{ m.h_index }}</span>
+            <span class="metrics__label">h-index</span>
+        </div>
+        <div>
+            <span class="metrics__value">{{ m.i10_index }}</span>
+            <span class="metrics__label">i10</span>
+        </div>
+    </div>
+
+    <div class="metrics__chart" role="img"
+        aria-label="Citations per year: {% for y in m.per_year %}{{ y.year }}, {{ y.count }}{% unless forloop.last %}; {% endunless %}{% endfor %}.">
+        {% for y in m.per_year %}
+        {% assign h = y.count | times: 100 | divided_by: peak %}
+        <div class="metrics__bar">
+            <span class="metrics__barFill" style="height: {{ h }}%"></span>
+            <span class="metrics__barLabel">’{{ y.year | slice: 2, 2 }}</span>
+        </div>
+        {% endfor %}
+    </div>
+
+    <p class="metrics__note">Google Scholar, manual snapshot.</p>
+</div>

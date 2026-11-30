@@ -1,11 +1,21 @@
-<nav class="{{ include.content }}">
-    <a href="{{ site.url }}">
-        <img class="logo" src="{{ site.url }}/img/logo/logo_smile.svg" alt="logo">
-        <div class="logo__site">Legipix</div>
-    </a>
-    <div>
-        {% for item in site.data.navigations %}
-        <a href="{{ site.url }}/{{ item.link }}" class="logo__link{% if item.link == page.permalink or item.link == page.layout %} logo__link--active{% endif %}">{{ item.title }}</a>
-        {% endfor %}
+{% assign p = site.data.profile %}
+<nav class="nav" aria-label="Main navigation">
+    <div class="nav__inner">
+        <a class="nav__brand" href="{{ '/' | relative_url }}">
+            <span class="nav__mark" aria-hidden="true">JZ</span>
+            <span>
+                <span class="nav__name">{{ p.name }}</span>
+                <span class="nav__role">{{ p.affiliation_short }}</span>
+            </span>
+        </a>
+        <ul class="nav__links">
+            {% for item in site.data.navigation %}
+            {% assign link = item.link | relative_url %}
+            <li>
+                <a href="{{ link }}"
+                    class="nav__link{% if page.url contains item.link %} nav__link--active{% endif %}">{{ item.title }}</a>
+            </li>
+            {% endfor %}
+        </ul>
     </div>
 </nav>

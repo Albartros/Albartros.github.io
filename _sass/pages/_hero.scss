@@ -1,0 +1,241 @@
+.hero {
+    background-color: $deep;
+    background-image: radial-gradient(ellipse 80% 60% at 72% 10%, rgba(15, 158, 138, 0.25), transparent 70%),
+        linear-gradient(160deg, $deep 0%, $deep-alt 100%);
+    color: $font-alt-color;
+    overflow: hidden;
+    position: relative;
+
+    /* faint capsid lattice drawn in CSS, no image asset needed */
+    &::before {
+        background-image: radial-gradient(rgba(255, 255, 255, 0.11) 1px, transparent 1px);
+        background-size: 22px 22px;
+        content: "";
+        inset: 0;
+        mask-image: radial-gradient(ellipse 70% 70% at 80% 30%, #000 10%, transparent 72%);
+        -webkit-mask-image: radial-gradient(ellipse 70% 70% at 80% 30%, #000 10%, transparent 72%);
+        position: absolute;
+    }
+
+    @include e(inner) {
+        position: relative;
+        padding-bottom: 3.5rem;
+        padding-top: 3.5rem;
+        @include wrap($wrap-wide);
+
+        @include b(m) {
+            padding-bottom: 5rem;
+            padding-top: 5rem;
+        }
+
+        @include b(l) {
+            align-items: center;
+            display: grid;
+            gap: 3.5rem;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+            padding-bottom: 6rem;
+            padding-top: 6rem;
+        }
+    }
+
+    @include e(eyebrow) {
+        @include eyebrow(rgba(190, 240, 232, 0.9));
+        display: block;
+        margin-bottom: 1.1rem;
+    }
+
+    @include e(title) {
+        color: #fff;
+        font-size: clamp(2.4rem, 6vw, 3.7rem);
+        margin: 0;
+    }
+
+    @include e(role) {
+        color: rgba(243, 247, 248, 0.82);
+        font-family: $font-serif;
+        font-size: 1.15rem;
+        font-style: italic;
+        margin-top: 0.6rem;
+    }
+
+    @include e(pitch) {
+        color: rgba(243, 247, 248, 0.86);
+        font-size: 1.03rem;
+        margin-top: 1.5rem;
+        max-width: 56ch;
+    }
+
+    @include e(actions) {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.7rem;
+        margin-top: 2rem;
+    }
+
+    @include e(topics) {
+        border-top: 1px solid rgba(255, 255, 255, 0.14);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem 1.4rem;
+        margin-top: 2.5rem;
+        padding-top: 1.4rem;
+    }
+
+    @include e(topic) {
+        align-items: center;
+        color: rgba(243, 247, 248, 0.75);
+        display: inline-flex;
+        font-size: 0.86rem;
+        gap: 0.5em;
+        letter-spacing: 0.02em;
+
+        &::before {
+            background-color: $accent;
+            border-radius: 50%;
+            content: "";
+            height: 6px;
+            width: 6px;
+        }
+    }
+
+    /* right-hand metrics panel */
+    @include e(panel) {
+        background-color: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: $radius-lg;
+        margin-top: 2.75rem;
+        padding: 1.6rem;
+
+        @include b(l) {
+            margin-top: 0;
+        }
+    }
+
+    /* compact page header used on inner pages */
+    @include m(page) {
+        .hero__inner {
+            padding-bottom: 2.75rem;
+            padding-top: 2.75rem;
+
+            @include b(m) {
+                display: block;
+                padding-bottom: 3.75rem;
+                padding-top: 3.75rem;
+            }
+        }
+
+        .hero__title {
+            font-size: clamp(2rem, 4.6vw, 2.9rem);
+        }
+    }
+}
+
+/* Metrics ---------------------------------------------------------------- */
+
+.metrics {
+    @include e(head) {
+        align-items: baseline;
+        display: flex;
+        justify-content: space-between;
+        gap: 0.5rem;
+        margin-bottom: 1.1rem;
+    }
+
+    @include e(title) {
+        @include eyebrow(rgba(190, 240, 232, 0.9));
+    }
+
+    @include e(asof) {
+        color: rgba(243, 247, 248, 0.5);
+        font-size: 0.72rem;
+    }
+
+    @include e(numbers) {
+        display: grid;
+        gap: 0.9rem;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    @include e(value) {
+        color: #fff;
+        display: block;
+        font-family: $font-serif;
+        font-size: 1.85rem;
+        line-height: 1;
+    }
+
+    @include e(label) {
+        color: rgba(243, 247, 248, 0.6);
+        font-size: 0.74rem;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+    }
+
+    /* citations-per-year bar chart */
+    @include e(chart) {
+        align-items: flex-end;
+        border-top: 1px solid rgba(255, 255, 255, 0.14);
+        display: flex;
+        gap: 0.4rem;
+        height: 92px;
+        margin-top: 1.4rem;
+        padding-top: 1.1rem;
+    }
+
+    @include e(bar) {
+        align-items: center;
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        gap: 0.35rem;
+        height: 100%;
+        justify-content: flex-end;
+    }
+
+    @include e(barFill) {
+        background-image: linear-gradient(to top, rgba(15, 158, 138, 0.55), $accent);
+        border-radius: 3px 3px 0 0;
+        min-height: 3px;
+        width: 100%;
+    }
+
+    @include e(barLabel) {
+        color: rgba(243, 247, 248, 0.55);
+        font-size: 0.66rem;
+        letter-spacing: 0.02em;
+    }
+
+    @include e(note) {
+        color: rgba(243, 247, 248, 0.45);
+        font-size: 0.72rem;
+        margin-top: 0.9rem;
+        max-width: none;
+    }
+}
+
+/* Social / profile links ------------------------------------------------- */
+
+.profiles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+
+    @include e(link) {
+        align-items: center;
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        border-radius: 999px;
+        color: rgba(243, 247, 248, 0.85);
+        display: inline-flex;
+        font-size: 0.86rem;
+        gap: 0.5em;
+        padding: 0.55em 1.05em;
+        transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+
+        &:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.5);
+            color: #fff;
+            text-decoration: none;
+        }
+    }
+}

@@ -1,0 +1,118 @@
+/* /news/ — timeline */
+
+.timeline {
+    position: relative;
+
+    @include b(m) {
+        padding-left: 11rem;
+
+        &::before {
+            background-color: $line;
+            content: "";
+            left: 9rem;
+            position: absolute;
+            top: 0.75rem;
+            bottom: 0.75rem;
+            width: 1px;
+        }
+    }
+}
+
+.entry {
+    padding: 1.3rem 0;
+    position: relative;
+
+    & + & {
+        border-top: 1px solid $line;
+
+        @include b(m) {
+            border-top: 0;
+        }
+    }
+
+    @include b(m) {
+        &::before {
+            background-color: $surface;
+            border: 2px solid $accent;
+            border-radius: 50%;
+            content: "";
+            height: 11px;
+            left: -2.3rem;
+            position: absolute;
+            top: 1.75rem;
+            width: 11px;
+        }
+    }
+
+    @include e(date) {
+        @include eyebrow($ink-faint);
+        display: block;
+        margin-bottom: 0.4rem;
+
+        @include b(m) {
+            left: -11rem;
+            margin: 0;
+            position: absolute;
+            text-align: right;
+            top: 1.5rem;
+            width: 7.5rem;
+        }
+    }
+
+    @include e(kind) {
+        margin-bottom: 0.5rem;
+    }
+
+    @include e(title) {
+        font-family: $font-serif;
+        font-size: 1.1rem;
+        line-height: 1.3;
+        margin: 0;
+
+        a {
+            color: $ink;
+
+            &:hover {
+                color: $accent-dark;
+            }
+        }
+    }
+
+    @include e(text) {
+        color: $ink-soft;
+        font-size: 0.93rem;
+        margin-top: 0.35rem;
+    }
+}
+
+/* badge colours per news kind */
+.kind {
+    border-radius: 999px;
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    line-height: 1;
+    padding: 0.4em 0.7em;
+    text-transform: uppercase;
+
+    @include m(paper) {
+        background-color: $accent-soft;
+        color: $accent-dark;
+    }
+
+    @include m(talk) {
+        background-color: rgba(228, 121, 43, 0.14);
+        color: #b4561b;
+    }
+
+    @include m(award) {
+        background-color: rgba(233, 196, 36, 0.2);
+        color: #8a6d07;
+    }
+
+    @include m(lab) {
+        background-color: $surface-alt;
+        color: $ink-soft;
+    }
+}

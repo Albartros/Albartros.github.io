@@ -1,0 +1,78 @@
+# Research axes. Each entry becomes a card on /research/.
+# `papers` holds exact publication titles from _data/publications.yml — they are
+# matched case-insensitively and rendered as "selected work" links.
+
+intro: >-
+  Upon infection, cells produce interferons, cytokines that switch on hundreds of
+  interferon-stimulated genes (ISGs) and establish a broad antiviral state. Under
+  that pressure, RNA viruses have evolved precise counter-measures. My research
+  asks which ISGs restrict which viruses, by what mechanism, and how viruses slip
+  past them — with a particular focus on the translation of viral genomes.
+
+axes:
+  - id: isgs
+    icon: fas fa-shield-virus
+    title: Interferon-stimulated genes that restrict RNA viruses
+    text: >-
+      Functional screens identify cellular factors that block viral replication,
+      then dissect how they work. This line of work described MITD1 as a
+      brain-enriched, interferon-inducible restriction factor for neurotropic
+      flaviviruses and, later, for HIV-1 release; and characterised how ISG20 and
+      SAMD9L act on viral RNA.
+    papers:
+      - MITD1 is a brain-specific interferon-inducible factor that inhibits flavivirus replication
+      - MITD1 restricts HIV-1 release by targeting ESCRT-III proteins
+      - SAMD9L inhibits flavivirus translation independently of its capacity to trigger innate immune response
+
+  - id: translation
+    icon: fas fa-dna
+    title: Viral translation as an antiviral battleground
+    text: >-
+      Flaviviruses depend on a single polyprotein, and several ISGs converge on
+      that step. We map where translation is intercepted, which RNA features are
+      recognised, and why not every viral RNA is an equally good substrate for an
+      antiviral nuclease.
+    papers:
+      - "Lost in Translation: Interferon-stimulated genes targeting flavivirus protein synthesis"
+      - Not all RNAs are created equal for the antiviral RNase ISG20
+      - Cellular membranes as contested territories in the virus-host conflict
+
+  - id: escape
+    icon: fas fa-mask
+    title: Viral escape from innate immunity
+    text: >-
+      Viruses do not merely tolerate the interferon response, they engineer their
+      way around it. We identified a domain in the 3′ untranslated region of
+      Usutu virus that confers resistance to the exonuclease ISG20, and showed
+      that African lineages of Zika virus resist ISG-mediated restriction.
+    papers:
+      - A specific domain within the 3′ untranslated region of Usutu virus confers resistance to the exonuclease ISG20
+      - African strains of Zika virus resist ISG-mediated restriction
+      - "Mosquito-borne flaviviruses and type I interferon: catch me if you can!"
+
+  - id: entry
+    icon: fas fa-door-open
+    title: Entry, transmission and the host–vector interface
+    text: >-
+      Earlier and collaborative work on how flaviviruses cross cellular barriers:
+      claudins as determinants of Zika virus replication in endothelial cells and
+      a basis for fusion-blocking peptides, and the role of mosquito saliva in
+      shaping the earliest antiviral response in skin.
+    papers:
+      - Human claudin-derived peptides block the membrane fusion process of Zika virus and are broad Flavivirus inhibitors
+      - Zika virus requires the expression of claudin-7 for optimal replication in human endothelial cells
+      - Multiple orthoflaviviruses secrete sfRNA in mosquito saliva to promote transmission by inhibiting MDA5-mediated early interferon response
+
+models:
+  - { label: "Zika virus", note: "ZIKV · Asian & African lineages" }
+  - { label: "Usutu virus", note: "USUV" }
+  - { label: "West Nile virus", note: "WNV" }
+  - { label: "HIV-1", note: "retroviral restriction" }
+  - { label: "SARS-CoV-2", note: "cap methylation, nsp14" }
+
+approaches:
+  - ISG expression screens
+  - Molecular virology of flaviviruses
+  - RNA biochemistry & reporter assays
+  - Confocal & electron microscopy
+  - Primary human cells and brain-resident models

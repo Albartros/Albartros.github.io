@@ -1,0 +1,71 @@
+---
+layout: page
+title: Publications
+eyebrow: Publications
+heading: Publications
+lead: >-
+  Peer-reviewed articles, reviews and preprints. Filter by topic, or narrow the
+  list to the papers I co-authored.
+permalink: /publications/
+---
+
+{% assign pubs = site.data.publications %}
+{% assign mine = pubs | where: "jz", true %}
+{% assign years = pubs | map: "year" | uniq | sort | reverse %}
+{% assign topics = "arboviruses,translation,innate-immunity,retroviruses,coronaviruses" | split: "," %}
+
+<section class="section">
+    <div class="wrap wrap--wide">
+        <div class="filters" data-pub-filters>
+            <div class="filters__group">
+                <span class="filters__label">Scope</span>
+                <button class="filters__button filters__button--active" data-scope="mine" type="button">
+                    My papers ({{ mine | size }})
+                </button>
+                <button class="filters__button" data-scope="all" type="button">
+                    Group &amp; collaborations ({{ pubs | size }})
+                </button>
+            </div>
+
+            <div class="filters__group">
+                <span class="filters__label">Topic</span>
+                <button class="filters__button filters__button--active" data-topic="all" type="button">All</button>
+                {% for topic in topics %}
+                <button class="filters__button" data-topic="{{ topic }}" type="button">
+                    {{ topic | replace: '-', ' ' | capitalize }}
+                </button>
+                {% endfor %}
+            </div>
+
+            <span class="filters__count" data-pub-count></span>
+        </div>
+
+        <div class="pubs" data-pub-list>
+            {% for year in years %}
+            <div class="pubs__group">
+                <div class="pubs__year">
+                    <span class="pubs__yearLabel">{{ year }}</span>
+                </div>
+                {% assign ofyear = pubs | where: "year", year %}
+                {% for pub in ofyear %}
+                {% include pub.html pub=pub %}
+                {% endfor %}
+            </div>
+            {% endfor %}
+        </div>
+
+        <p class="pubs-empty" data-pub-empty>Nothing matches that combination of filters.</p>
+
+        <hr>
+
+        <p style="color: #71858f; font-size: .88rem;">
+            Author names are listed as published; <b>bold</b> marks my own.
+            Citation counts are a manual Google&nbsp;Scholar snapshot
+            ({{ site.data.profile.metrics.as_of }}) and will drift.
+            The complete record is also on
+            <a href="https://scholar.google.com/citations?user=3nj84rkAAAAJ" rel="noopener">Google Scholar</a>,
+            <a href="https://orcid.org/0000-0003-0715-251X" rel="noopener">ORCID</a> and
+            <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Zoladek+J" rel="noopener">PubMed</a>.
+        </p>
+    </div>
+</section>

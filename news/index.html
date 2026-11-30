@@ -1,0 +1,27 @@
+---
+layout: page
+title: News
+eyebrow: News
+heading: News
+lead: Papers out, talks given, and what is going on in the lab.
+permalink: /news/
+---
+
+<section class="section">
+    <div class="wrap wrap--wide">
+        <div class="timeline">
+            {% for item in site.data.news %}
+            <article class="entry">
+                <span class="entry__date">{{ item.date | date: "%d %b %Y" }}</span>
+                <div class="entry__kind"><span class="kind kind--{{ item.kind }}">{{ item.kind }}</span></div>
+                <h3 class="entry__title">
+                    {% if item.url %}
+                    <a href="{{ item.url }}" rel="noopener">{{ item.title }}</a>
+                    {% else %}{{ item.title }}{% endif %}
+                </h3>
+                <p class="entry__text">{{ item.text }}</p>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>

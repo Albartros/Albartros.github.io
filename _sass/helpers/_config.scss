@@ -1,31 +1,43 @@
 /**
- * Définition des couleurs
+ * Design tokens. Change a value here and the whole site follows.
  */
-$background-color: #EEE;
 
-$primary-color: #EF5350; // #2185D0 si thème Bleu.
-$secondary-color: #323232;
+/* Palette ---------------------------------------------------------------- */
+$ink: #0d1b24; // near-black, text on light
+$ink-soft: #3e525e; // secondary text
+$ink-faint: #71858f; // captions, metadata
 
-$font-color: #212121;
-$font-alt-color: #FAFAFA;
+$deep: #07202b; // hero / footer background
+$deep-alt: #0d3140; // gradient partner for $deep
 
-$button-background-color: $primary-color;
-$button-alt-background-color: #C9C9C9;
+$accent: #0f9e8a; // primary accent — teal
+$accent-dark: #0a7a6b;
+$accent-soft: #e2f4f1;
+$warm: #e4792b; // secondary accent, used sparingly
 
-$svg-path-fill-color: $font-color;
+$surface: #ffffff;
+$surface-alt: #f5f7f8; // alternating section background
+$line: #e2e7ea; // hairlines
 
-/**
- * Configuration des polices
- */
-$font-default-line-height: 1;
-$font-default-size: 16px;
-$font-default-style: normal;
+$background-color: $surface;
+$font-color: $ink;
+$font-alt-color: #f3f7f8;
+
+/* Type ------------------------------------------------------------------- */
+$font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+$font-serif: "Spectral", Georgia, "Times New Roman", serif;
+$font-mono: ui-monospace, "SFMono-Regular", "Menlo", monospace;
+
+$font-default-size: 17px;
 $font-default-weight: 400;
+$font-default-line-height: 1.65;
 
-/**
- * Configuration des boutons
- */
-$button-height: 36px;
-$button-small-height: 1.9em;
-$button-padding: 0 8px;
-$button-radius: 3px;
+/* Metrics ---------------------------------------------------------------- */
+$measure: 68ch; // comfortable reading width
+$wrap: 1120px; // page container
+$wrap-wide: 1320px;
+$radius: 10px;
+$radius-lg: 18px;
+
+$shadow-sm: 0 1px 2px rgba(13, 27, 36, 0.06), 0 2px 8px rgba(13, 27, 36, 0.05);
+$shadow-md: 0 2px 6px rgba(13, 27, 36, 0.07), 0 12px 32px rgba(13, 27, 36, 0.09);

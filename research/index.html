@@ -1,0 +1,91 @@
+---
+layout: page
+title: Research
+eyebrow: Research
+heading: Which gene stops which virus, and how the virus answers
+lead: >-
+  Four lines of work, from functional screens that name a restriction factor to
+  the molecular detail of how a flavivirus genome escapes it.
+permalink: /research/
+---
+
+{% assign r = site.data.research %}
+{% assign pubs = site.data.publications %}
+
+<section class="section section--tight">
+    <div class="wrap wrap--wide">
+        <p class="section__lead">{{ r.intro }}</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="wrap wrap--wide">
+        <div class="axes">
+            {% for axis in r.axes %}
+            <article class="axes__item" id="{{ axis.id }}">
+                <span class="axes__number">{{ forloop.index | prepend: '0' | slice: -2, 2 }} —</span>
+
+                <div>
+                    <h2 class="axes__title">
+                        <i class="{{ axis.icon }}" aria-hidden="true"
+                            style="color: #0f9e8a; font-size: .8em; margin-right: .4em;"></i>
+                        {{ axis.title }}
+                    </h2>
+                    <p class="axes__text">{{ axis.text }}</p>
+                </div>
+
+                {% if axis.papers %}
+                <aside class="axes__papers">
+                    <span class="axes__papersTitle">Selected work</span>
+                    {%- for title in axis.papers -%}
+                    {%- assign needle = title | downcase -%}
+                    {%- for pub in pubs -%}
+                    {%- assign hay = pub.title | downcase -%}
+                    {%- if hay == needle -%}
+                    <div class="axis__paper">
+                        {%- if pub.link -%}
+                        <a href="{{ pub.link }}" rel="noopener">{{ pub.title }}</a>
+                        {%- else -%}{{ pub.title }}{%- endif -%}
+                        <span>{{ pub.venue }}</span>
+                    </div>
+                    {%- break -%}
+                    {%- endif -%}
+                    {%- endfor -%}
+                    {%- endfor -%}
+                </aside>
+                {% endif %}
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="section section--alt">
+    <div class="wrap wrap--wide">
+        <div class="split">
+            <div>
+                <div class="section__head">
+                    <span class="section__eyebrow">Toolbox</span>
+                    <h2>How the questions get answered</h2>
+                </div>
+                <ul class="approaches">
+                    {% for a in r.approaches %}
+                    <li class="approaches__item"><i class="fas fa-circle" aria-hidden="true"></i> {{ a }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+
+            <aside>
+                <span class="section__eyebrow">Viruses studied</span>
+                <ul class="models" style="margin-top: .9rem;">
+                    {% for m in r.models %}
+                    <li class="models__item">
+                        <span class="models__label">{{ m.label }}</span>
+                        <span class="models__note">{{ m.note }}</span>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </aside>
+        </div>
+    </div>
+</section>

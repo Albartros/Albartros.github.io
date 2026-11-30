@@ -1,11 +1,18 @@
 ---
 layout: default
-nav: true
+title: Page not found
+permalink: /404.html
 ---
 
-<div class="errorContainer">
-  <div class="error">
-      <h1 class="error__title">404</h1>
-      <h2 class="error__subTitle">La page que vous avez demandé n'existe pas</h2>
-  </div>
-</div>
+<section class="wrap">
+    <div class="error">
+        <div>
+            <span class="error__code">Error 404</span>
+            <h1 class="error__title">This page does not exist</h1>
+            <p class="error__text">The link may be out of date, or the page may have moved.</p>
+            <a class="button" href="{{ '/' | relative_url }}">
+                <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to the home page
+            </a>
+        </div>
+    </div>
+</section>

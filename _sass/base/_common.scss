@@ -1,25 +1,231 @@
-.button {
-    @include transition(background-color 0.25s ease);
-    background-color: rgba(255, 255, 255, .2);
-    bottom: .5em;
-    left: 0;
-    padding: .5em 1.4em;
-    position: absolute;
+/* Layout primitives ------------------------------------------------------ */
 
-    @include b(m) {
-        bottom: 1em;
-        padding: .8em 2em;
-    }
+.wrap {
+    @include wrap();
 
-    &:hover {
-        background-color: $primary-color;
-    }
-
-    i {
-        margin-right: .75em;
+    @include m(wide) {
+        @include wrap($wrap-wide);
     }
 }
 
-.pace .pace-progress {
-    background: $primary-color !important;
+.section {
+    padding: 4rem 0;
+
+    @include b(m) {
+        padding: 5.5rem 0;
+    }
+
+    @include m(alt) {
+        background-color: $surface-alt;
+        border-bottom: 1px solid $line;
+        border-top: 1px solid $line;
+    }
+
+    @include m(tight) {
+        padding: 2.5rem 0;
+    }
+
+    @include e(head) {
+        margin-bottom: 2.5rem;
+        max-width: $measure;
+    }
+
+    @include e(eyebrow) {
+        @include eyebrow();
+        display: block;
+        margin-bottom: 0.75rem;
+    }
+
+    @include e(lead) {
+        color: $ink-soft;
+        font-family: $font-serif;
+        font-size: 1.1rem;
+        margin-top: 1rem;
+
+        @include b(m) {
+            font-size: 1.2rem;
+        }
+    }
+}
+
+.grid {
+    display: grid;
+    gap: 1.5rem;
+
+    @include m(2) {
+        @include b(m) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @include m(3) {
+        @include b(s) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @include b(l) {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    @include m(4) {
+        grid-template-columns: repeat(2, 1fr);
+
+        @include b(l) {
+            grid-template-columns: repeat(4, 1fr);
+        }
+    }
+}
+
+/* Buttons and links ------------------------------------------------------ */
+
+.button {
+    align-items: center;
+    background-color: $accent-dark;
+    border: 1px solid $accent-dark;
+    border-radius: 999px;
+    color: #fff;
+    display: inline-flex;
+    font-size: 0.92rem;
+    font-weight: 500;
+    gap: 0.55em;
+    line-height: 1;
+    padding: 0.85em 1.5em;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+
+    &:hover {
+        background-color: $accent;
+        border-color: $accent;
+        color: #fff;
+        text-decoration: none;
+        transform: translateY(-1px);
+    }
+
+    @include m(ghost) {
+        background-color: transparent;
+        border-color: rgba(255, 255, 255, 0.35);
+        color: $font-alt-color;
+
+        &:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.6);
+            color: #fff;
+        }
+    }
+
+    @include m(outline) {
+        background-color: transparent;
+        border-color: $line;
+        color: $ink;
+
+        &:hover {
+            background-color: $accent-soft;
+            border-color: $accent;
+            color: $accent-dark;
+        }
+    }
+}
+
+.arrow-link {
+    align-items: center;
+    display: inline-flex;
+    font-weight: 500;
+    gap: 0.45em;
+
+    i {
+        font-size: 0.8em;
+        transition: transform 0.2s ease;
+    }
+
+    &:hover {
+        text-decoration: none;
+
+        i {
+            transform: translateX(3px);
+        }
+    }
+}
+
+/* Tags ------------------------------------------------------------------- */
+
+.tag {
+    background-color: $accent-soft;
+    border-radius: 999px;
+    color: $accent-dark;
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    line-height: 1;
+    padding: 0.42em 0.75em;
+    white-space: nowrap;
+
+    @include m(plain) {
+        background-color: $surface-alt;
+        color: $ink-soft;
+    }
+
+    @include m(warm) {
+        background-color: rgba(228, 121, 43, 0.14);
+        color: #b4561b;
+    }
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+/* Card ------------------------------------------------------------------- */
+
+.card {
+    background-color: $surface;
+    border: 1px solid $line;
+    border-radius: $radius-lg;
+    padding: 1.6rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+
+    @include m(hover) {
+        &:hover {
+            border-color: rgba(15, 158, 138, 0.45);
+            box-shadow: $shadow-md;
+            transform: translateY(-2px);
+        }
+    }
+
+    p {
+        color: $ink-soft;
+        max-width: none;
+    }
+}
+
+/* Misc ------------------------------------------------------------------- */
+
+.sr-only {
+    @include sr-only();
+}
+
+.skip-link {
+    background-color: $accent-dark;
+    border-radius: 0 0 $radius 0;
+    color: #fff;
+    left: 0;
+    padding: 0.7em 1.2em;
+    position: absolute;
+    top: 0;
+    transform: translateY(-120%);
+    z-index: 100;
+
+    &:focus {
+        color: #fff;
+        transform: translateY(0);
+    }
+}
+
+hr {
+    background-color: $line;
+    border: 0;
+    height: 1px;
+    margin: 2.5rem 0;
 }

@@ -1,0 +1,37 @@
+{%- comment -%}
+Renders one publication row.
+  include pub.html pub=<entry from _data/publications.yml>
+The journal name is italicised by splitting the `venue` string on its first
+". " (or ", " when there is no period), so entries stay readable as plain YAML.
+{%- endcomment -%}
+{%- assign pub = include.pub -%}
+{%- if pub.venue contains '. ' -%}
+{%- assign vparts = pub.venue | split: '. ' -%}{%- assign vsep = '. ' -%}
+{%- else -%}
+{%- assign vparts = pub.venue | split: ', ' -%}{%- assign vsep = ', ' -%}
+{%- endif -%}
+{%- assign vjournal = vparts | first -%}
+{%- assign vrest = vparts | shift | join: vsep -%}
+{%- assign authors = pub.authors | replace: 'Zoladek J', '<b>Zoladek J</b>' -%}
+<article class="pub" data-year="{{ pub.year }}" data-tags="{{ pub.tags | join: ' ' }}"
+    data-mine="{% if pub.jz %}true{% else %}false{% endif %}">
+    <div>
+        <h3 class="pub__title">
+            {%- if pub.link -%}
+            <a href="{{ pub.link }}" rel="noopener">{{ pub.title }}</a>
+            {%- else -%}
+            {{ pub.title }}
+            {%- endif -%}
+        </h3>
+        <p class="pub__authors">{{ authors }}</p>
+        <p class="pub__venue"><em>{{ vjournal }}</em>{% if vrest != '' %}{{ vsep }}{{ vrest }}{% endif %}</p>
+    </div>
+    <div class="pub__side">
+        {%- if pub.preprint %}<span class="tag tag--warm">Preprint</span>{% endif -%}
+        {%- if pub.citations %}<span class="pub__cites"><b>{{ pub.citations }}</b> citation{% if pub.citations > 1 %}s{% endif %}</span>{% endif -%}
+        {%- if pub.link %}
+        <span class="pub__doi"><a href="{{ pub.link }}" rel="noopener">Read <i class="fas fa-arrow-up-right-from-square"
+                    aria-hidden="true"></i></a></span>
+        {% endif -%}
+    </div>
+</article>

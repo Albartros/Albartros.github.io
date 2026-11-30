@@ -1,98 +1,106 @@
-nav {
-    @include clearfix();
-    @include translateX(-50%);
-    @include align-content(flex-start);
-    @include align-items(center);
-    @include display-flex(flex);
-    @include flex-direction(row);
-    @include flex-wrap(nowrap);
-    @include justify-content(center);
-    color: white;
-    height: 3em;
-    left: 50%;
-    position: absolute;
-    text-align: center;
+.nav {
+    background-color: rgba(7, 32, 43, 0.92);
+    backdrop-filter: saturate(140%) blur(8px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    color: $font-alt-color;
+    position: sticky;
     top: 0;
-    width: 80%;
-    z-index: 2;
-    @include b(m) {
-        height: 4em;
-        text-align: left;
-        @include justify-content(space-between);
-    }
-    &.nav {
-        @include box-shadow($secondary-color 0 0 5px);
-        @include transform(none);
-        background-color: darken($secondary-color, 10);
-        left: 0;
-        padding: 0 5%;
-        position: sticky;
-        width: 100%;
-        @include b(m) {
-            padding: 0 10%;
-        }
-        .logo {
-            @include b(m) {
-                height: 4em;
-            }
-            display: inline-block;
-            height: 3em;
-            vertical-align: middle;
-            @include e(link) {
-                @include b(m) {
-                    line-height: 4em;
-                }
-                line-height: 3em;
-            }
-        }
-    }
-}
+    z-index: 20;
 
-.logo {
-    @include b(m) {
-        display: inline-block;
+    @include m(solid) {
+        background-color: $deep;
     }
-    display: none;
-    height: 4em;
-    vertical-align: middle;
-    @include e(site) {
-        @include b(m) {
-            display: inline-block;
-        }
-        display: none;
-        font-size: 1.2em;
-        line-height: 4em * 0.8;
-        margin-left: 0.15em;
-        text-transform: uppercase;
+
+    @include e(inner) {
+        align-items: center;
+        display: flex;
+        gap: 1rem;
+        justify-content: space-between;
+        min-height: 4.1rem;
+        @include wrap($wrap-wide);
     }
-    @include e(link) {
-        @include b(m) {
-            margin-right: 0;
-        }
-        display: inline-block;
-        line-height: 4em;
-        margin-left: 0.85em;
-        margin-right: 0.85em;
-        position: relative;
-        &::after {
-            @include transition(height .2s ease);
-            background-color: $primary-color;
-            bottom: 0;
-            content: "";
-            display: block;
-            height: 0;
-            position: absolute;
-            width: 100%;
-        }
+
+    @include e(brand) {
+        align-items: center;
+        color: #fff;
+        display: inline-flex;
+        gap: 0.7rem;
+        flex-shrink: 0;
+
         &:hover {
-            &::after {
-                height: 3px;
+            color: #fff;
+            text-decoration: none;
+
+            .nav__mark {
+                border-color: $accent;
             }
         }
+    }
+
+    @include e(mark) {
+        align-items: center;
+        border: 1.5px solid rgba(255, 255, 255, 0.35);
+        border-radius: 50%;
+        display: flex;
+        font-family: $font-serif;
+        font-size: 0.92rem;
+        height: 2.3rem;
+        justify-content: center;
+        letter-spacing: 0.02em;
+        transition: border-color 0.2s ease;
+        width: 2.3rem;
+    }
+
+    @include e(name) {
+        display: block;
+        font-family: $font-serif;
+        font-size: 1.05rem;
+        line-height: 1.1;
+    }
+
+    @include e(role) {
+        color: rgba(243, 247, 248, 0.6);
+        display: none;
+        font-size: 0.72rem;
+        letter-spacing: 0.04em;
+
+        @include b(s) {
+            display: block;
+        }
+    }
+
+    @include e(links) {
+        display: flex;
+        gap: 0.2rem;
+        margin: 0;
+        overflow-x: auto;
+        padding: 0;
+        scrollbar-width: none;
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+    }
+
+    @include e(link) {
+        border-radius: 999px;
+        color: rgba(243, 247, 248, 0.78);
+        display: block;
+        font-size: 0.92rem;
+        padding: 0.5em 0.9em;
+        position: relative;
+        transition: background-color 0.2s ease, color 0.2s ease;
+        white-space: nowrap;
+
+        &:hover {
+            background-color: rgba(255, 255, 255, 0.08);
+            color: #fff;
+            text-decoration: none;
+        }
+
         @include m(active) {
-            &::after {
-                height: 3px;
-            }
+            background-color: rgba(15, 158, 138, 0.22);
+            color: #fff;
         }
     }
 }

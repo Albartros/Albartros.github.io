@@ -1,32 +1,23 @@
-.errorContainer {
-    background: url(../img/background/desert.jpg) no-repeat center 75%;
-    background-size: auto;
-    position: relative;
-    height: calc(100vh - 9.7em);
-    @include b(m) {
-        height: calc(100vh - 8em);
-    }
-}
-
 .error {
-    @include translate(-50%, -50%);
-    @include flexbox(( align-items: center, display: flex, flex-direction: column, ));
-    left: 50%;
-    position: absolute;
-    color: white;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    min-height: 60vh;
+    padding: 4rem 0;
     text-align: center;
-    top: 50%;
-    @include e(title) {
-        font-size: 6em;
-        font-weight: 600;
-        margin: .2em auto;
-        @include b(l) {
-            font-size: 7em;
-        }
+
+    @include e(code) {
+        @include eyebrow($accent-dark);
+        display: block;
+        font-size: 0.85rem;
     }
-    @include e(subTitle) {
-        font-size: 1.3em;
-        font-weight: 400;
-        margin: -1em 0 .5em;
+
+    @include e(title) {
+        margin-top: 0.8rem;
+    }
+
+    @include e(text) {
+        color: $ink-soft;
+        margin: 1rem auto 2rem;
     }
 }

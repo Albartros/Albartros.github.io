@@ -1,0 +1,184 @@
+/* /publications/ — filterable list */
+
+.filters {
+    border-bottom: 1px solid $line;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: space-between;
+    padding-bottom: 1.25rem;
+
+    @include e(group) {
+        align-items: center;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+    }
+
+    @include e(label) {
+        @include eyebrow($ink-faint);
+        margin-right: 0.3rem;
+    }
+
+    @include e(button) {
+        background-color: transparent;
+        border: 1px solid $line;
+        border-radius: 999px;
+        color: $ink-soft;
+        font-size: 0.85rem;
+        padding: 0.45em 0.95em;
+        transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+
+        &:hover {
+            border-color: $accent;
+            color: $accent-dark;
+        }
+
+        @include m(active) {
+            background-color: $ink;
+            border-color: $ink;
+            color: #fff;
+        }
+    }
+
+    @include e(count) {
+        color: $ink-faint;
+        font-size: 0.85rem;
+        padding-top: 0.5rem;
+    }
+}
+
+.pubs {
+    margin-top: 2rem;
+
+    @include e(year) {
+        align-items: baseline;
+        display: flex;
+        gap: 1rem;
+        margin: 2.5rem 0 1rem;
+
+        &:first-child {
+            margin-top: 0;
+        }
+
+        &::after {
+            background-color: $line;
+            content: "";
+            flex: 1;
+            height: 1px;
+        }
+    }
+
+    @include e(yearLabel) {
+        font-family: $font-serif;
+        font-size: 1.5rem;
+        color: $ink;
+    }
+
+    /* a year heading whose publications are all filtered out */
+    @include m(empty) {
+        display: none;
+    }
+}
+
+.pub {
+    border-top: 1px solid $line;
+    display: grid;
+    gap: 0.35rem 1.5rem;
+    padding: 1.3rem 0;
+
+    @include b(l) {
+        grid-template-columns: minmax(0, 1fr) 9rem;
+    }
+
+    &:first-of-type {
+        border-top: 0;
+    }
+
+    @include m(hidden) {
+        display: none;
+    }
+
+    @include e(title) {
+        font-family: $font-serif;
+        font-size: 1.08rem;
+        font-weight: 400;
+        line-height: 1.35;
+        margin: 0;
+
+        a {
+            color: $ink;
+
+            &:hover {
+                color: $accent-dark;
+            }
+        }
+    }
+
+    @include e(authors) {
+        color: $ink-soft;
+        font-size: 0.88rem;
+        line-height: 1.5;
+        margin-top: 0.3rem;
+        max-width: none;
+
+        b {
+            color: $ink;
+            font-weight: 600;
+        }
+    }
+
+    @include e(venue) {
+        color: $ink-faint;
+        font-size: 0.86rem;
+        margin-top: 0.25rem;
+        max-width: none;
+
+        em {
+            color: $ink-soft;
+            font-style: normal;
+            font-weight: 500;
+        }
+    }
+
+    @include e(side) {
+        align-items: flex-start;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+
+        @include b(l) {
+            flex-direction: column;
+            align-items: flex-end;
+            text-align: right;
+        }
+    }
+
+    @include e(cites) {
+        color: $ink-faint;
+        font-size: 0.78rem;
+        white-space: nowrap;
+
+        b {
+            color: $ink;
+            font-size: 0.95rem;
+        }
+    }
+
+    @include e(doi) {
+        font-size: 0.8rem;
+        white-space: nowrap;
+    }
+}
+
+.pubs-empty {
+    color: $ink-faint;
+    display: none;
+    font-family: $font-serif;
+    font-size: 1.05rem;
+    padding: 2.5rem 0;
+
+    @include m(visible) {
+        display: block;
+    }
+}

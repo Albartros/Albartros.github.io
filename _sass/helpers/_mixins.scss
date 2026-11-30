@@ -1,66 +1,37 @@
 /**
- * Mixins de polices
+ * Fonts
  */
-
-@import url("https://fonts.googleapis.com/css?family=Lato:300,400|Roboto:100|Source+Sans+Pro:300,400,600|Open+Sans:600");
-
-@mixin default-font() {
-    font: $font-default-style $font-default-weight $font-default-size "Source Sans Pro", sans-serif;
-    line-height: $font-default-line-height;
-}
-
-@mixin roboto-font() {
-    font-family: "Roboto", sans-serif;
-}
-
-@mixin lato-font() {
-    font-family: "Lato", sans-serif;
-}
-
-@mixin open-sans() {
-    font-family: "Open Sans", sans-serif;
-}
-
-@mixin monserrat-font() {
-    font-family: "Monserrat", sans-serif;
-}
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap");
 
 /**
- * Breakpoint
+ * Breakpoints — mobile first, min-width only.
+ *   s  480px  ·  m  768px  ·  l  992px  ·  xl 1280px
  */
-
 @mixin b($point) {
-    @if $point==m {
+    @if $point == s {
+        @media (min-width: 480px) {
+            @content;
+        }
+    } @else if $point == m {
         @media (min-width: 768px) {
             @content;
         }
-    }
-    @else if $point==l {
+    } @else if $point == l {
         @media (min-width: 992px) {
             @content;
         }
-    }
-    @else if $point==xl {
-        @media (min-width: 1920px) {
-            @content;
-        }
-    }
-    @else if $point==xxl {
+    } @else if $point == xl {
         @media (min-width: 1280px) {
             @content;
         }
     }
-    @else if $point==uhd {
-        @media (min-height: 2160px) {
-            @content;
-        }
-    }
 }
 
 /**
- * Norme BEM
+ * BEM shorthands, kept from the previous build of this site.
+ *   @include e(title)     ->  &__title
+ *   @include m(active)    ->  &--active
  */
-
 @mixin e($element) {
     &__#{$element} {
         @content;
@@ -71,4 +42,49 @@
     &--#{"" + $modifier} {
         @content;
     }
+}
+
+/**
+ * Layout helpers
+ */
+@mixin wrap($max: $wrap) {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: $max;
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 100%;
+
+    @include b(m) {
+        padding-left: 32px;
+        padding-right: 32px;
+    }
+}
+
+@mixin stack($gap: 1rem) {
+    > * + * {
+        margin-top: $gap;
+    }
+}
+
+/* Visually hidden but available to screen readers */
+@mixin sr-only() {
+    border: 0;
+    clip: rect(0 0 0 0);
+    height: 1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+}
+
+/* Small uppercase label used above section titles */
+@mixin eyebrow($color: $accent-dark) {
+    color: $color;
+    font-family: $font-sans;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
 }
