@@ -8,7 +8,7 @@ description: >-
 
 {% assign p = site.data.profile %}
 {% assign r = site.data.research %}
-{% assign n = site.data.network %}
+{% assign f = site.data.funding %}
 {% assign pubs = site.data.publications %}
 
 <header class="hero">
@@ -106,30 +106,26 @@ description: >-
     </div>
 </section>
 
-<!-- Collaborations ------------------------------------------------------- -->
+<!-- Funders ----------------------------------------------------------- -->
+{% if f.funders %}
 <section class="section">
     <div class="wrap wrap--wide">
         <div class="split">
             <div>
                 <div class="section__head">
-                    <span class="section__eyebrow">Collaborations</span>
-                    <h2>Work done with other labs</h2>
-                    <p class="section__lead">{{ n.intro }}</p>
+                    <span class="section__eyebrow">Supported by</span>
+                    <h2>The work is funded by</h2>
                 </div>
-
-                <ul class="partners">
-                    {% for c in n.collaborations %}
-                    <li class="partners__item">
-                        {{ c.name }} <span class="partners__place">{{ c.place | split: ',' | last }}</span>
+                <ul class="funders">
+                    {% for funder in f.funders %}
+                    <li class="funders__item">
+                        <a href="{{ funder.url }}" rel="noopener" title="{{ funder.name }}">
+                            <img src="{{ funder.logo | relative_url }}" alt="{{ funder.name }}"
+                                style="height: {{ funder.height | default: 40 }}px" loading="lazy">
+                        </a>
                     </li>
                     {% endfor %}
                 </ul>
-
-                <p style="margin-top: 2rem;">
-                    <a class="arrow-link" href="{{ '/collaborations/' | relative_url }}">
-                        Collaborations, grants and awards <i class="fas fa-arrow-right" aria-hidden="true"></i>
-                    </a>
-                </p>
             </div>
 
             <aside class="split__aside">
@@ -148,38 +144,10 @@ description: >-
         </div>
     </div>
 </section>
-
-<!-- News ---------------------------------------------------------------- -->
-<section class="section section--alt">
-    <div class="wrap wrap--wide">
-        <div class="section__head">
-            <span class="section__eyebrow">News</span>
-            <h2>Recent</h2>
-        </div>
-
-        <div class="timeline">
-            {% for item in site.data.news limit: 5 %}
-            <article class="entry">
-                <span class="entry__date">{{ item.date | date: "%d %b %Y" }}</span>
-                <div class="entry__kind"><span class="kind kind--{{ item.kind }}">{{ item.kind }}</span></div>
-                <h3 class="entry__title">
-                    {% if item.url %}<a href="{{ item.url }}" rel="noopener">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}
-                </h3>
-                <p class="entry__text">{{ item.text }}</p>
-            </article>
-            {% endfor %}
-        </div>
-
-        <p style="margin-top: 2rem;">
-            <a class="arrow-link" href="{{ '/news/' | relative_url }}">
-                All news <i class="fas fa-arrow-right" aria-hidden="true"></i>
-            </a>
-        </p>
-    </div>
-</section>
+{% endif %}
 
 <!-- Elsewhere + metrics -------------------------------------------------- -->
-<section class="section section--tight">
+<section class="section section--tight section--alt">
     <div class="wrap wrap--wide">
         <div class="coda">
             <div>
@@ -198,6 +166,12 @@ description: >-
                     {{ p.affiliation }}{% if p.institution_url %} —
                     <a href="{{ p.institution_url }}" rel="noopener">irim.cnrs.fr</a>{% endif %}<br>
                     {{ p.city }}
+                </p>
+
+                <p style="margin-top: 1.2rem;">
+                    <a class="arrow-link" href="{{ '/funding/' | relative_url }}">
+                        Grants and awards <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                    </a>
                 </p>
             </div>
 

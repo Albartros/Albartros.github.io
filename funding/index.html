@@ -1,47 +1,15 @@
 ---
 layout: page
-title: Collaborations
-eyebrow: Collaborations
-heading: Who the work is done with
-lead: Labs, funding and awards behind the projects on this site.
-permalink: /collaborations/
+title: Grants & awards
+eyebrow: Funding
+heading: Grants and awards
+lead: The funding behind the work, and the recognition it has had.
+permalink: /funding/
 ---
 
-{% assign n = site.data.network %}
+{% assign f = site.data.funding %}
 
 <section class="section">
-    <div class="wrap wrap--wide">
-        <div class="section__head">
-            <span class="section__eyebrow">Partner labs</span>
-            <h2>Collaborations</h2>
-            <p class="section__lead">{{ n.intro }}</p>
-        </div>
-
-        <div class="collabs">
-            {% for c in n.collaborations %}
-            <article class="card card--hover collab">
-                <div class="collab__head">
-                    {% assign parts = c.name | split: ' ' %}
-                    <span class="collab__mark" aria-hidden="true">
-                        {%- for part in parts limit: 2 -%}{{ part | slice: 0, 1 }}{%- endfor -%}
-                    </span>
-                    <div>
-                        <span class="collab__name">
-                            {% if c.url %}<a href="{{ c.url }}" rel="noopener">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}
-                        </span>
-                        <span class="collab__lab">{{ c.lab }}</span>
-                        <span class="collab__place">{{ c.place }}</span>
-                    </div>
-                </div>
-                <p class="collab__text">{{ c.text }}</p>
-                {% if c.topic %}<span class="tag">{{ c.topic }}</span>{% endif %}
-            </article>
-            {% endfor %}
-        </div>
-    </div>
-</section>
-
-<section class="section section--alt">
     <div class="wrap wrap--wide">
         <div class="split">
             <div>
@@ -50,7 +18,7 @@ permalink: /collaborations/
                     <h2>Grants</h2>
                 </div>
                 <ul class="funding">
-                    {% for g in n.grants %}
+                    {% for g in f.grants %}
                     <li class="funding__item{% if g.placeholder %} funding__item--placeholder{% endif %}">
                         <span class="funding__period">{{ g.period }}</span>
                         <span class="funding__title">{{ g.title }}</span>
@@ -67,7 +35,7 @@ permalink: /collaborations/
                     <h2>Awards</h2>
                 </div>
                 <ul class="funding">
-                    {% for a in n.awards %}
+                    {% for a in f.awards %}
                     <li class="funding__item{% if a.placeholder %} funding__item--placeholder{% endif %}">
                         <span class="funding__period">{{ a.period }}</span>
                         <span class="funding__title">{{ a.title }}</span>
@@ -80,3 +48,24 @@ permalink: /collaborations/
         </div>
     </div>
 </section>
+
+{% if f.funders %}
+<section class="section section--alt">
+    <div class="wrap wrap--wide">
+        <div class="section__head">
+            <span class="section__eyebrow">Supported by</span>
+            <h2>Funders</h2>
+        </div>
+        <ul class="funders">
+            {% for funder in f.funders %}
+            <li class="funders__item">
+                <a href="{{ funder.url }}" rel="noopener" title="{{ funder.name }}">
+                    <img src="{{ funder.logo | relative_url }}" alt="{{ funder.name }}"
+                        style="height: {{ funder.height | default: 40 }}px" loading="lazy">
+                </a>
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+</section>
+{% endif %}

@@ -12,7 +12,7 @@ Nothing on the site is hard-coded in HTML; every page reads from `_data/`:
 | `_data/profile.yml` | Name, affiliation, pitch, profile links, Scholar metrics |
 | `_data/research.yml` | Research axes, model viruses, methods |
 | `_data/publications.yml` | Publication list — Jim's own papers only (see fields below) |
-| `_data/network.yml` | Collaborations, grants and awards |
+| `_data/funding.yml` | Funder logos (home page strip), grants and awards |
 | `_data/news.yml` | News timeline (`kind`: `paper`, `talk`, `award`, `lab`) |
 | `_data/navigation.yml` | Top navigation |
 
@@ -39,8 +39,24 @@ Citation numbers and the `metrics:` block in `profile.yml` are **manual
 snapshots** of Google Scholar, not a live feed. Refresh them when convenient;
 the site states the date it shows.
 
-Entries in `network.yml` marked `placeholder: true` render muted — they are
+Entries in `funding.yml` marked `placeholder: true` render muted — they are
 prompts to fill in, not real records. Remove the flag once the entry is real.
+
+### Funders
+
+Add or remove one in `funding.yml` and the home page strip follows. Put the
+logo in `img/funders/` and give the height it should sit at:
+
+```yaml
+funders:
+  - name: Agence nationale de la recherche
+    url: https://anr.fr/
+    logo: /img/funders/anr.png
+    height: 40      # px; logos come in every proportion, this evens the row
+```
+
+Grants and awards live on `/funding/`, which is deliberately out of the main
+navigation — it is linked from the foot of the home page and from the footer.
 
 ### Images
 

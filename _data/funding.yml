@@ -1,0 +1,49 @@
+# ---------------------------------------------------------------------------
+# Funders, grants and awards.
+#
+# `funders` drives the logo strip on the home page and nothing else: add or
+# remove an entry and the strip follows. Put the logo in img/funders/ (SVG, or
+# PNG at roughly 2× its displayed height) and set `height` to how tall it
+# should sit, in pixels — logos come at wildly different proportions, so this
+# is what keeps the row visually even.
+#
+# Entries under `grants` and `awards` marked `placeholder: true` render muted
+# on /funding/: they are prompts to fill in, not real records.
+# ---------------------------------------------------------------------------
+
+funders:
+  - name: ANRS Maladies infectieuses émergentes
+    short: ANRS MIE
+    url: https://anrs.fr/
+    logo: /img/funders/anrs-mie.svg
+    height: 52
+
+  - name: Agence nationale de la recherche
+    short: ANR
+    url: https://anr.fr/
+    logo: /img/funders/anr.png
+    height: 40
+
+# --- Funding -------------------------------------------------------------
+# Replace these with the real records; delete `placeholder: true` once real.
+grants:
+  - title: Postdoctoral fellowship
+    funder: Funding body
+    period: 20XX–20XX
+    role: Fellow
+    text: Fellowship supporting the current project.
+    placeholder: true
+
+  - title: Project grant
+    funder: Funding body
+    period: 20XX–20XX
+    role: Participant
+    text: Project on interferon-stimulated genes and flavivirus replication.
+    placeholder: true
+
+awards:
+  - title: Award or prize
+    funder: Awarding society
+    period: 20XX
+    text: Add prizes, travel awards and selected talks here.
+    placeholder: true
