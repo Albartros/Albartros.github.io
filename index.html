@@ -36,13 +36,13 @@ description: >-
             </ul>
         </div>
 
-        <div class="hero__figure">
-            {% if p.portrait %}
-            <img class="hero__portrait" src="{{ p.portrait | relative_url }}" alt="{{ p.name }}">
-            {% endif %}
-            {% include figures/cycle.svg %}
-        </div>
+        {% if p.portrait %}
+        <img class="hero__portrait" src="{{ p.portrait | relative_url }}" alt="{{ p.name }}">
+        {% endif %}
     </div>
+
+    <!-- the replication cycle, running the full width under the header -->
+    <div class="hero__band">{% include figures/cycle.svg %}</div>
 </header>
 
 <!-- Research ------------------------------------------------------------ -->

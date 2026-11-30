@@ -53,12 +53,13 @@ prompts to fill in, not real records. Remove the flag once the entry is real.
 - **Illustrations** — inline SVG line art in `_includes/figures/`, coloured by
   `_sass/pages/_figure.scss`. `motif-<axis id>.svg` must match an axis `id` in
   `_data/research.yml`.
-- **Hero animation** — `_includes/figures/cycle.svg` plus `_sass/pages/_cycle.scss`
-  follow one viral RNA through translation, replication and packaging. Every
-  animation shares the `$cycle` duration and starts and ends in the same state,
-  so the scene loops without a seam; change `$cycle` to retime the whole thing.
-  Paint lives on the SVG elements (CSS cannot reach into `<use>` shadow trees),
-  CSS owns motion only. Motion stops under `prefers-reduced-motion`.
+- **Hero animation** — the strip under the header is cut out of
+  `img/cycle-source.svg`, the author's own figure of the flavivirus replication
+  cycle: the ER band becomes the stage, and the RNA, polyprotein and virion
+  glyphs are lifted from it and animated. See `tools/README.md` to rebuild it.
+  Motion lives in `_sass/pages/_cycle.scss`; every animation shares the `$cycle`
+  duration and ends where it began, so the loop has no seam — change `$cycle` to
+  retime the whole thing. Motion stops under `prefers-reduced-motion`.
 
 ## Local development
 
