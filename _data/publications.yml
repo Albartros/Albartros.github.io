@@ -1,6 +1,8 @@
 # Publications — source: nisolelab.com/publications, Google Scholar & OpenAlex (snapshot Nov 2026)
 # Every entry here is one of Jim's own papers.
-# Fields: featured = highlighted on the home page · preprint = not peer-reviewed yet
+# `abstract` (from OpenAlex) is shown trimmed in the list and opens on hover.
+# Fields: featured = shown on the home page (needs a `cover`) · preprint = not peer-reviewed yet
+# cover = first page of the article, in img/covers/
 # citations = Google Scholar count (update manually)
 
 - title: "MITD1 restricts HIV-1 release by targeting ESCRT-III proteins"
@@ -8,8 +10,21 @@
   venue: "Cell Reports. 2026, 45(8):117773."
   journal: "Cell Reports"
   year: 2026
-  link: "https://doi.org/10.1016/j.celrep.2026.117773"
+  cover: "/img/covers/mitd1-hiv-cellreports.webp"
   featured: true
+  link: "https://doi.org/10.1016/j.celrep.2026.117773"
+  abstract: >-
+    HIV-1 release from infected cells requires coordinated action of the viral Gag protein and
+    the host endosomal sorting complexes required for transport (ESCRT) machinery. How innate
+    immunity regulates ESCRT function to limit viral egress remains unclear. Here, we show that
+    MITD1, a cell type-specific interferon-stimulated gene, is a potent inhibitor of ESCRT-
+    dependent HIV-1 budding. MITD1 engages ESCRT-III subunits CHMP1B and CHMP4B, driving their
+    incorporation into aggregates and impairing ESCRT-III assembly during HIV-1 budding. This
+    disrupts the final steps of virion release, causing an accumulation of immature particles at
+    the plasma membrane. MITD1 overexpression reduces HIV-1 release from cell lines, primary
+    peripheral blood mononuclear cells (PBMCs), and human microglia, while sparing the release
+    of ESCRT-independent viruses. These findings establish MITD1 as an interferon-stimulated
+    restriction factor that limits HIV-1 egress by perturbing ESCRT-III assembly.
   citations: 1
   tags: [innate-immunity, retroviruses]
 
@@ -19,6 +34,24 @@
   journal: "Biomed J"
   year: 2026
   link: "https://doi.org/10.1016/j.bj.2026.101058"
+  abstract: >-
+    Cellular membranes emerge as contested territories in the virus-host conflict. Many viruses
+    depend on host membrane systems throughout their life cycle for entry, replication,
+    assembly, and egress. At the same time, innate immune sensing and interferon (IFN) signaling
+    are themselves organized around membrane-associated platforms. Cellular membranes therefore
+    function both as essential substrates for viral replication and as central sites of
+    antiviral defense. In this review, we examine how IFN-induced responses reshape membrane
+    biology through coordinated changes in lipid metabolism, membrane biophysics, intracellular
+    trafficking, and organelle organization. These membrane-centered defenses restrict viral
+    entry, alter endomembrane permissiveness, interfere with virion release, and disrupt the
+    formation and function of virus-induced replication organelles. We further discuss how
+    positive-strand RNA viruses counteract these pressures by reprogramming lipid metabolism and
+    actively remodeling intracellular membranes to preserve replication-competent niches.
+    Together, these observations support a unifying framework in which viruses and host defenses
+    compete for control over membrane identity, organization, and accessibility. This membrane-
+    centered perspective connects innate immune signaling, membrane homeostasis, and viral
+    replication, and highlights membrane-associated processes as promising targets for broad-
+    spectrum antiviral strategies.
   tags: []
 
 - title: "Multiple orthoflaviviruses secrete sfRNA in mosquito saliva to promote transmission by inhibiting MDA5-mediated early interferon response"
@@ -27,6 +60,24 @@
   journal: "Nat Commun"
   year: 2026
   link: "https://doi.org/10.1038/s41467-026-77288-4"
+  abstract: >-
+    Numerous orthoflaviviruses transmitted through the bites of different mosquito species
+    infect more than 500 million people annually. Skin infection at the bite site represents a
+    critical and conserved step in transmission and a deeper understanding of this process will
+    promote the design of broad-spectrum interventions. Here, we identify and characterize a
+    transmission-enhancing viral factor in mosquito saliva that is shared across
+    orthoflaviviruses. Saliva from West Nile virus-infected Culex and Zika virus-infected Aedes
+    contains a viral non-coding RNA, subgenomic flaviviral RNA (sfRNA), within lipid vesicles
+    distinct from virions. Higher concentration of sfRNA in infectious saliva positively
+    correlates with infection intensity in human cells and skin explants. Early sfRNA delivery
+    into transmission-relevant skin cell types and human skin explant demonstrate that sfRNA is
+    responsible for the infection enhancement. Co-inoculation of sfRNA in a mouse model of
+    transmission enhanced skin infection and worsened disease severity, supporting the role of
+    salivary sfRNA as a transmission-enhancer. Mechanistically, salivary sfRNA attenuates early
+    interferon response in human skin cells and skin explants by disrupting MDA5 signaling. Our
+    results, derived from two distinct orthoflaviviruses and supported by prior studies,
+    establish salivary sfRNA as a pan-orthoflavivirus transmission-enhancing factor driven by a
+    conserved viral non-coding RNA.
   tags: [arboviruses, innate-immunity]
 
 - title: "Lost in Translation: Interferon-stimulated genes targeting flavivirus protein synthesis"
@@ -35,6 +86,25 @@
   journal: "J Virol"
   year: 2026
   link: "https://doi.org/10.1128/jvi.00303-26"
+  abstract: >-
+    Flaviviruses are positive-sense RNA viruses that rely entirely on host translation machinery
+    to express their genome, making protein synthesis a central point of vulnerability.
+    Interferon-stimulated genes (ISGs) exploit this dependence through diverse and
+    mechanistically distinct strategies. PKR and IFIT proteins interfere primarily with
+    translation initiation by targeting initiation factors or cap recognition, whereas SLFN11
+    and SAMD9L impair elongation through codon- and tRNA-dependent mechanisms. In parallel, ZAP,
+    SHFL, and ISG20 inhibit translation by excluding viral RNAs from ribosomes or promoting
+    their degradation. These antiviral activities highlight that ISG-mediated restriction is
+    often highly selective, targeting viral RNAs on features such as cap structure, nucleotide
+    composition, codon usage, and RNA folding. As a result, translation emerges as a central
+    interface of host-virus conflict, where subtle differences between viral and cellular mRNAs
+    can be exploited to achieve potent antiviral effects while preserving host protein
+    synthesis. This minireview highlights recent advances in the identification and
+    characterization of ISGs that restrict flavivirus protein synthesis and integrates them into
+    a unified framework based on their primary mechanism of action. Emphasizing how host
+    defenses target multiple stages of translation provides a conceptual basis for understanding
+    how innate immunity controls flavivirus replication and highlights viral translation as a
+    promising target for selective antiviral strategies.
   citations: 1
   tags: [arboviruses, innate-immunity, translation]
 
@@ -43,8 +113,35 @@
   venue: "PLoS Pathog. 2025, 21(12):e1013773."
   journal: "PLoS Pathog"
   year: 2025
-  link: "https://doi.org/10.1371/journal.ppat.1013773"
+  cover: "/img/covers/samd9l-ppat.webp"
   featured: true
+  link: "https://doi.org/10.1371/journal.ppat.1013773"
+  abstract: >-
+    Interferon-stimulated genes (ISGs) play a pivotal role in the innate immune response to
+    viral infection. Among them, SAMD9 and its paralog SAMD9L have recently emerged as important
+    antiviral effectors with translation-inhibitory activity. While both proteins restrict
+    poxvirus, rotavirus and reovirus replication, only SAMD9L has been shown to inhibit HIV and
+    other lentiviruses. In this study, we identify human SAMD9L as a potent and broad-spectrum
+    restriction factor that targets multiple medically relevant flaviviruses, including West
+    Nile virus (WNV), Zika virus (ZIKV), dengue virus (DENV), and Usutu virus (USUV). Exogenous
+    expression of SAMD9L, but not SAMD9, efficiently suppressed replication of all tested
+    flaviviruses. Furthermore, its knockdown in human myeloid cells, including microglial cells
+    and primary macrophages, impaired the antiviral activity of type I interferon, identifying
+    SAMD9L as a key antiviral ISG in primary target cells of flavivirus infection.
+    Mechanistically, we demonstrate that SAMD9L inhibits viral replication by targeting the
+    translation of flaviviral RNA, and that this activity depends on its Schlafen-like
+    ribonuclease domain, previously implicated in the inhibition of HIV-1 translation.
+    Interestingly, although SAMD9 does not inhibit flavivirus replication, it is able to repress
+    the translation of flaviviral RNA outside the context of infection, suggesting that its
+    activation may be virus-specific or that flaviviruses have evolved mechanisms to evade or
+    counteract SAMD9's antiviral activity. Finally, we confirm that SAMD9 and SAMD9L
+    overexpression induces activation of the innate immune response. However, this
+    immunostimulatory function is dispensable for SAMD9L-mediated antiviral activity, since
+    SAMD9L is able to restrict flavivirus replication independently of innate immune activation.
+    Together, our findings broaden the known antiviral repertoire of SAMD9L, establish its
+    essential role in restricting flavivirus replication via translational repression, and
+    highlight its function as a key component of the cellular defenses against flaviviruses in
+    myeloid cells.
   citations: 7
   tags: [arboviruses, innate-immunity, translation]
 
@@ -53,8 +150,32 @@
   venue: "PLoS Negl Trop Dis. 2025, 19(7):e0013326."
   journal: "PLoS Negl Trop Dis"
   year: 2025
-  link: "https://doi.org/10.1371/journal.pntd.0013326"
+  cover: "/img/covers/zika-african-pntd.webp"
   featured: true
+  link: "https://doi.org/10.1371/journal.pntd.0013326"
+  abstract: >-
+    Zika virus (ZIKV) is a neurotropic Orthoflavivirus transmitted by mosquito vectors, which
+    has evolved into two lineages, namely African and Asian. ZIKV from the Asian lineage has
+    been responsible for epidemics in the Pacific and the Americas, the largest of which
+    occurred in Brazil in 2015 and was associated with severe neurological disorders, including
+    cases of microcephaly and other congenital fetal malformations. Although never implicated in
+    human epidemics, African strains exhibit faster replication, higher virus production, and
+    greater virulence in animal models compared to their Asian counterparts. A key feature that
+    may account for the better fitness of African ZIKV strains compared to Asian ones is the
+    fact that they are more resistant to interferon (IFN). IFN response is a major host defense
+    mechanism against viral infections, which culminates in the induction of hundreds of IFN-
+    induced genes (ISGs) whose products inhibit viral replication. By screening an array of ISGs
+    known for their antiviral activity, we show that African ZIKV strains are globally more
+    resistant than their Asian counterparts to ISG-mediated restriction. In particular, SHFL,
+    RTP4 and IFI6, which were the three most active ISGs against Asian viruses, had little or no
+    effect on the replication of African ZIKV strains. These observations therefore suggest that
+    if African strains are more resistant to the antiviral effect of IFN than Asian strains,
+    this is not because they have greater capacity to inhibit IFN signaling, but rather because
+    they are able to escape ISG-mediated restriction. Our results provide an explanation as to
+    why viruses of African origin spread more rapidly and efficiently in vitro than their Asian
+    counterparts as repeatedly demonstrated. However, it remains unclear why, despite their
+    greater virulence and resistance to cellular antiviral defenses, ZIKV strains of the African
+    lineage have never been identified in large-scale epidemics.
   citations: 2
   tags: [arboviruses, innate-immunity]
 
@@ -63,8 +184,29 @@
   venue: "Proc Natl Acad Sci U S A. 2025, 122(12):e2502064122."
   journal: "Proc Natl Acad Sci U S A"
   year: 2025
-  link: "https://doi.org/10.1073/pnas.2502064122"
+  cover: "/img/covers/mitd1-pnas.webp"
   featured: true
+  link: "https://doi.org/10.1073/pnas.2502064122"
+  abstract: >-
+    West Nile virus (WNV) and Usutu virus (USUV) are closely related mosquito-borne neurotropic
+    flaviviruses that share common transmission cycle and can infect humans. However, while
+    human infections by WNV are widespread, infections by USUV are comparatively less frequent,
+    less severe, and currently limited to Africa and Europe. To identify human host factors that
+    contribute to the pathogenic signatures of these two flaviviruses, we carried out an arrayed
+    expression screen of over 1,300 interferon-stimulated genes (ISGs). Several ISGs known to
+    target flaviviruses, including IFI6, SHFL, and RTP4 were among the strongest hits.
+    Interestingly, we also found MITD1, an ISG with no previously reported antiviral activity,
+    among the strongest hits. We demonstrated that the antiviral activity of MITD1 was not
+    limited to USUV and WNV, since it also inhibited Zika and dengue virus replication. We found
+    MITD1 to interfere with viral RNA replication by sequestering specific endosomal sorting
+    complexes required for transport-III (ESCRT-III) proteins involved in the formation of viral
+    replication factories. MITD1 expression was not increased by type I interferon (IFN-I) in
+    most human cells and mouse tissues that we examined, although WNV and USUV replication was
+    strongly inhibited by IFN-I. Strikingly, MITD1 was induced in the brain of USUV-infected
+    mice and importantly, in human monocyte-derived microglia. Using human microglial-like
+    cells, we confirmed that MITD1 is an essential mediator of the anti-flavivirus activity of
+    IFN-I in these cells. We conclude that MITD1 plays a key role in the cellular defenses
+    against neurotropic flaviviruses.
   citations: 11
   tags: [arboviruses, innate-immunity]
 
@@ -82,6 +224,19 @@
   journal: "Bioorg Chem"
   year: 2025
   link: "https://doi.org/10.1016/j.bioorg.2025.109104"
+  abstract: >-
+    This study presents the design, synthesis, and biological evaluation of novel
+    N-arylsulfonamide nucleosides as inhibitors of the SARS-CoV-2 nsp14 N7-methyltransferase.
+    Several compounds demonstrate potent nanomolar inhibition in vitro, with structure-activity
+    relationship analysis revealing the importance of aryl substituents on activity and
+    physicochemical properties. Approaches aimed to improve cellular delivery using carbonate
+    and isobutyryl prodrugs show partial conversion to the active form upon incubation in cell
+    extracts, while orthoester prodrugs remain stable and inactive. Additionally, a fluorescent
+    analogue was synthesized to track intracellular uptake and distribution, confirming
+    cytoplasmic localization. These results highlight the N-arylsulfonamide nucleoside scaffold
+    as a promising antiviral chemotype against SARS-CoV-2, and emphasize the critical role of
+    chemical modifications for optimizing biological activity and pharmacokinetic profiles
+    toward effective COVID-19 therapies.
   citations: 3
   tags: [coronaviruses]
 
@@ -99,6 +254,22 @@
   journal: "Cell Metab"
   year: 2025
   link: "https://doi.org/10.1016/j.cmet.2025.05.015"
+  abstract: >-
+    Many flaviviruses with high pandemic potential are transmitted through mosquito bites. While
+    mosquito saliva is essential for transmission and represents a promising pan-flaviviral
+    target, there is a dearth of knowledge on salivary metabolic transmission enhancers. Here,
+    we show that extracellular vesicle (EV)-derived sphingomyelins in mosquito saliva
+    reconfigure the human cell lipidome to increase viral protein levels, boosting skin
+    infection and enhancing transmission for flaviviruses. Lipids within internalized mosquito
+    EVs enhance infection in fibroblast and immune human primary cells for multiple
+    flaviviruses. Mosquito EV lipids selectively increase viral translation by inhibiting
+    infection-induced endoplasmic reticulum (ER)-associated degradation of viral proteins.
+    Infection enhancement solely results from the sphingomyelins within salivary mosquito EVs
+    that augment human cell sphingomyelin concentration. Finally, EV-lipid co-inoculation
+    exacerbates disease severity in vivo in mouse transmission assays. By discovering and
+    elucidating how metabolic components of mosquito saliva promote transmission of
+    flaviviruses, our study unveils lipids as a new category of targets against vectored
+    transmission.
   citations: 10
   tags: [arboviruses]
 
@@ -108,6 +279,11 @@
   journal: "Trends Microbiol"
   year: 2025
   link: "https://doi.org/10.1016/j.tim.2025.01.014"
+  abstract: >-
+    ISG20 is a broad-spectrum antiviral protein capable of specifically degrading viral RNA.
+    Here, we examine the different strategies developed by viruses to evade ISG20-mediated
+    restriction, shedding light on how this exonuclease distinguishes between self and non-self
+    RNAs, and highlighting the many questions that remain unanswered.
   citations: 7
   tags: [innate-immunity]
 
@@ -117,6 +293,24 @@
   journal: "bioRxiv"
   year: 2025
   link: "https://doi.org/10.1101/2025.01.21.634113"
+  abstract: >-
+    Numerous orthoflaviviruses transmitted through the bites of different mosquito species
+    infect more than 500 million people annually. Skin infection at the bite site represents a
+    critical and conserved step in transmission and a deeper understanding of this process will
+    promote the design of broad-spectrum interventions. Here, we identify and characterize a
+    transmission-enhancing viral factor in mosquito saliva that is shared across
+    orthoflaviviruses. Saliva from West Nile virus-infected Culex and Zika virus-infected Aedes
+    contains a viral non-coding RNA, subgenomic flaviviral RNA (sfRNA), within lipid vesicles
+    distinct from virions. Higher concentration of sfRNA in infectious saliva positively
+    correlates with infection intensity in human cells and skin explants. Early sfRNA delivery
+    into transmission-relevant skin cell types and human skin explant demonstrate that sfRNA is
+    responsible for the infection enhancement. Co-inoculation of sfRNA in a mouse model of
+    transmission enhanced skin infection and worsened disease severity, supporting the role of
+    salivary sfRNA as a transmission-enhancer. Mechanistically, salivary sfRNA attenuates early
+    interferon response in human skin cells and skin explants by disrupting MDA5 signaling. Our
+    results, derived from two distinct orthoflaviviruses and supported by prior studies,
+    establish salivary sfRNA as a pan-orthoflavivirus transmission-enhancing factor driven by a
+    conserved viral non-coding RNA.
   preprint: true
   tags: [arboviruses, innate-immunity]
 
@@ -125,8 +319,25 @@
   venue: "Nat Commun. 2024, 15(1):8528."
   journal: "Nat Commun"
   year: 2024
-  link: "https://doi.org/10.1038/s41467-024-52870-w"
+  cover: "/img/covers/usutu-isg20-natcommun.webp"
   featured: true
+  link: "https://doi.org/10.1038/s41467-024-52870-w"
+  abstract: >-
+    Usutu virus (USUV) and West Nile virus (WNV) are two closely related emerging mosquito-borne
+    flaviviruses. Their natural hosts are wild birds, but they can also cause severe
+    neurological disorders in humans. Both viruses are efficiently suppressed by type I
+    interferon (IFN), which interferes with viral replication, dissemination, pathogenesis and
+    transmission. Here, we show that the replication of USUV and WNV are inhibited through a
+    common set of IFN-induced genes (ISGs), with the notable exception of ISG20, which USUV is
+    resistant to. Strikingly, USUV was the only virus among all the other tested mosquito-borne
+    flaviviruses that demonstrated resistance to the 3'-5' exonuclease activity of ISG20. Our
+    findings highlight that the intrinsic resistance of the USUV genome, irrespective of the
+    presence of cellular or viral proteins or protective post-transcriptional modifications,
+    relies on a unique sequence present in its 3' untranslated region. Importantly, this genomic
+    region alone can confer ISG20 resistance to a susceptible flavivirus, without compromising
+    its infectivity, suggesting that it could be acquired by other flaviviruses. This study
+    provides new insights into the strategy employed by emerging flaviviruses to overcome host
+    defense mechanisms.
   citations: 22
   tags: [arboviruses, innate-immunity]
 
@@ -144,6 +355,24 @@
   journal: "Front. Microbiol"
   year: 2023
   link: "https://doi.org/10.3389/fmicb.2023.1257024"
+  abstract: >-
+    Mosquito-borne flaviviruses include many viruses that are important human pathogens,
+    including Yellow fever virus, Dengue virus, Zika virus and West Nile virus. While these
+    viruses have long been confined to tropical regions, they now pose a global public health
+    concern, as the geographical distribution of their mosquito vectors has dramatically
+    expanded. The constant threat of flavivirus emergence and re-emergence underlines the need
+    for a better understanding of the relationships between these viruses and their hosts. In
+    particular, unraveling how these viruses manage to bypass antiviral immune mechanisms could
+    enable the design of countermeasures to limit their impact on human health. The body's first
+    line of defense against viral infections is provided by the interferon (IFN) response. This
+    antiviral defense mechanism takes place in two waves, namely the induction of type I IFNs
+    triggered by viral infection, followed by the IFN signaling pathway, which leads to the
+    synthesis of interferon-stimulated genes (ISGs), whose products inhibit viral replication.
+    In order to spread throughout the body, viruses must race against time to replicate before
+    this IFN-induced antiviral state hinders their dissemination. In this review, we summarize
+    our current knowledge on the multiple strategies developed by mosquito-borne flaviviruses to
+    interfere with innate immune detection and signaling pathways, in order to delay, if not
+    prevent, the establishment of an antiviral response.
   citations: 42
   tags: [arboviruses, innate-immunity]
 
@@ -169,6 +398,36 @@
   journal: "Microbiol Spectr"
   year: 2022
   link: "https://doi.org/10.1128/spectrum.02989-22"
+  abstract: >-
+    Zika virus (ZIKV) is a mosquito-borne flavivirus that emerged in the Pacific islands in 2007
+    and spread to the Americas in 2015. The infection remains asymptomatic in most cases but can
+    be associated with severe neurological disorders. Despite massive efforts, no specific drug
+    or vaccine against ZIKV infection is available to date. Claudins are tight-junction proteins
+    that favor the entry of several flaviviruses, including ZIKV. In this study, we identified
+    two peptides derived from the N-terminal sequences of claudin-7 and claudin-1, named CL7.1
+    and CL1.1, respectively, that inhibited ZIKV infection in a panel of human cell lines. Using
+    cell-to-cell fusion assays, we demonstrated that these peptides blocked the ZIKV E-mediated
+    membrane fusion. A comparison of the antiviral efficacy of CL1.1 and CL7.1 pointed to the
+    importance of the peptide amphipathicity. Electron microscopic analysis revealed that CL1.1
+    altered the ultrastructure of the viral particles likely by binding the virus lipid
+    envelope. However, amphipathicity could not fully explain the antiviral activity of CL1.1.
+    In silico docking simulations suggested that CL1.1 may also interact with the E protein,
+    near its stem region. Overall, our data suggested that claudin-derived peptides inhibition
+    may be linked to simultaneous interaction with the E protein and the viral lipid envelope.
+    Finally, we found that CL1.1 also blocked infection by yellow fever and Japanese
+    encephalitis viruses but not by HIV-1 or SARS-CoV-2. Our results provide a basis for the
+    future development of therapeutics against a wide range of endemic and emerging
+    flaviviruses. IMPORTANCE Zika virus (ZIKV) is a flavivirus transmitted by mosquito bites
+    that have spread to the Pacific Islands and the Americas over the past decade. The infection
+    remains asymptomatic in most cases but can cause severe neurological disorders. ZIKV is a
+    major public health threat in areas of endemicity, and there is currently no specific
+    antiviral drug or vaccine available. We identified two antiviral peptides deriving from the
+    N-terminal sequences of claudin-7 and claudin-1 with the latter being the most effective.
+    These peptides block the envelope-mediated membrane fusion. Our data suggested that the
+    inhibition was likely achieved by simultaneously interacting with the viral lipid envelope
+    and the E protein. The peptides also inhibited other flaviviruses. These results could
+    provide the basis for the development of therapies that might target a wide array of
+    flaviviruses from current epidemics and possibly future emergences.
   citations: 16
   tags: [arboviruses]
 
@@ -178,6 +437,21 @@
   journal: "Front. Microbiol"
   year: 2021
   link: "https://doi.org/10.3389/fmicb.2021.746589"
+  abstract: >-
+    Zika virus (ZIKV) infection has been associated with a series of neurological pathologies.
+    In patients with ZIKV-induced neurological disorders, the virus is detectable in the central
+    nervous system. Thus, ZIKV is capable of neuroinvasion, presumably through infection of the
+    endothelial cells that constitute the blood-brain barrier (BBB). We demonstrate that
+    susceptibility of BBB endothelial cells to ZIKV infection is modulated by the expression of
+    tight-junction protein claudin-7 (CLDN7). Downregulation of CLDN7 reduced viral RNA yield,
+    viral protein production, and release of infectious viral particles in several endothelial
+    cell types, but not in epithelial cells, indicating that CLDN7 implication in viral
+    infection is cell-type specific. The proviral activity of CLDN7 in endothelial cells is
+    ZIKV-specific since related flaviviruses were not affected by CLDN7 downregulation.
+    Together, our data suggest that CLDN7 facilitates ZIKV infection in endothelial cells at a
+    post-internalization stage and prior to RNA production. Our work contributes to a better
+    understanding of the mechanisms exploited by ZIKV to efficiently infect and replicate in
+    endothelial cells and thus of its ability to cross the BBB.
   citations: 12
   tags: [arboviruses]
 
@@ -187,6 +461,24 @@
   journal: "PLoS Negl Trop Dis"
   year: 2020
   link: "https://doi.org/10.1371/journal.pntd.0008282"
+  abstract: >-
+    Muscle cells are potential targets of many arboviruses, such as Ross River, Dengue, Sindbis,
+    and chikungunya viruses, that may be involved in the physiopathological course of the
+    infection. During the recent outbreak of Zika virus (ZIKV), myalgia was one of the most
+    frequently reported symptoms. We investigated the susceptibility of human muscle cells to
+    ZIKV infection. Using an in vitro model of human primary myoblasts that can be
+    differentiated into myotubes, we found that myoblasts can be productively infected by ZIKV.
+    In contrast, myotubes were shown to be resistant to ZIKV infection, suggesting a
+    differentiation-dependent susceptibility. Infection was accompanied by a caspase-independent
+    cytopathic effect, associated with paraptosis-like cytoplasmic vacuolization. Proteomic
+    profiling was performed 24h and 48h post-infection in cells infected with two different
+    isolates. Proteome changes indicate that ZIKV infection induces an upregulation of proteins
+    involved in the activation of the Interferon type I pathway, and a downregulation of protein
+    synthesis. This work constitutes the first observation of primary human muscle cells
+    susceptibility to ZIKV infection, and differentiation-dependent restriction of infection
+    from myoblasts to myotubes. Since myoblasts constitute the reservoir of stem cells involved
+    in reparation/regeneration in muscle tissue, the infection of muscle cells and the viral-
+    induced alterations observed here could have consequences in ZIKV infection pathogenesis.
   citations: 25
   tags: [arboviruses]
 
@@ -196,5 +488,18 @@
   journal: "Viruses"
   year: 2020
   link: "https://doi.org/10.3390/v12060616"
+  abstract: >-
+    Infections due to arboviruses (arthropod-borne viruses) have dramatically increased
+    worldwide during the last few years. In humans, symptoms associated with acute infection of
+    most arboviruses are often described as 'dengue-like syndrome', including fever, rash,
+    conjunctivitis, arthralgia, and muscular symptoms such as myalgia, myositis, or
+    rhabdomyolysis. In some cases, muscular symptoms may persist over months, especially
+    following flavivirus and alphavirus infections. However, in humans the cellular targets of
+    infection in muscle have been rarely identified. Animal models provide insights to elucidate
+    pathological mechanisms through studying viral tropism, viral-induced inflammation, or
+    potential viral persistence in the muscle compartment. The tropism of arboviruses for muscle
+    cells as well as the viral-induced cytopathic effect and cellular alterations can be
+    confirmed in vitro using cellular models. This review describes the link between muscle
+    alterations and arbovirus infection, and the underlying mechanisms.
   citations: 25
   tags: [arboviruses]

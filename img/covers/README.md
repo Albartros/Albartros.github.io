@@ -1,16 +1,17 @@
 # Publication covers
 
-Drop a thumbnail of the article's first page here, named freely, and point to it
-from `_data/publications.yml`:
+The first page of the article, shown on the home page shelf. Put the image here
+and point to it from `_data/publications.yml`:
 
 ```yaml
 - title: "…"
-  cover: /img/covers/mitd1-pnas.png
+  cover: "/img/covers/mitd1-pnas.webp"
+  featured: true     # the shelf shows the entries flagged featured
 ```
 
-Anything with a roughly A4 ratio works; ~360×510 px is plenty. Publishers
-usually allow a first-page thumbnail of your own article — check the licence of
-each journal if in doubt.
+Export the first page at about 560 px wide (WebP, quality ~85, 50–80 kB) — a
+PDF page at 72 dpi is already close. Publishers generally allow a first-page
+thumbnail of your own article; check the licence when in doubt.
 
-Without a `cover`, the site draws a typographic stand-in from the title and
-journal, so the grid stays complete.
+Without a `cover`, the include draws a typographic stand-in, and the
+publication list shows no thumbnail at all.

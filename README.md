@@ -30,6 +30,8 @@ pages group it by `year` on their own:
   featured: true      # optional, highlights it
   preprint: true      # optional, adds a Preprint badge
   citations: 0        # optional, Google Scholar snapshot
+  abstract: >-        # optional, trimmed to two lines and opened on hover
+    …
   tags: [arboviruses, translation]   # arboviruses · translation · innate-immunity · retroviruses · coronaviruses
 ```
 
@@ -42,10 +44,9 @@ prompts to fill in, not real records. Remove the flag once the entry is real.
 
 ### Images
 
-- **Article covers** — drop a first-page thumbnail in `img/covers/` and point to
-  it with `cover: /img/covers/name.png` in `_data/publications.yml`. Without one
-  the site draws a typographic stand-in. Covers tilt in 3D on hover, after the
-  Steam trading-card effect (https://codepen.io/nelsonr/pen/WNQaZPb).
+- **Article covers** — the first page of the paper, in `img/covers/`, wired up
+  with `cover:` and `featured: true` in `_data/publications.yml`. The home page
+  shelf shows the featured ones; see `img/covers/README.md`.
 - **Hero figure** — the frame beside the title: drop the file in `img/hero/` and
   set `hero_image` (plus `hero_image_alt` and `hero_caption`) in
   `_data/profile.yml`. Empty, it renders as a placeholder frame.

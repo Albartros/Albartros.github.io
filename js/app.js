@@ -1,6 +1,6 @@
 /**
  * 1. Publication filter by topic.
- * 2. Steam-style 3D tilt on article covers.
+ * 2. Opening an abstract by tap or keyboard (hover is handled in CSS).
  * Both are progressive enhancements — the page works without them.
  */
 
@@ -65,62 +65,30 @@
     apply();
 })();
 
-/* --- Cover tilt --------------------------------------------------------- */
+/* --- Abstracts ---------------------------------------------------------- */
+/* Hover and focus open them in CSS; this adds tap and keyboard. */
 (function () {
     "use strict";
 
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    if (!window.matchMedia("(hover: hover)").matches) return;
+    var abstracts = document.querySelectorAll("[data-abstract]");
+    if (!abstracts.length) return;
 
-    var MAX = 16; // degrees
+    Array.prototype.forEach.call(abstracts, function (el) {
+        el.setAttribute("tabindex", "0");
+        el.setAttribute("role", "button");
+        el.setAttribute("aria-expanded", "false");
 
-    function map(value, inMin, inMax, outMin, outMax) {
-        return outMin + ((value - inMin) * (outMax - outMin)) / (inMax - inMin);
-    }
-
-    function tilt(card, event) {
-        var inner = card.querySelector(".cover__inner");
-        if (!inner) return;
-
-        var rect = card.getBoundingClientRect();
-        var x = event.clientX - rect.left;
-        var y = event.clientY - rect.top;
-
-        var rotateY = map(x, 0, rect.width, -MAX, MAX);
-        var rotateX = map(y, 0, rect.height, MAX, -MAX);
-        var brightness = map(y, 0, rect.height, 1.12, 0.92);
-
-        inner.style.transform = "rotateX(" + rotateX.toFixed(2) + "deg) rotateY(" + rotateY.toFixed(2) + "deg)";
-        inner.style.filter = "brightness(" + brightness.toFixed(3) + ")";
-
-        var sheen = inner.querySelector(".cover__sheen");
-        if (sheen) {
-            sheen.style.transform = "translateX(" + map(x, 0, rect.width, -30, 30).toFixed(1) + "%)";
+        function toggle() {
+            var open = el.classList.toggle("pub__abstract--open");
+            el.setAttribute("aria-expanded", open ? "true" : "false");
         }
-    }
 
-    function reset(card) {
-        var inner = card.querySelector(".cover__inner");
-        if (!inner) return;
-        inner.style.transform = "";
-        inner.style.filter = "";
-    }
-
-    document.addEventListener(
-        "mousemove",
-        function (event) {
-            var card = event.target.closest("[data-tilt]");
-            if (card) tilt(card, event);
-        },
-        { passive: true }
-    );
-
-    document.addEventListener(
-        "mouseout",
-        function (event) {
-            var card = event.target.closest("[data-tilt]");
-            if (card && !card.contains(event.relatedTarget)) reset(card);
-        },
-        { passive: true }
-    );
+        el.addEventListener("click", toggle);
+        el.addEventListener("keydown", function (event) {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                toggle();
+            }
+        });
+    });
 })();

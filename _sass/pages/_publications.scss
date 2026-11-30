@@ -85,31 +85,11 @@
     align-items: start;
     border-top: 1px solid $line;
     display: grid;
-    gap: 0.35rem 1.25rem;
-    grid-template-columns: auto minmax(0, 1fr);
-    padding: 1.4rem 0;
+    gap: 0.35rem 1.5rem;
+    padding: 1.5rem 0;
 
     @include b(l) {
-        gap: 0.35rem 1.6rem;
-        grid-template-columns: auto minmax(0, 1fr) 9rem;
-    }
-
-    @include e(cover) {
-        display: block;
-        grid-row: span 2;
-        padding-top: 0.2rem;
-
-        @include b(l) {
-            grid-row: auto;
-        }
-
-        &:hover {
-            text-decoration: none;
-        }
-    }
-
-    @include e(main) {
-        min-width: 0;
+        grid-template-columns: minmax(0, 1fr) 9rem;
     }
 
     &:first-of-type {
@@ -118,6 +98,10 @@
 
     @include m(hidden) {
         display: none;
+    }
+
+    @include e(main) {
+        min-width: 0;
     }
 
     @include e(title) {
@@ -162,17 +146,57 @@
         }
     }
 
+    /* Two lines of the abstract, opening on hover, focus or tap. */
+    @include e(abstract) {
+        color: $ink-soft;
+        cursor: pointer;
+        font-size: 0.88rem;
+        line-height: 1.55;
+        margin-top: 0.7rem;
+        max-height: 2.8em;
+        max-width: 84ch;
+        overflow: hidden;
+        position: relative;
+        transition: max-height 0.35s ease;
+
+        /* hint that the text continues */
+        &::after {
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0), $surface 72%);
+            // the list always sits on $surface
+            bottom: 0;
+            content: "";
+            height: 1.55em;
+            pointer-events: none;
+            position: absolute;
+            right: 0;
+            transition: opacity 0.2s ease;
+            width: 7rem;
+        }
+
+        @include m(open) {
+            max-height: 40em;
+        }
+    }
+
+    &:hover .pub__abstract,
+    &:focus-within .pub__abstract,
+    .pub__abstract--open {
+        max-height: 40em;
+
+        &::after {
+            opacity: 0;
+        }
+    }
+
     @include e(side) {
         align-items: flex-start;
         display: flex;
         flex-wrap: wrap;
         gap: 0.4rem;
-        grid-column: 2;
 
         @include b(l) {
-            grid-column: auto;
-            flex-direction: column;
             align-items: flex-end;
+            flex-direction: column;
             text-align: right;
         }
     }
